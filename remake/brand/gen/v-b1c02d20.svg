@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="640" viewBox="0 0 480 640">
+<defs>
+<radialGradient id="v" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#160f1c" stop-opacity="0.2"/><stop offset="1" stop-color="#000000"/></radialGradient>
+<filter id="g" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.9"/></filter>
+<filter id="b" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="24.0"/></filter>
+<linearGradient id="g58899" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e88" stop-opacity="0.25"/><stop offset="1" stop-color="#ff4d4d" stop-opacity="0.08"/></linearGradient>
+</defs>
+<rect width="480" height="640" fill="#160f1c"/>
+<rect width="480" height="640" fill="url(#v)"/>
+<rect width="480" height="640" fill="url(#g58899)"/>
+<path d="M174 293 Q 311 385 448 437" stroke="#ff4d4d" stroke-width="3.3" fill="none" opacity="0.82" filter="url(#g)" stroke-linecap="round"/>
+<path d="M184 400 Q 285 469 387 221" stroke="#ffd166" stroke-width="4.9" fill="none" opacity="0.35" filter="url(#g)" stroke-linecap="round"/>
+<path d="M255 408 Q 357 441 460 348" stroke="#ff2e88" stroke-width="2.0" fill="none" opacity="0.70" filter="url(#g)" stroke-linecap="round"/>
+<path d="M65 184 Q 149 208 234 579" stroke="#ff2e88" stroke-width="5.5" fill="none" opacity="0.61" filter="url(#g)" stroke-linecap="round"/>
+<path d="M117 160 Q 237 171 358 468" stroke="#ff2e88" stroke-width="1.9" fill="none" opacity="0.44" filter="url(#g)" stroke-linecap="round"/>
+<path d="M237 313 Q 250 305 264 429" stroke="#ff2e88" stroke-width="4.8" fill="none" opacity="0.60" filter="url(#g)" stroke-linecap="round"/>
+<path d="M25 303 Q 240 374 454 442" stroke="#ffd166" stroke-width="3.8" fill="none" opacity="0.59" filter="url(#g)" stroke-linecap="round"/>
+<path d="M299 122 Q 279 34 258 238" stroke="#ff4d4d" stroke-width="6.3" fill="none" opacity="0.58" filter="url(#g)" stroke-linecap="round"/>
+</svg>

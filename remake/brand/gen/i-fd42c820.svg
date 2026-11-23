@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="760" viewBox="0 0 572 760">
+<defs>
+<radialGradient id="v" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#0e0a14" stop-opacity="0.2"/><stop offset="1" stop-color="#000000"/></radialGradient>
+<filter id="g" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.4"/></filter>
+<filter id="b" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="28.6"/></filter>
+<linearGradient id="g41112" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e88" stop-opacity="0.25"/><stop offset="1" stop-color="#ff4d4d" stop-opacity="0.08"/></linearGradient>
+</defs>
+<rect width="572" height="760" fill="#0e0a14"/>
+<rect width="572" height="760" fill="url(#v)"/>
+<rect width="572" height="760" fill="url(#g41112)"/>
+<circle cx="238" cy="374" r="64" fill="none" stroke="#ff2e88" stroke-width="7.8" opacity="0.57" filter="url(#g)"/>
+<circle cx="237" cy="183" r="156" fill="none" stroke="#ff4d4d" stroke-width="6.4" opacity="0.43" filter="url(#g)"/>
+<circle cx="277" cy="362" r="108" fill="none" stroke="#ff2e88" stroke-width="5.2" opacity="0.67" filter="url(#g)"/>
+<circle cx="178" cy="121" r="124" fill="none" stroke="#ffd166" stroke-width="8.0" opacity="0.60" filter="url(#g)"/>
+<circle cx="265" cy="227" r="57" fill="none" stroke="#ff2e88" stroke-width="5.5" opacity="0.62" filter="url(#g)"/>
+</svg>

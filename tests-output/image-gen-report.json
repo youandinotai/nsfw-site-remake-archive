@@ -1,0 +1,9 @@
+{
+  "startedAt": "2026-11-17T22:20:15.955Z",
+  "endpointTried": "http://127.0.0.1:42043",
+  "results": [],
+  "notes": [
+    "No reachable local image endpoint found (tried 42043/7860/8188 and env TROLLY_IMAGE_BASE_URL). Start Uncensored Local Studio, ComfyUI, or another OpenAI-compatible image backend, then rerun."
+  ],
+  "finishedAt": "2026-11-17T22:20:16.023Z"
+}

@@ -1,0 +1,42 @@
+/* GrinDroid.ai brand layer - dark mode only, pink/yellow/red accents.
+   Fonts stay on the original open-licensed (OFL) families so the layout
+   and pixel gate hold; the brand shows through palette, outlines and art. */
+
+:root {
+  --trolly-pink: #ff2e88;
+  --trolly-yellow: #ffd166;
+  --trolly-red: #ff4d4d;
+  --trolly-bg: #0b0710;
+  --trolly-name-1: #ff2e88;
+  --trolly-name-2: #ffd166;
+  --trolly-name-3: #ff7ab6;
+  --trolly-name-4: #ff4d4d;
+  --trolly-name-5: #ffb347;
+}
+
+/* red outlines on interactive elements - the signature GrinDroid look */
+a, button, [role="button"], input, select, textarea, .tab, [class*="tab"] {
+  outline-color: var(--trolly-red);
+  border-color: color-mix(in srgb, var(--trolly-red) 55%, transparent);
+}
+button:focus-visible, a:focus-visible, [role="button"]:focus-visible {
+  box-shadow: 0 0 0 2px rgba(255,77,77,.35);
+}
+
+/* GrinDroid name colors - vivid per-character accents */
+.character-name, .companion-name, [class*="character-name"], [class*="companion-name"],
+.card .name, .profile-name, .chat-name, .story-name, h3.name, .character-title {
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+.character-card:nth-of-type(5n+1) .character-name, .companion-card:nth-of-type(5n+1) .companion-name { color: var(--trolly-name-1) !important; }
+.character-card:nth-of-type(5n+2) .character-name, .companion-card:nth-of-type(5n+2) .companion-name { color: var(--trolly-name-2) !important; }
+.character-card:nth-of-type(5n+3) .character-name, .companion-card:nth-of-type(5n+3) .companion-name { color: var(--trolly-name-3) !important; }
+.character-card:nth-of-type(5n+4) .character-name, .companion-card:nth-of-type(5n+4) .companion-name { color: var(--trolly-name-4) !important; }
+.character-card:nth-of-type(5n+5) .character-name, .companion-card:nth-of-type(5n+5) .companion-name { color: var(--trolly-name-5) !important; }
+.character-name, .companion-name { text-shadow: 0 0 12px rgba(255,46,136,.18); }
+
+/* accent badges/chips */
+.badge, .chip, .pill, .tag { border-color: var(--trolly-red); }
+ accent, .highlight { color: var(--trolly-pink); }
+

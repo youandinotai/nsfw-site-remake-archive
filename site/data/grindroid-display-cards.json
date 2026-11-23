@@ -1,0 +1,111 @@
+{
+  "brand": "GrinDroid.ai",
+  "policy": {
+    "ageMinimum": 21,
+    "watermark": "21+",
+    "notes": "Pre-screened 21+ non-illegal display assets only. No minors, no blood/gore, no illegal content."
+  },
+  "display": {
+    "sfw": [
+      {
+        "slot": "sfw-1",
+        "label": "SFW Display 1",
+        "src": "/images/grindroid-cards/sfw-1.svg",
+        "nsfw": false
+      },
+      {
+        "slot": "sfw-2",
+        "label": "SFW Display 2",
+        "src": "/images/grindroid-cards/sfw-2.svg",
+        "nsfw": false
+      },
+      {
+        "slot": "sfw-3",
+        "label": "SFW Display 3",
+        "src": "/images/grindroid-cards/sfw-3.svg",
+        "nsfw": false
+      },
+      {
+        "slot": "sfw-4",
+        "label": "SFW Display 4",
+        "src": "/images/grindroid-cards/sfw-4.svg",
+        "nsfw": false
+      }
+    ],
+    "nsfw": [
+      {
+        "slot": "nsfw-1",
+        "label": "Mature Display 1 (Adults 21+)",
+        "src": "/images/grindroid-cards/nsfw-1.svg",
+        "nsfw": true
+      },
+      {
+        "slot": "nsfw-2",
+        "label": "Mature Display 2 (Adults 21+)",
+        "src": "/images/grindroid-cards/nsfw-2.svg",
+        "nsfw": true
+      },
+      {
+        "slot": "nsfw-3",
+        "label": "Mature Display 3 (Adults 21+)",
+        "src": "/images/grindroid-cards/nsfw-3.svg",
+        "nsfw": true
+      },
+      {
+        "slot": "nsfw-4",
+        "label": "Mature Display 4 (Adults 21+)",
+        "src": "/images/grindroid-cards/nsfw-4.svg",
+        "nsfw": true
+      }
+    ],
+    "blank": [
+      {
+        "slot": "blank-1",
+        "label": "Reserved Slot 1",
+        "src": "/images/grindroid-cards/blank-1.svg",
+        "nsfw": false
+      },
+      {
+        "slot": "blank-2",
+        "label": "Reserved Slot 2",
+        "src": "/images/grindroid-cards/blank-2.svg",
+        "nsfw": false
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "lora_144203_160230",
+      "name": "NSFW POV All In One SDXL (Realistic/Anime/WD14 - 74MB Version Available)",
+      "type": "lora",
+      "baseModel": "SDXL",
+      "loraFile": "NsfwPovAllInOneLoraSdxl-000009MINI.safetensors",
+      "triggerWords": [
+        "blowjob",
+        "butterfly sex",
+        "cumshot",
+        "doggy style",
+        "fivesome",
+        "foodtease",
+        "foursome",
+        "handjob",
+        "licking cock",
+        "orgasming",
+        "reverse gang bang",
+        "reversecowgirl",
+        "riding cowgirl",
+        "self stroking",
+        "sidefuck",
+        "teasing",
+        "threesome",
+        "titty fucking",
+        "undressing"
+      ],
+      "nsfw": true,
+      "source": "civitai",
+      "modelId": 144203,
+      "versionId": 160230,
+      "downloadUrl": "https://civitai.com/api/download/models/160230?fileId=120545"
+    }
+  ]
+}

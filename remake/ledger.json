@@ -1,0 +1,3238 @@
+[
+  {
+    "url": "https://selira.ai/avatars/edward-elric-1750067232.webp?v=1750067232",
+    "status": "missing"
+  },
+  {
+    "url": "https://selira.ai/avatars/naruto-uzumaki-1750068388.webp?v=1750068388",
+    "status": "missing"
+  },
+  {
+    "url": "https://selira.ai/avatars/luffy-1750067585.webp?v=1750067585",
+    "status": "missing"
+  },
+  {
+    "url": "https://selira.ai/avatars/sasuke-uchiha-1750068162.webp?v=1750068162",
+    "status": "missing"
+  },
+  {
+    "url": "https://selira.ai/avatars/albert-einstein-1750067386.webp?v=1750067386",
+    "status": "missing"
+  },
+  {
+    "url": "https://selira.ai/avatars/mandela-1752237226.webp?v=1752237226",
+    "status": "missing"
+  },
+  {
+    "url": "https://selira.ai/avatars/beethoven-1752440687.webp?v=1752440687",
+    "status": "missing"
+  },
+  {
+    "url": "https://selira.ai/",
+    "local": "//index.html",
+    "kind": "pages",
+    "contentType": "text/html",
+    "size": 646356,
+    "source": "live"
+  },
+  {
+    "url": "https://analytics.ahrefs.com/analytics.js",
+    "local": "/_ext/analytics.ahrefs.com/analytics.js",
+    "kind": "scripts",
+    "contentType": "text/javascript",
+    "size": 6947,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2",
+    "local": "/_ext/cdn.jsdelivr.net/npm/@supabase/supabase-js@2.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 220148,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/css/selira-v2.css?v=20260921a",
+    "local": "/css/selira-v2.css",
+    "kind": "styles",
+    "contentType": "text/css",
+    "size": 18820,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/flag-from-hometown.js?v=1",
+    "local": "/js/flag-from-hometown.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 3454,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..800,0..100,0..1;1,9..144,400..800,0..100,0..1&display=swap",
+    "local": "/_ext/fonts.googleapis.com/css2__cde84bc7.css",
+    "kind": "styles",
+    "contentType": "text/css",
+    "size": 3343,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782911249131_9fb046f9-1769-4be5-8efb-b1de63a0aa89.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782911249131_9fb046f9-1769-4be5-8efb-b1de63a0aa89.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 54320,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/supabase-auth.js?v=20261014a",
+    "local": "/js/supabase-auth.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 124591,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1790949987759_5bf0c1c1-44d5-4112-95b7-959c2f5938cd.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1790949987759_5bf0c1c1-44d5-4112-95b7-959c2f5938cd.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 56046,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786162313316_1786162313316.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786162313316_1786162313316.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 44458,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1790950011383_aab28af7-5e6c-4888-8f7c-4419663f6871.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1790950011383_aab28af7-5e6c-4888-8f7c-4419663f6871.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 52276,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+    "local": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 1239,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1790798769340_9fc7ccb3-7526-49f8-b755-f527bdb82600.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1790798769340_9fc7ccb3-7526-49f8-b755-f527bdb82600.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 106572,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/data/curated-companions.js?v=20260428b",
+    "local": "/data/curated-companions.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 12526,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/curo-migration-popup.js?v=20260921a",
+    "local": "/js/curo-migration-popup.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 11677,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/data/index-stories.js?v=20261005b",
+    "local": "/data/index-stories.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 55067,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778585265088_090bb4e4-1503-4644-ad4c-79614e6097dc-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778585265088_090bb4e4-1503-4644-ad4c-79614e6097dc-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 128192,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778588907068_2dd33224-82dc-4df4-aca3-7fb6fa7f527a-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778588907068_2dd33224-82dc-4df4-aca3-7fb6fa7f527a-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 182448,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/facebook-pixel-events.js?v=20260409",
+    "local": "/js/facebook-pixel-events.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 13506,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/google-analytics-events.js?v=20260409",
+    "local": "/js/google-analytics-events.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 17103,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/mobile-nav.js?v=20261020cdn",
+    "local": "/js/mobile-nav.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 45730,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/age-verification.js?v=20260904a",
+    "local": "/js/age-verification.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 28061,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/companion-modal.js?v=9",
+    "local": "/js/companion-modal.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 48008,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap",
+    "local": "/_ext/fonts.googleapis.com/css2__a9e1ff31.css",
+    "kind": "styles",
+    "contentType": "text/css",
+    "size": 16352,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.firstpromoter.com/fpr.js",
+    "local": "/_ext/cdn.firstpromoter.com/fpr.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 5613,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786217448091_1786217448091.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786217448091_1786217448091.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 64938,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/payment-icons/visa-logo-white.webp",
+    "local": "/_ext/cdn.selira.ai/payment-icons/visa-logo-white.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 6142,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782911706487_552a8c92-cb8f-4cb1-8f23-bb77986d8c1d.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782911706487_552a8c92-cb8f-4cb1-8f23-bb77986d8c1d.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 63936,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1787312422217_ruby-green-sauna-poster.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1787312422217_ruby-green-sauna-poster.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 34492,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1790949999427_69f1069c-9037-4f01-a294-cb39ae2933f2.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1790949999427_69f1069c-9037-4f01-a294-cb39ae2933f2.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 50526,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1778585295606_b9b8cc7d-356e-4c78-87de-25b1431e239c-e2.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1778585295606_b9b8cc7d-356e-4c78-87de-25b1431e239c-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 104548,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1785717372842_1785717372842.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1785717372842_1785717372842.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 36468,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1790798738348_bf51f855-3941-4a29-92e2-cf175aacbad2.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1790798738348_bf51f855-3941-4a29-92e2-cf175aacbad2.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 129734,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786413511731_1786413511731.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786413511731_1786413511731.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 87992,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/unverified-email-banner.js?v=20260409",
+    "local": "/js/unverified-email-banner.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 8992,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/sx-companion.js?v=20261113e",
+    "local": "/js/sx-companion.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 8418,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/personality.js",
+    "local": "/js/personality.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 6847,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1785386193277_1785386193277.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1785386193277_1785386193277.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 47358,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1790950099545_62a5c861-fffc-4cf8-b558-7478c3187e7b.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1790950099545_62a5c861-fffc-4cf8-b558-7478c3187e7b.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 100728,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1778586768520_e2c4395b-2036-456b-a0f8-22808864fe64-e2.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1778586768520_e2c4395b-2036-456b-a0f8-22808864fe64-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 112334,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1790798782517_c7d82dc9-88d4-403c-b5c2-78e1e062ab58.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1790798782517_c7d82dc9-88d4-403c-b5c2-78e1e062ab58.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 118262,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1785759297624_1785759297624.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1785759297624_1785759297624.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 38354,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/support-widget.js?v=20260409",
+    "local": "/js/support-widget.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 13118,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786870118444_1786870118444.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786870118444_1786870118444.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 79518,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786690788799_1786690788799.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786690788799_1786690788799.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 102954,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778590708576_5e9ebba2-08eb-4b62-ba49-d0d39d3e94ae-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778590708576_5e9ebba2-08eb-4b62-ba49-d0d39d3e94ae-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 123070,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 38404,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786462202376_1786462202376.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786462202376_1786462202376.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 67294,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786422360202_1786422360202.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786422360202_1786422360202.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 72694,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778588499257_a1aef044-abed-4d72-bad7-9e38c0ab8902-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778588499257_a1aef044-abed-4d72-bad7-9e38c0ab8902-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 204000,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1786237404257_4aadf6e5-6a0e-420b-add3-3de0348d7eb2.png",
+    "local": "/_ext/cdn.selira.ai/anime-images/1786237404257_4aadf6e5-6a0e-420b-add3-3de0348d7eb2.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 67928,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1791194538177_8fea9b1b-0d0c-44a0-a9b9-8b7bb3e3f62d.png",
+    "local": "/_ext/cdn.selira.ai/anime-images/1791194538177_8fea9b1b-0d0c-44a0-a9b9-8b7bb3e3f62d.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 108414,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1790950033999_edb06d12-57f2-4ed4-a438-92d42ed40b46.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1790950033999_edb06d12-57f2-4ed4-a438-92d42ed40b46.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 104438,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/images/payment/mastercard-symbol.webp",
+    "local": "/images/payment/mastercard-symbol.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 25688,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786770446008_1786770446008.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786770446008_1786770446008.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 88744,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1777370504884_e73ae910-d8a8-4a42-b093-29fb5883cd64-e2.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1777370504884_e73ae910-d8a8-4a42-b093-29fb5883cd64-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 133482,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/.netlify/functions/selira-characters-fetch?limit=200&slugs=savannah-lopez-1780925220306%2Cabigail-thomas-1780925204505%2Cwillow-lopez-1780925196632%2Cemma-flores-1780925184830%2Cisabella-chen-1780925175757%2Cvictoria-allen-1780335494968%2Cgrace-harris-1782360718781%2Caurora-miller-1782360700778%2Csimone-daniels-1782360687462%2Cpenelope-martin-1782360641881%2Caurora-lopez-1780335485392%2Cjade-hernandez-1780335399950%2Cdaisy-li-1780335380438%2Camelia-anderson-1780335374381%2Camelia-singh-1780334013880%2Cemma-scott-1780334007622%2Csavannah-zhang-1780334005486%2Cava-torres-1780333932614%2Caria-rodriguez-1780333926420%2Csophia-martin-1780333920483%2Cruby-scott-1780333912799%2Ccharlotte-smith-1780323959468%2Colivia-kumar-1780323835168%2Cemma-li-1780923843428%2Cchloe-flores-1780923588682%2Cviolet-rodriguez-1780923567031%2Cava-jackson-1760126953363%2Cgrace-torres-1777369022535%2Cruby-davis-1769835494637%2Cruby-green-1777370560484%2Cvalentina-rossi%2Clily-davis-1777359023717%2Cnala-gustafsson%2Cbrooklyn-harris-1777358701549%2Claura-1759918822012%2Cgrace-baker-1777406160764%2Clily-garcia-1778585278489%2Csophia-martin-1759956996391%2Charper-park-1778588880521%2Cava-flores-1778586786052%2Cdaisy-torres-1778585894286%2Caddison-park-1777241481763%2Cnatalie-li-1777369032105%2Caria-king-1778584953375%2Caurora-torres-1778580725063%2Cemily-1760104739461%2Cmaya-jones-1777361164214%2Cvictoria-wilson-1777361015190%2Csavannah-wright-1777361034447%2Cmariana-chen%2Cjade-rodriguez-1778585726940%2Cluna-king-1778586767772%2Cwillow-moore-1778588563342%2Cxin-martinez%2Civy-king-1778580841191%2Csophia-baker-1778588997200%2Charper-king-1778588487877%2Cavery-mehta%2Cwillow-zhang-1778588601422%2Caria-wright-1778585882984%2Clily-young-1778590668763%2Csiya-moore%2Charper-kim-1778585810579%2Cgrace-hernandez-1778585692825%2Cbrooklyn-ramirez-1778584952988%2Cvictoria-yamamoto%2Cluna-smith-1777405374800%2Csophia-jackson-1777370513928%2Clily-yang%2Cmeera-ramirez%2Cmadison-davis-1778590718651%2Csavannah-sanchez-1778585275285%2Cisabella-chen-1778588521665%2Cmia-kumar-1759918399271%2Criley-baker-1777370056858%2Cmadison-sanchez-1778585888291%2Czoe-park-1777358896549%2Ccharlotte-brown-1778585313304%2Cava-zhang-1759915186958%2Cemma-lopez-1778588855198%2Cemma-torres-1778580798072%2Cviolet-moore-1778590766638%2Ckhadija-wu%2Chazel-rivera-1778585134248%2Chazel-williams-1778580793182%2Caria-ramirez-1778588862306%2Channah-ramirez-1760118196268%2Cmadison-taylor-1778585737233%2Cmia-green-1778587743618%2Cgrace-kim-1778588916393%2Crhea-hassan%2Charper-kumar-1778585308666%2Chazel-ramirez-1778585323701%2Cwillow-baker-1778585757704%2Cli-smith%2Cwillow-martin-1778580735206%2Cisabella-johnson-1778585943322%2Cisabella-thompson-1778580731852%2Cmara-1760100533925%2Charper-sanchez-1778588913567%2Csavannah-rivera-1778585951447%2Criley-liu-1778588537368%2Celisa-1759675687676%2Cvictoria-sanchez-1777361136528%2Charper-davis-1778590692144%2Cgrace-cruz-1777361026928%2Cfatima-perez%2Cevelyn-taylor-1778585949422%2Cmadison-hernandez-1778586778689%2Chazel-rodriguez-1778586730725%2Cevelyn-gonzalez-1759917123113%2Cdaisy-williams-1778588542349%2Cabigail-allen-1778590683979%2Cjamal-williams-1760036590304%2Cjun-liu-1760036174417%2Ckai-raven-1760036492262%2Cmin-azure-1760036112611%2Charuki-azure-1760036390000%2Cjamal-davis-1760035822892%2Cfaisal-khan-1760035885833%2Calejandro-rodriguez-1760034309367%2Craiden-storm-1760032516064%2Charuto-kobayashi-1760035920213%2Ctyler-brooks-1760032778985%2Cryan-brooks-1760033891919%2Ckenji-kobayashi-1760034364535%2Cbrandon-garcia-1760034345992%2Cjulian-davis-1764833858360%2Cshiro-frost-1760035993604%2Ckai-moonlight-1760036529811%2Czero-phoenix-1760033478524%2Cryuu-shadowblade-1760032997256%2Csora-aether-1760032924877%2Chiro-yamamoto-1760032869342%2Cakira-kurosawa-1760032833482%2Cjax-black-1760203579433%2Cblake-wolfe-1760205991615%2Cfinn-moon-1760272241113%2Czane-hunter-1760271765923%2Cdante-shadow-1760206562693%2Ckai-stone-1760206936263%2Cjax-savage-1760206101145%2Cblake-savage-1760206904905%2Cmr-taylor-1762562811871%2Cwolf-rogue-1760206624885%2Cliam-phoenix-1760273158757%2Cjax-frost-1760275158324%2Ccruz-sin-1760206233881%2Cfinn-grey-1760212071991%2Ccocky-athlete-river-1760212654976%2Ccruz-stone-1760204233841",
+    "local": "/_remake/net/9c98924b0617.json",
+    "kind": "api",
+    "contentType": "application/json",
+    "size": 728335,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1790798797396_10222beb-e97b-48a1-9c45-1156ee114891.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1790798797396_10222beb-e97b-48a1-9c45-1156ee114891.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 95240,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786940965231_1786940965231.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786940965231_1786940965231.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 65550,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/payment-icons/bitcoin-selira-ai.webp",
+    "local": "/_ext/cdn.selira.ai/payment-icons/bitcoin-selira-ai.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 34536,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782912431791_273703af-5295-414d-9790-f20e94747b49.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782912431791_273703af-5295-414d-9790-f20e94747b49.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 79854,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782910936737_ab14c815-0dfd-4816-92b2-dc8ebb4e6d0b.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782910936737_ab14c815-0dfd-4816-92b2-dc8ebb4e6d0b.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 69424,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/payment-icons/apple-pay-icon.png",
+    "local": "/_ext/cdn.selira.ai/payment-icons/apple-pay-icon.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 23361,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782911717278_96abc95a-167a-432a-8e36-284104a77dc0.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782911717278_96abc95a-167a-432a-8e36-284104a77dc0.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 56830,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1786297917210_fb8d84b6-bc9a-4b38-8f62-4d957b899a1f.png",
+    "local": "/_ext/cdn.selira.ai/anime-images/1786297917210_fb8d84b6-bc9a-4b38-8f62-4d957b899a1f.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 102766,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/payment-icons/google-pay-mark.png",
+    "local": "/_ext/cdn.selira.ai/payment-icons/google-pay-mark.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 13534,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1778585298971_3ed349f3-91a7-4e02-8a23-4bb4e9afca38-e2.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1778585298971_3ed349f3-91a7-4e02-8a23-4bb4e9afca38-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 129876,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/sx-index-mix.js?v=20261113g",
+    "local": "/js/sx-index-mix.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 7737,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/terms-acceptance.js?v=20260409",
+    "local": "/js/terms-acceptance.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 14159,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782911252992_ed513554-abec-4dc5-bbff-a22263445796.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782911252992_ed513554-abec-4dc5-bbff-a22263445796.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 77756,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/payment-icons/mastercard-secure.png",
+    "local": "/_ext/cdn.selira.ai/payment-icons/mastercard-secure.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 26104,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786464279356_1786464279356.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786464279356_1786464279356.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 56448,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786779349942_1786779349942.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786779349942_1786779349942.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 85952,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1778585683598_75eddac6-009b-4775-8e5e-21adf0b3bb8d-e2.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1778585683598_75eddac6-009b-4775-8e5e-21adf0b3bb8d-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 106652,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1777462282511_8536be65-8ad1-40bd-bcba-93c419422789-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1777462282511_8536be65-8ad1-40bd-bcba-93c419422789-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 193634,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786940926980_1786940926980.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786940926980_1786940926980.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 49622,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782910899739_48cc51a3-7e3a-40c3-ae5a-5d0c5e41495c.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782910899739_48cc51a3-7e3a-40c3-ae5a-5d0c5e41495c.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 89192,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1780923556956_33ab11c8-7f47-4761-99e1-8eefe1dddcd2.png",
+    "local": "/_ext/cdn.selira.ai/anime-images/1780923556956_33ab11c8-7f47-4761-99e1-8eefe1dddcd2.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 180892,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786452969325_1786452969325.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786452969325_1786452969325.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 65400,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/email-verification-handler.js?v=20260409",
+    "local": "/js/email-verification-handler.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 3767,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/fraunces/v38/6NUV8FyLNQOQZAnv9ZwIlOk.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/fraunces/v38/6NUV8FyLNQOQZAnv9ZwIlOk.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 121016,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 62724,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/fraunces/v38/6NUT8FyLNQOQZAnv9ZwNpOskzA.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/fraunces/v38/6NUT8FyLNQOQZAnv9ZwNpOskzA.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 149720,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786870047424_1786870047424.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786870047424_1786870047424.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 92236,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/sx-notice.js?v=20261113d",
+    "local": "/js/sx-notice.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 26862,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1790950022262_5af1a4c0-2b3f-4c23-985b-a13cadfae0c1.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1790950022262_5af1a4c0-2b3f-4c23-985b-a13cadfae0c1.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 93582,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786870030664_1786870030664.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786870030664_1786870030664.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 56094,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1784345430894_d291c399-1ee0-400f-a6a1-1e44a46a1040.png",
+    "local": "/_ext/cdn.selira.ai/anime-images/1784345430894_d291c399-1ee0-400f-a6a1-1e44a46a1040.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 68866,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 48256,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/li-smith-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/li-smith-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 141556,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1786953328787_1786953328787.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1786953328787_1786953328787.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 95128,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/api/geo-check",
+    "local": "/_remake/net/e42002daaf8e.json",
+    "kind": "api",
+    "contentType": "application/json",
+    "size": 57,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/.netlify/functions/supabase-config",
+    "local": "/_remake/net/79d6841e0bd1.json",
+    "kind": "api",
+    "contentType": "application/json",
+    "size": 297,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1785733036830_4ef4a1cb-36a3-480a-8ba1-e6d88be31996.png",
+    "local": "/_ext/cdn.selira.ai/anime-images/1785733036830_4ef4a1cb-36a3-480a-8ba1-e6d88be31996.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 56356,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/images/selira-ai-logo-pink.png",
+    "local": "/images/selira-ai-logo-pink.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 11764,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/.netlify/functions/selira-characters?slug=sofia-ferrari-1782911263031",
+    "local": "/_remake/net/23f054be399d.json",
+    "kind": "api",
+    "contentType": "application/json",
+    "size": 5648,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1778585258071_8b532479-147e-4f3d-aef6-c8ff00fa70db-e2.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1778585258071_8b532479-147e-4f3d-aef6-c8ff00fa70db-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 108546,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/.netlify/functions/selira-characters?slug=addison-williams-1777974998062",
+    "local": "/_remake/net/ee46e4061738.json",
+    "kind": "api",
+    "contentType": "application/json",
+    "size": 5594,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/.netlify/functions/selira-characters-fetch?limit=300&is_curated=true",
+    "local": "/_remake/net/15a68ecddc22.json",
+    "kind": "api",
+    "contentType": "application/json",
+    "size": 1043142,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/payment-icons/mastercard-icon.webp",
+    "local": "/_ext/cdn.selira.ai/payment-icons/mastercard-icon.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 24636,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1791194548419_53ffc48f-12fc-4ee2-b28e-f3c62d311123.png",
+    "local": "/_ext/cdn.selira.ai/anime-images/1791194548419_53ffc48f-12fc-4ee2-b28e-f3c62d311123.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 84392,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/.netlify/functions/selira-characters?slug=layla-haddad-1790949992960",
+    "local": "/_remake/net/dd8ddd443c4a.json",
+    "kind": "api",
+    "contentType": "application/json",
+    "size": 5410,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782360632908_bbf8c829-465c-474e-baf2-6aed150b163e.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782360632908_bbf8c829-465c-474e-baf2-6aed150b163e.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 55300,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780335476514_1780335476514.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780335476514_1780335476514.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 150174,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/siya-moore-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/siya-moore-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 102916,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/chat",
+    "local": "/chat/index.html",
+    "kind": "other",
+    "contentType": "text/html",
+    "size": 966990,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1777361391347_5de6e9d5-e907-4ea9-b21e-b6ad20b8266c-u1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1777361391347_5de6e9d5-e907-4ea9-b21e-b6ad20b8266c-u1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 101446,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778580714373_537ba693-41dc-46d8-8dc3-c71f64ab9c15-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778580714373_537ba693-41dc-46d8-8dc3-c71f64ab9c15-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 113526,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780925157923_1780925157923.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780925157923_1780925157923.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 138944,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778585857103_55ab8485-6053-4957-b42f-5361020637a2-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778585857103_55ab8485-6053-4957-b42f-5361020637a2-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 53132,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780335303706_1780335303706.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780335303706_1780335303706.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 185354,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780335466921_1780335466921.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780335466921_1780335466921.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 141570,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1777360972812_8fde6ec2-941a-40ce-9771-adc0a89716e4-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1777360972812_8fde6ec2-941a-40ce-9771-adc0a89716e4-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 109248,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780335333794_1780335333794.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780335333794_1780335333794.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 140020,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1778588552846_59deb589-2c7c-4743-aa52-fd53f6aa13d5-e2.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1778588552846_59deb589-2c7c-4743-aa52-fd53f6aa13d5-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 158388,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778584897555_ccfb4f5b-5c62-486c-9be4-cbc636c25cd4-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778584897555_ccfb4f5b-5c62-486c-9be4-cbc636c25cd4-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 107726,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1780923613180_6bc8bdce-fc1f-4082-ae13-92520c17badc.png",
+    "local": "/_ext/cdn.selira.ai/anime-images/1780923613180_6bc8bdce-fc1f-4082-ae13-92520c17badc.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 148610,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778585866604_dbc4de43-69ad-437f-9c8f-7bc86487885b-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778585866604_dbc4de43-69ad-437f-9c8f-7bc86487885b-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 55164,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/sophia-martin-1759956996391-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/sophia-martin-1759956996391-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 59052,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782360607117_f7eea41d-3a16-4447-a63b-905d4a0c0840.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782360607117_f7eea41d-3a16-4447-a63b-905d4a0c0840.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 76530,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782360592629_3e4c3a89-1fd0-4ec9-ab65-15e3f9bba277.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782360592629_3e4c3a89-1fd0-4ec9-ab65-15e3f9bba277.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 139866,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780333885050_1780333885050.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780333885050_1780333885050.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 210860,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/avery-mehta-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/avery-mehta-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 70140,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1777360197393_c2519e21-8fb6-4444-baad-8f60eca57cd0-u2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1777360197393_c2519e21-8fb6-4444-baad-8f60eca57cd0-u2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 162556,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/.netlify/functions/selira-characters?slug=mei-lin-1790950016827",
+    "local": "/_remake/net/94e372372262.json",
+    "kind": "api",
+    "contentType": "application/json",
+    "size": 5381,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780333995797_1780333995797.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780333995797_1780333995797.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 131124,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778587762369_4f636235-c5ab-4ca1-b1f9-713237b12ad5-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778587762369_4f636235-c5ab-4ca1-b1f9-713237b12ad5-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 119026,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782910241796_8b6d60d9-ac15-4558-9b29-2aa007ba300e.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782910241796_8b6d60d9-ac15-4558-9b29-2aa007ba300e.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 65880,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780326760049_1780326760049.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780326760049_1780326760049.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 152670,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778586756844_240d04d9-4225-4fda-9787-62dbbc52dcde-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778586756844_240d04d9-4225-4fda-9787-62dbbc52dcde-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 133780,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1777457746458_3e0900ea-d3e6-44b3-99ae-f80308140981-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1777457746458_3e0900ea-d3e6-44b3-99ae-f80308140981-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 220294,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782908448654_25e0aeac-4904-42b1-8512-0baeebed7ba5.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782908448654_25e0aeac-4904-42b1-8512-0baeebed7ba5.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 53840,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780333875986_1780333875986.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780333875986_1780333875986.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 156588,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778580832223_6414263c-3a03-4cbe-8e97-7074be42e9c3-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778580832223_6414263c-3a03-4cbe-8e97-7074be42e9c3-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 167458,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1790798807983_a1c00e10-b4e5-4f0a-9dcf-c6a6aba59f39.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1790798807983_a1c00e10-b4e5-4f0a-9dcf-c6a6aba59f39.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 121862,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782912353056_dcac214d-812f-4695-89fa-ff86dc78716d.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782912353056_dcac214d-812f-4695-89fa-ff86dc78716d.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 57608,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/lily-yang-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/lily-yang-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 84988,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778588837115_7d77d95c-f6a3-40e2-a7a4-601dc4c2da96-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778588837115_7d77d95c-f6a3-40e2-a7a4-601dc4c2da96-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 114472,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1790798818686_cc717270-c2e3-49f1-a044-d7fe45eb00f0.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1790798818686_cc717270-c2e3-49f1-a044-d7fe45eb00f0.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 94512,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778588956729_97f98685-997b-4f12-8f68-38bd51a55450-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778588956729_97f98685-997b-4f12-8f68-38bd51a55450-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 108320,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1780923582253_76abef61-913e-43ea-9151-f9c54b10a021.png",
+    "local": "/_ext/cdn.selira.ai/anime-images/1780923582253_76abef61-913e-43ea-9151-f9c54b10a021.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 182874,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780925137919_1780925137919.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780925137919_1780925137919.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 142754,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/.netlify/functions/selira-characters?slug=hazel-ramirez-1778585323701",
+    "local": "/_remake/net/6a2ecb9207dd.json",
+    "kind": "api",
+    "contentType": "application/json",
+    "size": 5251,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1778585925102_25720fdd-ac45-4e48-95d3-8335545cccef-e2.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1778585925102_25720fdd-ac45-4e48-95d3-8335545cccef-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 152986,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/rhea-hassan-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/rhea-hassan-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 72560,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1777968403949_7e566fe8-f2eb-4b57-a2fd-52a595d5ba75-e1.png",
+    "local": "/_ext/cdn.selira.ai/anime-images/1777968403949_7e566fe8-f2eb-4b57-a2fd-52a595d5ba75-e1.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 154676,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/elisa-1759675687676-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/elisa-1759675687676-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 50184,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778590741978_1f1a309a-f0af-4116-97dd-6213f34e53bd-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778590741978_1f1a309a-f0af-4116-97dd-6213f34e53bd-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 91896,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778580691206_569ef8f8-5ca8-46cc-bf92-d174844b65d4-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778580691206_569ef8f8-5ca8-46cc-bf92-d174844b65d4-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 98238,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778588591547_de789cc6-77d4-40c2-9ee0-fc558994161a-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778588591547_de789cc6-77d4-40c2-9ee0-fc558994161a-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 100162,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778585716328_277ac3c7-2eb8-4be3-9210-33fd96c06062-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778585716328_277ac3c7-2eb8-4be3-9210-33fd96c06062-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 144278,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/xin-martinez-training-1.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/xin-martinez-training-1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 77344,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778585261772_b314cff4-4db8-430c-9d56-50ff4f4d3896-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778585261772_b314cff4-4db8-430c-9d56-50ff4f4d3896-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 98270,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/evelyn-gonzalez-1759917123113-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/evelyn-gonzalez-1759917123113-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 62624,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/mia-kumar-1759918399271-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/mia-kumar-1759918399271-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 62254,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780925148597_1780925148597.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780925148597_1780925148597.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 197640,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1777361330349_af765ce1-803b-4aa6-9636-78f232a2148b-u2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1777361330349_af765ce1-803b-4aa6-9636-78f232a2148b-u2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 162302,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778588833404_85b44962-4665-4e04-8f22-3316c9442c1e-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778588833404_85b44962-4665-4e04-8f22-3316c9442c1e-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 109422,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778590649948_59e342bf-b699-4a43-90a5-b7aaa2388149-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778590649948_59e342bf-b699-4a43-90a5-b7aaa2388149-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 144418,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778580780732_2f5dbd6f-78fc-4359-847e-c388bf21f566-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778580780732_2f5dbd6f-78fc-4359-847e-c388bf21f566-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 110568,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778585921462_ad4ce317-1f3c-4f4b-ae2b-8c481a5810e1-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778585921462_ad4ce317-1f3c-4f4b-ae2b-8c481a5810e1-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 196326,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780326507627_1780326507627.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780326507627_1780326507627.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 180278,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778590647247_e1960bb6-ab1d-426f-aae9-80f126439923-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778590647247_e1960bb6-ab1d-426f-aae9-80f126439923-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 114802,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780333912987_1780333912987.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780333912987_1780333912987.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 125072,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/mariana-chen-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/mariana-chen-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 64882,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/emily-1760104739461-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/emily-1760104739461-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 114538,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1777369315707_2e10017d-e666-4ca5-8382-238d2235c96a-u2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1777369315707_2e10017d-e666-4ca5-8382-238d2235c96a-u2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 87838,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780333971204_1780333971204.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780333971204_1780333971204.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 165702,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780333986963_1780333986963.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780333986963_1780333986963.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 282672,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782908414879_67270491-f8fe-4053-b621-869fa812c4e0.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782908414879_67270491-f8fe-4053-b621-869fa812c4e0.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 55670,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/.netlify/functions/selira-characters?slug=valeria-cruz-1790798777180",
+    "local": "/_remake/net/645d9948b2db.json",
+    "kind": "api",
+    "contentType": "application/json",
+    "size": 5395,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1778585749228_d225739a-4c5c-4a73-89e2-631f304921a1-e1.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1778585749228_d225739a-4c5c-4a73-89e2-631f304921a1-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 153448,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780333865468_1780333865468.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780333865468_1780333865468.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 106526,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778585916268_71e2070c-b5c7-48a3-ba2f-a390da90e0c5-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778585916268_71e2070c-b5c7-48a3-ba2f-a390da90e0c5-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 138736,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/khadija-wu-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/khadija-wu-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 71348,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1778587565681_9b0c08b6-a1ce-419a-a5b6-4e28f2b1d0a3-e2.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1778587565681_9b0c08b6-a1ce-419a-a5b6-4e28f2b1d0a3-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 148502,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1777406147749_8e81b1a7-1182-4e38-8edd-208a7df0109f-e1.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1777406147749_8e81b1a7-1182-4e38-8edd-208a7df0109f-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 126192,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778580777719_5b9ffaff-b354-47a4-84be-de3338f79f58-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778580777719_5b9ffaff-b354-47a4-84be-de3338f79f58-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 97074,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780925133057_1780925133057.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780925133057_1780925133057.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 135604,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778588830289_a4e2cef2-67a2-4cec-8202-b2feacba34cb-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778588830289_a4e2cef2-67a2-4cec-8202-b2feacba34cb-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 109524,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778586745480_b1edd66a-7c01-45bf-b228-28c1494968c5-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778586745480_b1edd66a-7c01-45bf-b228-28c1494968c5-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 103034,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782360620774_829844a3-fbcc-4775-87c1-14bbd0012bf7.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782360620774_829844a3-fbcc-4775-87c1-14bbd0012bf7.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 122718,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778588509977_05e5cead-7439-4824-8e36-d016518d327e-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778588509977_05e5cead-7439-4824-8e36-d016518d327e-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 124290,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778580705046_3b3746a7-95b1-46ba-9ff5-a8e402bf3235-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778580705046_3b3746a7-95b1-46ba-9ff5-a8e402bf3235-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 146512,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/ava-zhang-1759915186958-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/ava-zhang-1759915186958-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 77088,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778587764792_9ba127ef-3ffe-40df-9401-59e0b9bdc545-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778587764792_9ba127ef-3ffe-40df-9401-59e0b9bdc545-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 125724,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778585989853_59b2365b-989d-477f-b870-8cb5390df658-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778585989853_59b2365b-989d-477f-b870-8cb5390df658-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 115570,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1777359764464_04fdeb69-4b02-4cf6-bc47-36c909dddbee-u2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1777359764464_04fdeb69-4b02-4cf6-bc47-36c909dddbee-u2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 216692,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/hannah-ramirez-1760118196268-training-4.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/hannah-ramirez-1760118196268-training-4.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 73840,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778588902671_676f5f23-1949-48a1-b344-6fb6fad8bc38-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778588902671_676f5f23-1949-48a1-b344-6fb6fad8bc38-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 110226,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1777358889385_b7238781-d0d4-426b-b57e-52d945a0ab80-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1777358889385_b7238781-d0d4-426b-b57e-52d945a0ab80-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 94018,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/fatima-perez-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/fatima-perez-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 49692,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778584963902_fba6abd4-6ebf-4033-8173-f5b6781a14fe-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778584963902_fba6abd4-6ebf-4033-8173-f5b6781a14fe-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 95448,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778590651169_f4b4aa0b-fe56-4dd6-86e4-812583f5bfac-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778590651169_f4b4aa0b-fe56-4dd6-86e4-812583f5bfac-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 105910,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778585837607_4af6b1b4-70c2-43a9-9c56-8de18f11210a-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778585837607_4af6b1b4-70c2-43a9-9c56-8de18f11210a-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 113112,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778585721043_580f2fb2-4b86-4be8-8a75-1af813c2b556-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778585721043_580f2fb2-4b86-4be8-8a75-1af813c2b556-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 110812,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778585793857_dfda7b06-6d86-4e60-914a-84fc7b90e7f3-e2.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778585793857_dfda7b06-6d86-4e60-914a-84fc7b90e7f3-e2.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 111392,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780925119184_1780925119184.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780925119184_1780925119184.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 292662,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/avatars/victoria-yamamoto-avatar.webp",
+    "local": "/_ext/cdn.selira.ai/avatars/victoria-yamamoto-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 58818,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1778584896687_3017255a-50eb-4f6f-9beb-8a9a61feca86-e1.webp",
+    "local": "/_ext/cdn.selira.ai/generated-images/1778584896687_3017255a-50eb-4f6f-9beb-8a9a61feca86-e1.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 145646,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/payment-icons/visa-secure.png",
+    "local": "/_ext/cdn.selira.ai/payment-icons/visa-secure.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 8446,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782908452101_34b6290f-d710-4605-bed4-edc401dd35dc.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782908452101_34b6290f-d710-4605-bed4-edc401dd35dc.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 53962,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782911650855_0c4ad0b7-16ca-4f42-83e0-262ec4477472.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782911650855_0c4ad0b7-16ca-4f42-83e0-262ec4477472.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 55288,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1782911647372_d29a8833-5c73-4ab5-9050-2f71cab07604.webp",
+    "local": "/_ext/cdn.selira.ai/anime-images/1782911647372_d29a8833-5c73-4ab5-9050-2f71cab07604.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 65208,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/anime-images/1777968395132_12c16254-4a41-4bfd-98a9-4339a9c2466e-e2.png",
+    "local": "/_ext/cdn.selira.ai/anime-images/1777968395132_12c16254-4a41-4bfd-98a9-4339a9c2466e-e2.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 138680,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/generated-images/1780335368527_1780335368527.png",
+    "local": "/_ext/cdn.selira.ai/generated-images/1780335368527_1780335368527.png",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 286114,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/og-image.jpg",
+    "local": "/og-image.jpg",
+    "kind": "images",
+    "contentType": "image/jpeg",
+    "size": 31630,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/favicon.ico",
+    "local": "/favicon.ico",
+    "kind": "images",
+    "contentType": "image/vnd.microsoft.icon",
+    "size": 2465,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/favicon.svg",
+    "local": "/favicon.svg",
+    "kind": "images",
+    "contentType": "image/svg+xml",
+    "size": 3147,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/favicon-32x32.png",
+    "local": "/favicon-32x32.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 639,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/favicon-16x16.png",
+    "local": "/favicon-16x16.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 276,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/apple-touch-icon.png",
+    "local": "/apple-touch-icon.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 5839,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/avatars/siya-moore-avatar-1759239495866.webp",
+    "local": "/avatars/siya-moore-avatar-1759239495866.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 69908,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/images/semi-realistic-2.png",
+    "local": "/images/semi-realistic-2.png",
+    "kind": "images",
+    "contentType": "image/png",
+    "size": 1059165,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/avatars/aragorn-1750067445.webp?v=1750067445",
+    "local": "/avatars/aragorn-1750067445.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 14000,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/avatars/harry-potter-1750067058.webp?v=1750067058",
+    "local": "/avatars/harry-potter-1750067058.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 14000,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZ2IHSeH.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZ2IHSeH.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 31292,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/fraunces/v38/6NUT8FyLNQOQZAnv9ZwNpOQkzO1A.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/fraunces/v38/6NUT8FyLNQOQZAnv9ZwNpOQkzO1A.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 40232,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/fraunces/v38/6NUT8FyLNQOQZAnv9ZwNpOUkzO1A.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/fraunces/v38/6NUT8FyLNQOQZAnv9ZwNpOUkzO1A.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 130096,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/fraunces/v38/6NUV8FyLNQOQZAnv9ZwHlOk8yA.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/fraunces/v38/6NUV8FyLNQOQZAnv9ZwHlOk8yA.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 34308,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/fraunces/v38/6NUV8FyLNQOQZAnv9ZwGlOk8yA.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/fraunces/v38/6NUV8FyLNQOQZAnv9ZwGlOk8yA.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 105244,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 25960,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 18748,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 11232,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 18996,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 10252,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 85068,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTjYgFE_.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTjYgFE_.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 21152,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgFE_.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgFE_.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 9112,
+    "source": "live"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgFE_.woff2",
+    "local": "/_ext/fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgFE_.woff2",
+    "kind": "fonts",
+    "contentType": "font/woff2",
+    "size": 21140,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/sx-notice.js?v=20261113a",
+    "local": "/js/sx-notice__bb10fbe7.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 26862,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/css/personality.css",
+    "local": "/css/personality.css",
+    "kind": "styles",
+    "contentType": "text/css",
+    "size": 8491,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/images/secrets/selira-by-secrets-logo.svg",
+    "local": "/images/secrets/selira-by-secrets-logo.svg",
+    "kind": "images",
+    "contentType": "image/svg+xml",
+    "size": 33595,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/secrets-media/0efa2743-3fb0-4026-894e-bc54f27aeb59/card.webp",
+    "local": "/secrets-media/0efa2743-3fb0-4026-894e-bc54f27aeb59/card.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 50680,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/checkout-provider.js?v=20261014c",
+    "local": "/js/checkout-provider.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 3384,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/ab-hd-first.js?v=1",
+    "local": "/js/ab-hd-first.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 1199,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/selira-member-icons.js?v=20260512a",
+    "local": "/js/selira-member-icons.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 4093,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/selira-popups.js?v=20260409",
+    "local": "/js/selira-popups.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 7243,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/age-verification-gate.js?v=20261014a",
+    "local": "/js/age-verification-gate.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 20772,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/gen-tiles.js?v=4",
+    "local": "/js/gen-tiles.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 15633,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/avatars/laura-blurred-placeholder.webp",
+    "local": "/avatars/laura-blurred-placeholder.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 144,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/avatars/aragorn-1750067445.webp",
+    "local": "/avatars/aragorn-1750067445__adaf77ba.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 14000,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/avatars/harry-potter-1750067058.webp",
+    "local": "/avatars/harry-potter-1750067058__ae103b2f.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 14000,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/avatars/default-avatar.webp",
+    "local": "/avatars/default-avatar.webp",
+    "kind": "images",
+    "contentType": "image/webp",
+    "size": 14000,
+    "source": "live"
+  },
+  {
+    "url": "https://selira.ai/js/sx-notice.js?v=20261113h",
+    "local": "/js/sx-notice__b210edbc.js",
+    "kind": "scripts",
+    "contentType": "application/javascript",
+    "size": 26862,
+    "source": "live"
+  },
+  {
+    "url": "https://pub-cd0ecdd88b574a1e9102b94717d666b4.r2.dev/videos/1786894806368_ec98bd88-402c-40c0-8216-78c5486d65f1.mp4",
+    "local": "/_ext/pub-cd0ecdd88b574a1e9102b94717d666b4.r2.dev/videos/1786894806368_ec98bd88-402c-40c0-8216-78c5486d65f1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1861920,
+    "source": "live"
+  },
+  {
+    "url": "https://pub-cd0ecdd88b574a1e9102b94717d666b4.r2.dev/videos/1786947801809_5f7140bc-f5b5-4e63-85db-ed6d2835556a.mp4",
+    "local": "/_ext/pub-cd0ecdd88b574a1e9102b94717d666b4.r2.dev/videos/1786947801809_5f7140bc-f5b5-4e63-85db-ed6d2835556a.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 593740,
+    "source": "live"
+  },
+  {
+    "url": "https://pub-cd0ecdd88b574a1e9102b94717d666b4.r2.dev/videos/1786948728609_ddf946a2-6aa3-4552-a968-bc3f49ff5793.mp4",
+    "local": "/_ext/pub-cd0ecdd88b574a1e9102b94717d666b4.r2.dev/videos/1786948728609_ddf946a2-6aa3-4552-a968-bc3f49ff5793.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1184264,
+    "source": "live"
+  },
+  {
+    "url": "https://pub-cd0ecdd88b574a1e9102b94717d666b4.r2.dev/videos/1786946678477_9ef195bb-9f7f-4256-ad77-9ea2ba44ab82.mp4",
+    "local": "/_ext/pub-cd0ecdd88b574a1e9102b94717d666b4.r2.dev/videos/1786946678477_9ef195bb-9f7f-4256-ad77-9ea2ba44ab82.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 928995,
+    "source": "live"
+  },
+  {
+    "url": "https://pub-cd0ecdd88b574a1e9102b94717d666b4.r2.dev/videos/1791199245518_148ef418-aa4f-4586-ae1e-6acb23fd8579.mp4",
+    "local": "/_ext/pub-cd0ecdd88b574a1e9102b94717d666b4.r2.dev/videos/1791199245518_148ef418-aa4f-4586-ae1e-6acb23fd8579.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1269708,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1778065022379_75feefec-99a8-4cb6-838b-e9754a136de6-e1-pingpong.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1778065022379_75feefec-99a8-4cb6-838b-e9754a136de6-e1-pingpong.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1575049,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786885931895_27f1875f-0048-4de2-909f-429977ddc357.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786885931895_27f1875f-0048-4de2-909f-429977ddc357.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1178660,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786788242444_b5ddfa5a-7e80-4ed5-a5cf-596e26ba7bc4.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786788242444_b5ddfa5a-7e80-4ed5-a5cf-596e26ba7bc4.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 982866,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786792491669_e54a6287-a83a-4576-8b24-25e818566981.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786792491669_e54a6287-a83a-4576-8b24-25e818566981.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 828608,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1790949991525_21c6a795-e3ed-4abd-bcc1-60dd174ea695.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1790949991525_21c6a795-e3ed-4abd-bcc1-60dd174ea695.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 457862,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1790798774174_ed7a1376-2aa8-4a44-96e1-05600940d5ae.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1790798774174_ed7a1376-2aa8-4a44-96e1-05600940d5ae.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 368284,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1790950015356_876b27c6-7820-4eac-b5be-2be03d7aebd4.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1790950015356_876b27c6-7820-4eac-b5be-2be03d7aebd4.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 470953,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/index-2026-09-04-hazel-ramirez-doggy.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/index-2026-09-04-hazel-ramirez-doggy.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1343522,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/index-2026-09-04-harper-sanchez-pov-oral.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/index-2026-09-04-harper-sanchez-pov-oral.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1418033,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1790798785529_3b4bee67-6544-418a-b489-99453e22d335.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1790798785529_3b4bee67-6544-418a-b489-99453e22d335.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 623056,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787043663520_29613415-7312-447d-8f3b-f5a7aaca3e88.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787043663520_29613415-7312-447d-8f3b-f5a7aaca3e88.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 664226,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786786869343_dbda64c0-5867-457b-a05c-5c80a433e80b.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786786869343_dbda64c0-5867-457b-a05c-5c80a433e80b.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 688687,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786989405840_2fe11e6c-4f9c-4f9a-a07f-883957621c34.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786989405840_2fe11e6c-4f9c-4f9a-a07f-883957621c34.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1161151,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786894806368_ec98bd88-402c-40c0-8216-78c5486d65f1.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786894806368_ec98bd88-402c-40c0-8216-78c5486d65f1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1861920,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786947801809_5f7140bc-f5b5-4e63-85db-ed6d2835556a.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786947801809_5f7140bc-f5b5-4e63-85db-ed6d2835556a.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 593740,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786948728609_ddf946a2-6aa3-4552-a968-bc3f49ff5793.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786948728609_ddf946a2-6aa3-4552-a968-bc3f49ff5793.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1184264,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786946678477_9ef195bb-9f7f-4256-ad77-9ea2ba44ab82.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786946678477_9ef195bb-9f7f-4256-ad77-9ea2ba44ab82.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 928995,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1791199245518_148ef418-aa4f-4586-ae1e-6acb23fd8579.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1791199245518_148ef418-aa4f-4586-ae1e-6acb23fd8579.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1269708,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786895569946_da042086-31b7-4e31-8e8f-0d38747c4a32.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786895569946_da042086-31b7-4e31-8e8f-0d38747c4a32.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1243038,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786896474171_e8449ca5-bfb0-4bc7-83cc-8c1e72c779bb.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786896474171_e8449ca5-bfb0-4bc7-83cc-8c1e72c779bb.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1656304,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786946830089_9e940a9f-7627-4c25-88b9-111996923cef.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786946830089_9e940a9f-7627-4c25-88b9-111996923cef.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1102469,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1791199248201_993fc44b-14f7-44f4-939a-5daf1bb195ea.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1791199248201_993fc44b-14f7-44f4-939a-5daf1bb195ea.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1334732,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786942546001_aae42871-4c4a-4899-8d31-829df2a06965.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786942546001_aae42871-4c4a-4899-8d31-829df2a06965.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 527626,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786900601619_53f4906d-c48a-4427-b812-f5b15c87f912.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786900601619_53f4906d-c48a-4427-b812-f5b15c87f912.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1027604,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786948380322_dcac05b9-5be9-42d1-8283-147ce92b3c5e.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786948380322_dcac05b9-5be9-42d1-8283-147ce92b3c5e.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 612711,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1790950026468_ee6d05c8-0c9d-43c3-a822-2b78b2e08cbd.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1790950026468_ee6d05c8-0c9d-43c3-a822-2b78b2e08cbd.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 628140,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786855335770_356e6e9e-8384-437b-a4d9-131dc2d1c9ae.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786855335770_356e6e9e-8384-437b-a4d9-131dc2d1c9ae.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1019418,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1791194560809_9f283133-d55e-4b4d-a3dc-b0689c868c99.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1791194560809_9f283133-d55e-4b4d-a3dc-b0689c868c99.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1105394,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1790950003186_03b3f711-7f01-486f-bb57-8bb0defc1c13.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1790950003186_03b3f711-7f01-486f-bb57-8bb0defc1c13.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 294143,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1790950037711_b23919d8-559e-4fde-a443-62924a095b97.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1790950037711_b23919d8-559e-4fde-a443-62924a095b97.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 471913,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1791194544425_b5075059-fa37-4269-8498-c8b95a5aaf27.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1791194544425_b5075059-fa37-4269-8498-c8b95a5aaf27.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1396046,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786790241347_9632517d-9f4a-48c2-86cd-6c2c3cd0d359.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786790241347_9632517d-9f4a-48c2-86cd-6c2c3cd0d359.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 910699,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1790950102673_df8f2d73-03a9-4bbb-b967-c8c1aefa3623.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1790950102673_df8f2d73-03a9-4bbb-b967-c8c1aefa3623.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 581022,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786793995712_c3c1a33b-224f-43b0-a6ab-f68916c8b7de.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786793995712_c3c1a33b-224f-43b0-a6ab-f68916c8b7de.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 925210,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1791194561815_a6bf59ba-2a55-4f50-baf5-419f88b83f19.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1791194561815_a6bf59ba-2a55-4f50-baf5-419f88b83f19.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1332858,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786791291880_13f7207a-ad92-4187-8d05-b436b12fd61b.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786791291880_13f7207a-ad92-4187-8d05-b436b12fd61b.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 923062,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786967929394_92be34e3-2bdd-49ac-b74d-cad9022917e7.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786967929394_92be34e3-2bdd-49ac-b74d-cad9022917e7.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 636302,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1791194562842_1f1c3d9f-59fc-44e4-b289-b2430e4ddddb.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1791194562842_1f1c3d9f-59fc-44e4-b289-b2430e4ddddb.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1269291,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786788604507_c2e658a5-f8f2-4951-b322-fd4cf5fecf86.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786788604507_c2e658a5-f8f2-4951-b322-fd4cf5fecf86.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 842927,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786849365457_c8f6999c-c7f6-4b84-929f-959f25062eb1.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786849365457_c8f6999c-c7f6-4b84-929f-959f25062eb1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1056654,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1791194555364_224d4413-c223-424f-8a5d-a716f5f00b11.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1791194555364_224d4413-c223-424f-8a5d-a716f5f00b11.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1395358,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786832827758_11f71373-fb4f-40e0-913c-8ed7b6370449.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786832827758_11f71373-fb4f-40e0-913c-8ed7b6370449.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1385594,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786794756287_1a8e99e4-68b8-48c7-a9e6-76ceb7132fe7.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786794756287_1a8e99e4-68b8-48c7-a9e6-76ceb7132fe7.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1544351,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786881684521_f7d644ed-04a9-4d55-abf3-d8a50db5265a.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786881684521_f7d644ed-04a9-4d55-abf3-d8a50db5265a.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1420015,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786795497211_c447d00e-1f53-4b11-b68d-1005644a0bfa.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786795497211_c447d00e-1f53-4b11-b68d-1005644a0bfa.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 885422,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786806811001_3730a355-7b7c-4cb2-8622-6d8d7316ee6f.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786806811001_3730a355-7b7c-4cb2-8622-6d8d7316ee6f.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1093043,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786887844944_2de58741-8d32-46d3-a2e7-e527359d809e.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786887844944_2de58741-8d32-46d3-a2e7-e527359d809e.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 883296,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808447836_savannah-lopez-1780925220306-cum-in-mouth-v1-8b47d7cf.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808447836_savannah-lopez-1780925220306-cum-in-mouth-v1-8b47d7cf.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 793436,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808440359_abigail-thomas-1780925204505-cum-in-mouth-v1-7be2e614.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808440359_abigail-thomas-1780925204505-cum-in-mouth-v1-7be2e614.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 968302,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786884106224_b32b0bad-bb47-4cd3-83bf-586f25483ccc.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786884106224_b32b0bad-bb47-4cd3-83bf-586f25483ccc.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 993444,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808444084_willow-lopez-1780925196632-cum-in-mouth-v2-84d33023.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808444084_willow-lopez-1780925196632-cum-in-mouth-v2-84d33023.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 614638,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808461533_emma-flores-1780925184830-cum-in-mouth-v1-6b4a6cba.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808461533_emma-flores-1780925184830-cum-in-mouth-v1-6b4a6cba.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 914253,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786888601445_eebaf4ec-70ef-496a-b54b-581e18b4c4bb.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786888601445_eebaf4ec-70ef-496a-b54b-581e18b4c4bb.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1654760,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1788417960888_b3b912dd-2dba-44c1-ba41-bf59c6069aef.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1788417960888_b3b912dd-2dba-44c1-ba41-bf59c6069aef.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 988478,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808442185_victoria-allen-1780335494968-cum-in-mouth-v1-94ef6e02.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808442185_victoria-allen-1780335494968-cum-in-mouth-v1-94ef6e02.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1055538,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1788417066505_f00c9223-3d60-4817-897e-5b98d35930c1.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1788417066505_f00c9223-3d60-4817-897e-5b98d35930c1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 877878,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808466477_jade-hernandez-1780335399950-cum-in-mouth-v2-a4d3e683.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808466477_jade-hernandez-1780335399950-cum-in-mouth-v2-a4d3e683.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 776278,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808436709_daisy-li-1780335380438-cum-in-mouth-v1-474f5199.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808436709_daisy-li-1780335380438-cum-in-mouth-v1-474f5199.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 996056,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786888751521_c93dda64-4bf3-4849-b442-f15ed517b043.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786888751521_c93dda64-4bf3-4849-b442-f15ed517b043.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1381142,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1788528703851_04e23af6-b090-417b-9566-e27c2e148e55.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1788528703851_04e23af6-b090-417b-9566-e27c2e148e55.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 965335,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1788528704574_49ba094f-d1de-4a0e-8298-15a50e17bbc0.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1788528704574_49ba094f-d1de-4a0e-8298-15a50e17bbc0.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 972072,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786944882137_8dc1145e-fd4d-40ce-bbfd-8a597b52f6a8.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786944882137_8dc1145e-fd4d-40ce-bbfd-8a597b52f6a8.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 595361,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808462769_emma-scott-1780334007622-cum-in-mouth-v1-e16334f2.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808462769_emma-scott-1780334007622-cum-in-mouth-v1-e16334f2.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1109042,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808465161_savannah-zhang-1780334005486-cum-in-mouth-v1-8e29d76c.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808465161_savannah-zhang-1780334005486-cum-in-mouth-v1-8e29d76c.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 730177,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786889509334_b7c0adb2-f582-48bc-ab9a-849db715bfac.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786889509334_b7c0adb2-f582-48bc-ab9a-849db715bfac.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1172040,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1788417922547_51801bc9-39ad-4d5c-8b0f-d90a98cfb597.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1788417922547_51801bc9-39ad-4d5c-8b0f-d90a98cfb597.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1736868,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1788417061908_51aeb177-65a6-4a00-9885-4b23ac1a6be0.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1788417061908_51aeb177-65a6-4a00-9885-4b23ac1a6be0.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 862293,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786953589207_ccb4d131-e1b3-4e7f-89d1-dca6ac2650e5.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786953589207_ccb4d131-e1b3-4e7f-89d1-dca6ac2650e5.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1142225,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808441308_sophia-martin-1780333920483-cum-in-mouth-v1-4824b145.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808441308_sophia-martin-1780333920483-cum-in-mouth-v1-4824b145.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 806121,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1788418032304_2b147488-cbb4-4177-8bc3-49a8e116c093.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1788418032304_2b147488-cbb4-4177-8bc3-49a8e116c093.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1426348,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786890561340_5bc90242-a9a7-4396-9392-44b3c4242a80.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786890561340_5bc90242-a9a7-4396-9392-44b3c4242a80.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1450265,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1788417925030_2386ca21-fc30-4f0c-a7ff-8d29888798a5.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1788417925030_2386ca21-fc30-4f0c-a7ff-8d29888798a5.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 836039,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808459302_olivia-kumar-1780323835168-cum-in-mouth-v1-2fe370cb.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808459302_olivia-kumar-1780323835168-cum-in-mouth-v1-2fe370cb.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 719924,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786891633558_0d2956bb-3002-4c13-b99e-9350d59bb8bc.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786891633558_0d2956bb-3002-4c13-b99e-9350d59bb8bc.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1462606,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786812461043_e3ce3e2c-4eb6-4a3b-b181-c14b945539ca.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786812461043_e3ce3e2c-4eb6-4a3b-b181-c14b945539ca.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 955415,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786812919380_980cff49-5663-4437-8aad-af6567d35c02.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786812919380_980cff49-5663-4437-8aad-af6567d35c02.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1247754,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786946071301_97f22baf-8b68-4608-840e-afd969eef834.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786946071301_97f22baf-8b68-4608-840e-afd969eef834.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1157366,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/sophia-martin-1759956996391-avatar.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/sophia-martin-1759956996391-avatar.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 207457,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786814861440_df9adc45-aafb-4477-9753-8042ed7533a6.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786814861440_df9adc45-aafb-4477-9753-8042ed7533a6.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 544416,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786892406494_f405b992-0439-45f6-ab7f-a22b8acc19c3.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786892406494_f405b992-0439-45f6-ab7f-a22b8acc19c3.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1710109,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786818174899_9716887c-1842-4ad8-8c6d-396eaa876e5b.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786818174899_9716887c-1842-4ad8-8c6d-396eaa876e5b.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 662474,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786818461763_35e0af74-1a0c-4c8f-9444-d618e1bc419a.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786818461763_35e0af74-1a0c-4c8f-9444-d618e1bc419a.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1017657,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808467276_grace-harris-1782360718781-doggy-v1-9a908b4d.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808467276_grace-harris-1782360718781-doggy-v1-9a908b4d.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1471002,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786819358990_d3747fd0-1199-4900-82f1-025b97839769.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786819358990_d3747fd0-1199-4900-82f1-025b97839769.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 948486,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786819503018_ab4c398e-0d4e-4197-9870-e989e7a036aa.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786819503018_ab4c398e-0d4e-4197-9870-e989e7a036aa.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 714938,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786992739453_b82f4638-ef78-49bb-a4e8-1acd1cfd2aae.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786992739453_b82f4638-ef78-49bb-a4e8-1acd1cfd2aae.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1102197,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786820543575_5413daac-3103-4ea9-878c-52ce35bc2655.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786820543575_5413daac-3103-4ea9-878c-52ce35bc2655.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 656264,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786820983439_5e209ad0-516d-4d61-82e8-7428147115ed.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786820983439_5e209ad0-516d-4d61-82e8-7428147115ed.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 941831,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1788417081799_01ea3427-6984-4c06-91ed-6680b6b948f8.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1788417081799_01ea3427-6984-4c06-91ed-6680b6b948f8.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1128391,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/mariana-chen.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/mariana-chen.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 291038,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786822319189_b6101c36-64ac-4e4a-8deb-89a2ec21260f.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786822319189_b6101c36-64ac-4e4a-8deb-89a2ec21260f.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 784696,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787808445670_simone-daniels-1782360687462-cum-in-mouth-v1-6b80e061.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787808445670_simone-daniels-1782360687462-cum-in-mouth-v1-6b80e061.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 752182,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786822757837_405b1495-53ca-4eb7-9410-61cc7f859740.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786822757837_405b1495-53ca-4eb7-9410-61cc7f859740.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1300588,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/xin-martinez-training-1.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/xin-martinez-training-1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 228931,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787738513119_penelope-martin-1782360641881-reverse-cowgirl-v2-a02b95c1.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787738513119_penelope-martin-1782360641881-reverse-cowgirl-v2-a02b95c1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1372543,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786824771466_a86df486-7ef0-49bf-897e-eafeed8e69ac.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786824771466_a86df486-7ef0-49bf-897e-eafeed8e69ac.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 897718,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786825066632_2a19ded9-f636-4612-83ed-6a62e94045d2.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786825066632_2a19ded9-f636-4612-83ed-6a62e94045d2.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 629686,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1788432335895_8b310626-13fe-4285-a609-2f25d2f96f9a.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1788432335895_8b310626-13fe-4285-a609-2f25d2f96f9a.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1005006,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786825953091_e64f3b3c-9d89-49d0-979a-59305c4e35e3.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786825953091_e64f3b3c-9d89-49d0-979a-59305c4e35e3.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 818320,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/avery-mehta-training-1.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/avery-mehta-training-1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 194736,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786946375070_aaa5b8b6-45a1-499e-b432-c10986cb54c2.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786946375070_aaa5b8b6-45a1-499e-b432-c10986cb54c2.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1605417,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786826699471_6aefd48f-9873-4d6b-9d2b-cea5431ed825.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786826699471_6aefd48f-9873-4d6b-9d2b-cea5431ed825.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 506795,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786827730365_f7796fa3-7a72-4d8b-b317-c09e56d82c02.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786827730365_f7796fa3-7a72-4d8b-b317-c09e56d82c02.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1325660,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786893613467_11dc42fd-808a-45d9-a57d-154d4c66b985.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786893613467_11dc42fd-808a-45d9-a57d-154d4c66b985.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1804710,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786828024485_00211408-dbbb-4110-8df2-7bced98b4ad6.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786828024485_00211408-dbbb-4110-8df2-7bced98b4ad6.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 827572,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/siya-moore-preview.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/siya-moore-preview.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 242440,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786894657289_0cc37ebe-c079-40e0-a53e-b4d16be8d860.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786894657289_0cc37ebe-c079-40e0-a53e-b4d16be8d860.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1248461,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786829065468_10e67576-d340-496c-8e86-3d2f314e8454.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786829065468_10e67576-d340-496c-8e86-3d2f314e8454.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 676108,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786830410413_0d09406a-7712-458b-9b34-c4490d7f2469.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786830410413_0d09406a-7712-458b-9b34-c4490d7f2469.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1006789,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786956672865_ff22936b-b88d-46e1-818b-d914677dbc42.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786956672865_ff22936b-b88d-46e1-818b-d914677dbc42.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 920280,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/victoria-yamamoto-training-1.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/victoria-yamamoto-training-1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 249708,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786833524196_99dcc156-0f87-4376-aad5-5898afb3fa81.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786833524196_99dcc156-0f87-4376-aad5-5898afb3fa81.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 766866,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786947335065_6035e8cf-55d0-474c-bf5a-217cd749d360.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786947335065_6035e8cf-55d0-474c-bf5a-217cd749d360.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1039867,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786834419322_852630a8-7730-4ffe-8a33-5be31ded02c4.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786834419322_852630a8-7730-4ffe-8a33-5be31ded02c4.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1051477,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787019866464_43eb40b2-a7a4-42ba-af40-0379946d8fb1.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787019866464_43eb40b2-a7a4-42ba-af40-0379946d8fb1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 744519,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786834561218_f23fcf2d-b1d5-41c8-88a4-b8ec6a888a7b.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786834561218_f23fcf2d-b1d5-41c8-88a4-b8ec6a888a7b.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 541781,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786835302852_bb120513-81e0-4a28-adc7-e259f77b89b1.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786835302852_bb120513-81e0-4a28-adc7-e259f77b89b1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 690054,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/ava-zhang-1759915186958-training-1.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/ava-zhang-1759915186958-training-1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 245678,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786896019466_6a713829-d21d-46a6-90b0-2edf37392e1a.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786896019466_6a713829-d21d-46a6-90b0-2edf37392e1a.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 2059941,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786837402046_a1685539-906c-48c7-9677-8a4fea54aec2.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786837402046_a1685539-906c-48c7-9677-8a4fea54aec2.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 723729,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786837696226_70ac22af-5741-41e5-a6d4-5fd53755c567.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786837696226_70ac22af-5741-41e5-a6d4-5fd53755c567.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 521398,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786896630598_7c109484-66d3-40ff-8f9f-9c918a29ae8d.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786896630598_7c109484-66d3-40ff-8f9f-9c918a29ae8d.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 2238788,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786838290165_154dde7e-a5cd-46b5-8e44-afc4e8b57647.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786838290165_154dde7e-a5cd-46b5-8e44-afc4e8b57647.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 964920,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/khadija-wu-preview.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/khadija-wu-preview.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 240931,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/lily-yang-training-1.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/lily-yang-training-1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 271518,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786839605775_599ae07e-a8a1-4514-a40e-61a6ac7611b6.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786839605775_599ae07e-a8a1-4514-a40e-61a6ac7611b6.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1008686,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786840046882_ae220bad-9f36-4c02-b66c-530ca3582a90.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786840046882_ae220bad-9f36-4c02-b66c-530ca3582a90.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1620750,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786897839283_cca43ddf-0f12-4e0a-8443-c8c36a3f8db1.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786897839283_cca43ddf-0f12-4e0a-8443-c8c36a3f8db1.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 2100588,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786840780915_48014ff1-5af0-4a58-9157-83f3e298cc70.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786840780915_48014ff1-5af0-4a58-9157-83f3e298cc70.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 844526,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/hannah-ramirez.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/hannah-ramirez.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 224236,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786842024499_92e70895-2906-419a-8967-edaf414302a4.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786842024499_92e70895-2906-419a-8967-edaf414302a4.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 753553,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786898441643_372f20be-2481-4638-a7ab-2f7527e69db6.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786898441643_372f20be-2481-4638-a7ab-2f7527e69db6.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1612496,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786842923948_4c6d7888-fddf-4bc3-a569-21d92dfc2b66.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786842923948_4c6d7888-fddf-4bc3-a569-21d92dfc2b66.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 705595,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/rhea-hassan-preview.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/rhea-hassan-preview.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 286833,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786899044958_ce113d84-07fd-45e0-b622-35e032ef6ae5.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786899044958_ce113d84-07fd-45e0-b622-35e032ef6ae5.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1652790,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786846670261_2874b56f-0c30-415f-8659-4b23992e40df.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786846670261_2874b56f-0c30-415f-8659-4b23992e40df.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 800163,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786958536193_1fbfad8d-e014-46fc-8bca-4955518cd4d6.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786958536193_1fbfad8d-e014-46fc-8bca-4955518cd4d6.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1338913,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786847877626_afda745e-4472-4d4c-9f82-e016e239148b.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786847877626_afda745e-4472-4d4c-9f82-e016e239148b.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 885448,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786854738086_fe200917-4a32-4e5e-9787-cb5579f85107.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786854738086_fe200917-4a32-4e5e-9787-cb5579f85107.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1197127,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/li-smith-preview.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/li-smith-preview.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 254499,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/elisa.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/elisa.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 211969,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786850693618_be9ee4c8-ae83-40f1-b3a8-c20177d30a00.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786850693618_be9ee4c8-ae83-40f1-b3a8-c20177d30a00.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 674627,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786901353478_19be6d27-0dee-4e70-b080-a1f4f7549c49.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786901353478_19be6d27-0dee-4e70-b080-a1f4f7549c49.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1454178,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1786851140034_4f86ca53-de7a-41e1-89f3-062ab0b9d449.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1786851140034_4f86ca53-de7a-41e1-89f3-062ab0b9d449.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 889116,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787013958466_62a9369a-b71c-4dd5-b6ac-b03052b010a4.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787013958466_62a9369a-b71c-4dd5-b6ac-b03052b010a4.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1284798,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787014416695_c5c5a655-174c-44dc-9533-5477c38595de.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787014416695_c5c5a655-174c-44dc-9533-5477c38595de.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 756347,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787015290075_b95cee25-e1c1-4be7-b3da-e7ad422b8e8f.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787015290075_b95cee25-e1c1-4be7-b3da-e7ad422b8e8f.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 927412,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/evelyn-gonzalez-preview.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/evelyn-gonzalez-preview.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 274873,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/fatima-perez-training-2.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/fatima-perez-training-2.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 291525,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787017749629_bd30bb0f-41c3-43f9-8ff9-61bc4165a149.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787017749629_bd30bb0f-41c3-43f9-8ff9-61bc4165a149.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 1596153,
+    "source": "live"
+  },
+  {
+    "url": "https://cdn.selira.ai/videos/1787018216024_41bdd1b5-ad59-4dd3-a6d7-667a4bcc7660.mp4",
+    "local": "/_ext/cdn.selira.ai/videos/1787018216024_41bdd1b5-ad59-4dd3-a6d7-667a4bcc7660.mp4",
+    "kind": "media",
+    "contentType": "video/mp4",
+    "size": 949148,
+    "source": "live"
+  }
+]

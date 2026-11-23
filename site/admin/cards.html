@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>GrinDroid Admin - Display Cards</title>
+  <style>
+    :root { --bg:#0b0710; --panel:#120a18; --panel2:#160f1c; --text:#fff7fa; --muted:#cdbfd8; --pink:#ff2e88; --yellow:#ffd166; --red:#ff4d4d; --line:#3a2030; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family: Inter, system-ui, sans-serif; }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 18px; }
+    h1 { margin: 0 0 6px; font-family: "Playfair Display", Georgia, serif; }
+    .sub { color: var(--muted); margin: 0 0 14px; }
+    .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin: 12px 0; }
+    .pill { border:1px solid var(--yellow); color:var(--yellow); border-radius:999px; padding:4px 10px; font-size:12px; }
+    .btn { background: linear-gradient(135deg,var(--pink),var(--red)); color:#fff; border:1px solid var(--red); border-radius:10px; padding:8px 12px; cursor:pointer; font-weight:600; }
+    .btn.alt { background:#24162f; color:#f2e9f8; }
+    .btn:disabled { opacity:.5; cursor:not-allowed; }
+    .grid { display:grid; grid-template-columns: 1.15fr .85fr; gap:14px; }
+    @media (max-width: 980px){ .grid{ grid-template-columns:1fr; } }
+    .panel { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:12px; }
+    .tabs { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
+    .tab { background:#1b1224; color:#e9dff2; border:1px solid var(--red); border-radius:999px; padding:6px 10px; font-size:12px; cursor:pointer; }
+    .tab.active { background: var(--pink); color:#fff; }
+    .list { display:flex; flex-direction:column; gap:8px; max-height: 70vh; overflow:auto; }
+    .card { background:var(--panel2); border:1px solid #332038; border-radius:12px; padding:10px; }
+    .card.sel { border-color: var(--yellow); box-shadow: inset 0 0 0 1px rgba(255,209,102,.2); }
+    .card-head { display:flex; gap:8px; align-items:center; justify-content:space-between; margin-bottom:8px; }
+    .num { display:inline-flex; align-items:center; justify-content:center; min-width:28px; height:28px; border-radius:999px; border:1px solid var(--yellow); color:var(--yellow); font-weight:700; font-size:12px; }
+    .row { display:grid; grid-template-columns: 1fr 1fr; gap:8px; }
+    label { font-size:12px; color:var(--muted); display:block; margin-bottom:4px; }
+    input, select, textarea { width:100%; background:#0b0710; color:var(--text); border:1px solid #5a2a40; border-radius:10px; padding:8px 10px; }
+    textarea { min-height: 70px; resize: vertical; }
+    .preview { border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#0b0710; }
+    .preview img { width:100%; aspect-ratio: 2/3; object-fit: cover; display:block; background:#050308; }
+    .meta { padding:10px; }
+    .status { margin-top:8px; color:var(--muted); font-size:13px; white-space:pre-wrap; }
+    .ok { color:#7dffb2; } .err { color:#ff8fa3; }
+    .warn { background:#1b1224; border:1px dashed #5a2a40; border-radius:10px; padding:10px; color:#e9dff2; font-size:13px; }
+    .small { font-size:12px; color:var(--muted); }
+    .inline { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>GrinDroid Admin: Display Cards</h1>
+    <p class="sub">Local admin view for numbered card editing and preview. Intended for localhost/admin use only. Use pre-screened 21+ non-illegal assets only.</p>
+
+    <div class="bar">
+      <span class="pill" id="modePill">Mode: loading…</span>
+      <span class="pill">21+ watermark required</span>
+      <button class="btn" id="reloadBtn">Reload</button>
+      <button class="btn" id="saveBtn">Save</button>
+      <button class="btn alt" id="exportBtn">Export JSON</button>
+      <button class="btn alt" id="addBtn">Add Blank Slot</button>
+    </div>
+
+    <div class="warn" id="accessNote">
+      Access note: for zero-trust/local-only use, run this via the local admin server (<code>node scripts/admin-cards-server.mjs</code>) which binds to <code>127.0.0.1</code> and enables file save. If opened statically, you can still preview/edit/export JSON manually.
+    </div>
+
+    <div class="grid" style="margin-top:12px">
+      <div class="panel">
+        <div class="tabs" id="tabs"></div>
+        <div class="list" id="list"></div>
+      </div>
+      <div class="panel">
+        <h3 style="margin:0 0 8px">Preview Pane</h3>
+        <div class="preview">
+          <img id="previewImg" alt="Card preview" src="" />
+          <div class="meta">
+            <div><strong id="previewTitle">No card selected</strong></div>
+            <div class="small" id="previewMeta"></div>
+            <div class="small" id="previewPath"></div>
+          </div>
+        </div>
+        <div class="status" id="status"></div>
+        <div style="margin-top:12px">
+          <label for="raw">Raw JSON (selected group)</label>
+          <textarea id="raw" spellcheck="false"></textarea>
+          <div class="inline" style="margin-top:8px">
+            <button class="btn alt" id="applyRawBtn">Apply Raw to Group</button>
+            <button class="btn alt" id="formatRawBtn">Format Raw</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const DATA_PATH = '/data/grindroid-display-cards.json';
+      const ADMIN_API = '/__admin/cards';
+      const tabsEl = document.getElementById('tabs');
+      const listEl = document.getElementById('list');
+      const rawEl = document.getElementById('raw');
+      const statusEl = document.getElementById('status');
+      const modePill = document.getElementById('modePill');
+      const previewImg = document.getElementById('previewImg');
+      const previewTitle = document.getElementById('previewTitle');
+      const previewMeta = document.getElementById('previewMeta');
+      const previewPath = document.getElementById('previewPath');
+
+      let state = null;
+      let group = 'sfw';
+      let selectedIndex = 0;
+      let canSave = false;
+
+      function setStatus(msg, cls) {
+        statusEl.className = 'status ' + (cls || '');
+        statusEl.textContent = msg || '';
+      }
+      function esc(s){ return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+      async function detectMode() {
+        try {
+          const r = await fetch(ADMIN_API, { method: 'GET' });
+          if (r.ok) { canSave = true; modePill.textContent = 'Mode: admin API (save enabled, localhost)'; return 'api'; }
+        } catch (_) {}
+        canSave = false;
+        modePill.textContent = 'Mode: preview/export only (no write API)';
+        document.getElementById('saveBtn').disabled = true;
+        return 'static';
+      }
+
+      async function load() {
+        await detectMode();
+        let data;
+        try {
+          if (canSave) {
+            const r = await fetch(ADMIN_API);
+            if (!r.ok) throw new Error('Admin API load failed: ' + r.status);
+            data = await r.json();
+          } else {
+            const r = await fetch(DATA_PATH, { cache: 'no-store' });
+            if (!r.ok) throw new Error('Load failed: ' + r.status);
+            data = await r.json();
+          }
+          state = data;
+          if (!state.display) state.display = { sfw: [], nsfw: [], blank: [] };
+          ['sfw','nsfw','blank'].forEach(k => { if (!Array.isArray(state.display[k])) state.display[k] = []; });
+          render();
+          setStatus('Loaded cards.', 'ok');
+        } catch (e) {
+          setStatus('Load error: ' + e.message, 'err');
+        }
+      }
+
+      function currentList() { return (state && state.display && state.display[group]) || []; }
+
+      function renderTabs() {
+        const groups = ['sfw','nsfw','blank'];
+        tabsEl.innerHTML = groups.map(g => {
+          const count = (state?.display?.[g] || []).length;
+          return `<button class="tab ${g===group?'active':''}" data-g="${g}">${g.toUpperCase()} (${count})</button>`;
+        }).join('');
+        tabsEl.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
+          group = b.dataset.g; selectedIndex = 0; render();
+        }));
+      }
+
+      function renderList() {
+        const items = currentList();
+        if (!items.length) { listEl.innerHTML = '<div class="small">No cards in this group.</div>'; rawEl.value = '[]'; updatePreview(); return; }
+        if (selectedIndex >= items.length) selectedIndex = items.length - 1;
+        listEl.innerHTML = items.map((c, i) => {
+          const sel = i === selectedIndex ? ' sel' : '';
+          return `<div class="card${sel}" data-i="${i}">
+            <div class="card-head">
+              <div class="inline"><span class="num">#${i+1}</span><strong>${esc(c.label || c.slot || 'Untitled')}</strong></div>
+              <div class="inline">
+                <button class="btn alt" data-act="up" data-i="${i}">↑</button>
+                <button class="btn alt" data-act="down" data-i="${i}">↓</button>
+                <button class="btn alt" data-act="del" data-i="${i}">Delete</button>
+              </div>
+            </div>
+            <div class="row">
+              <div><label>Slot</label><input data-f="slot" data-i="${i}" value="${esc(c.slot || '')}"></div>
+              <div><label>Label</label><input data-f="label" data-i="${i}" value="${esc(c.label || '')}"></div>
+            </div>
+            <div class="row" style="margin-top:8px">
+              <div><label>Image/Video Src</label><input data-f="src" data-i="${i}" value="${esc(c.src || '')}"></div>
+              <div><label>NSFW (adult 21+)</label>
+                <select data-f="nsfw" data-i="${i}">
+                  <option value="false" ${!c.nsfw ? 'selected':''}>false</option>
+                  <option value="true" ${c.nsfw ? 'selected':''}>true</option>
+                </select>
+              </div>
+            </div>
+          </div>`;
+        }).join('');
+
+        listEl.querySelectorAll('.card').forEach(el => el.addEventListener('click', (e) => {
+          if (e.target.closest('button') || e.target.closest('input') || e.target.closest('select')) return;
+          selectedIndex = Number(el.dataset.i); render();
+        }));
+        listEl.querySelectorAll('button[data-act]').forEach(btn => btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const i = Number(btn.dataset.i); const act = btn.dataset.act; const arr = currentList();
+          if (act === 'up' && i > 0) { [arr[i-1], arr[i]] = [arr[i], arr[i-1]]; selectedIndex = i-1; }
+          if (act === 'down' && i < arr.length - 1) { [arr[i+1], arr[i]] = [arr[i], arr[i+1]]; selectedIndex = i+1; }
+          if (act === 'del') { arr.splice(i,1); selectedIndex = Math.max(0, i-1); }
+          render();
+        }));
+        listEl.querySelectorAll('input[data-f],select[data-f]').forEach(inp => inp.addEventListener('input', () => {
+          const i = Number(inp.dataset.i); const f = inp.dataset.f; const arr = currentList();
+          if (!arr[i]) return;
+          if (f === 'nsfw') arr[i][f] = inp.value === 'true'; else arr[i][f] = inp.value;
+          if (i === selectedIndex) updatePreview();
+          rawEl.value = JSON.stringify(arr, null, 2);
+        }));
+
+        rawEl.value = JSON.stringify(items, null, 2);
+        updatePreview();
+      }
+
+      function updatePreview() {
+        const item = currentList()[selectedIndex];
+        if (!item) { previewImg.src = ''; previewTitle.textContent = 'No card selected'; previewMeta.textContent = ''; previewPath.textContent = ''; return; }
+        previewImg.src = item.src || '';
+        previewImg.onerror = () => { previewImg.removeAttribute('src'); };
+        previewTitle.textContent = `#${selectedIndex+1} ${item.label || item.slot || 'Untitled'}`;
+        previewMeta.textContent = `Group: ${group.toUpperCase()} | Slot: ${item.slot || '-'} | NSFW: ${!!item.nsfw} | 21+`;
+        previewPath.textContent = item.src || '';
+      }
+
+      function render() { renderTabs(); renderList(); }
+
+      async function save() {
+        if (!canSave) { setStatus('Save unavailable in static mode. Use Export JSON and replace site/data/grindroid-display-cards.json.', 'err'); return; }
+        try {
+          const r = await fetch(ADMIN_API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(state, null, 2) });
+          const j = await r.json().catch(()=>({}));
+          if (!r.ok) throw new Error(j.error || ('Save failed: ' + r.status));
+          setStatus('Saved to ' + (j.path || 'cards data file') + '.', 'ok');
+        } catch (e) { setStatus('Save error: ' + e.message, 'err'); }
+      }
+
+      function exportJson() {
+        const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+        const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'grindroid-display-cards.json'; a.click(); URL.revokeObjectURL(a.href);
+        setStatus('Exported JSON.', 'ok');
+      }
+
+      function addBlank() {
+        const arr = state.display[group];
+        const n = arr.length + 1;
+        arr.push({ slot: `${group}-${n}`, label: `${group.toUpperCase()} Slot ${n}`, src: '/images/grindroid-cards/blank-1.svg', nsfw: group === 'nsfw' });
+        selectedIndex = arr.length - 1;
+        render();
+      }
+
+      document.getElementById('reloadBtn').addEventListener('click', load);
+      document.getElementById('saveBtn').addEventListener('click', save);
+      document.getElementById('exportBtn').addEventListener('click', exportJson);
+      document.getElementById('addBtn').addEventListener('click', addBlank);
+      document.getElementById('applyRawBtn').addEventListener('click', () => {
+        try {
+          const parsed = JSON.parse(rawEl.value);
+          if (!Array.isArray(parsed)) throw new Error('Raw JSON must be an array for the selected group.');
+          state.display[group] = parsed; selectedIndex = 0; render(); setStatus('Applied raw JSON to group.', 'ok');
+        } catch (e) { setStatus('Raw apply error: ' + e.message, 'err'); }
+      });
+      document.getElementById('formatRawBtn').addEventListener('click', () => {
+        try { rawEl.value = JSON.stringify(JSON.parse(rawEl.value), null, 2); setStatus('Formatted raw JSON.', 'ok'); } catch(e){ setStatus('Format error: ' + e.message, 'err'); }
+      });
+
+      load();
+    })();
+  </script>
+</body>
+</html>

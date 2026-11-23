@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff2e88"/>
+      <stop offset="1" stop-color="#ff4d4d"/>
+    </linearGradient>
+  </defs>
+  <!-- dark rounded tile -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#0b0710"/>
+  <!-- red neon outline -->
+  <rect x="28" y="28" width="456" height="456" rx="100" fill="none" stroke="#ff4d4d" stroke-width="10"/>
+  <!-- chat bubble: the trolley car -->
+  <path d="M128 176 h256 a40 40 0 0 1 40 40 v96 a40 40 0 0 1 -40 40 h-148 l-64 56 v-56 h-44 a40 40 0 0 1 -40 -40 v-96 a40 40 0 0 1 40 -40 z" fill="url(#tg)"/>
+  <!-- yellow lightning bolt: the spark -->
+  <path d="M282 196 l-84 96 h48 l-20 76 84 -100 h-50 l22 -72 z" fill="#ffd166"/>
+  <!-- wheels -->
+  <circle cx="180" cy="404" r="18" fill="#ffd166"/>
+  <circle cx="332" cy="404" r="18" fill="#ffd166"/>
+</svg>

@@ -1,0 +1,27 @@
+
+Γû╕ / ┬╖ desktop 1440├ù900
+  Γ£ô lowest 99.46% over 35 screens ┬╖ height 30695 vs 30653
+
+Γû╕ / ┬╖ phone 390├ù844
+  Γ£ô lowest 97.67% over 40 screens ┬╖ height 38123 vs 38103
+
+Page    Viewport  Screens  Lowest  Average  Height (original ΓåÆ remake)  Noise left out
+home    desktop   35       99.46%  99.46%   30695 ΓåÆ 30653               0.0%
+home    phone     40       97.67%  97.67%   38123 ΓåÆ 38103               0.0%
+motion  desktop   24       98.81%                                       0.0%
+
+Pass mark: every screen ΓëÑ 98%, every motion frame ΓëÑ 95%, page heights within 4 px.
+SCORE: NOT YET (42 to fix)
+  - home desktop: page height 30653px, original 30695px
+  - home phone screen 1: 97.67%
+  - home phone screen 2: 97.67%
+  - home phone screen 3: 97.67%
+  - home phone screen 4: 97.67%
+  - home phone screen 5: 97.67%
+  - home phone screen 6: 97.67%
+  - home phone screen 7: 97.67%
+  - home phone screen 8: 97.67%
+  - home phone screen 9: 97.67%
+  - home phone screen 10: 97.67%
+  - home phone screen 11: 97.67%
+Diff images (original | remake | red = different, blue = noise left out): remake/score/

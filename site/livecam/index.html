@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Live Call - GrinDroid.ai</title>
+  <link rel="stylesheet" href="/css/selira-v2.css">
+  <link rel="stylesheet" href="/css/trolly.css">
+  <style>
+    body{margin:0;background:#0b0710;color:#fff7fa;font-family:Inter,system-ui,sans-serif}
+    .wrap{max-width:980px;margin:0 auto;padding:28px 20px}
+    .card{background:#120a18;border:1px solid #3a2030;border-radius:16px;padding:20px;margin-top:16px}
+    h1{font-family:"Playfair Display",Georgia,serif;margin:0 0 8px}
+    .muted{color:#cdbfd8}
+    .pill{display:inline-block;border:1px solid #ffd166;color:#ffd166;border-radius:999px;padding:4px 10px;font-size:12px;margin:0 8px 10px 0}
+    .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+    @media (max-width:860px){.grid{grid-template-columns:1fr}}
+    video{width:100%;aspect-ratio:16/10;background:#050308;border:1px solid #4a2940;border-radius:12px;object-fit:cover}
+    .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    button,.btn{display:inline-block;padding:10px 14px;border-radius:10px;border:1px solid #ff4d4d;background:linear-gradient(135deg,#ff2e88,#ff4d4d);color:#fff;text-decoration:none;font-weight:700;cursor:pointer}
+    button.alt,.btn.alt{background:#24162f;color:#f2e9f8}
+    button:disabled{opacity:.5;cursor:not-allowed}
+    .status{margin-top:10px;font-size:14px;color:#e9dff2}
+    .ok{color:#7dffb2}.err{color:#ff8fa3}
+    ul{margin:8px 0 0 18px;color:#d9cfe3}
+    code{color:#ffd166}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="pill">GrinDroid.ai</span><span class="pill">21+ Local Build</span>
+    <h1>Live Call</h1>
+    <p class="muted">Local browser-based live call/camera preview. No external redirect. For adults (21+) only.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h2 style="margin:0 0 10px;font-size:18px">Local Preview</h2>
+        <video id="localVideo" autoplay playsinline muted></video>
+        <div class="row">
+          <button id="startBtn">Start Call (Camera/Mic)</button>
+          <button id="stopBtn" class="alt" disabled>End Call</button>
+          <button id="muteBtn" class="alt" disabled>Mute Mic</button>
+          <button id="camBtn" class="alt" disabled>Turn Camera Off</button>
+        </div>
+        <div id="status" class="status">Ready. Click <strong>Start Call</strong> to request camera/microphone access in your browser.</div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 10px;font-size:18px">Session Info</h2>
+        <p class="muted" style="margin-top:0">This local call view uses your device media in-browser (WebRTC <code>getUserMedia</code>). It does not create an external call by itself.</p>
+        <ul>
+          <li>Adults 21+ only (age gate applies to adult content areas).</li>
+          <li>Camera/mic permissions are controlled by your browser.</li>
+          <li>Use <strong>End Call</strong> to stop all local tracks.</li>
+        </ul>
+        <div class="row">
+          <a class="btn alt" href="/">Back to Explore</a>
+          <a class="btn alt" href="/chat">Open Chat</a>
+        </div>
+        <div class="card" style="margin-top:14px;padding:12px">
+          <strong>Display cards (safe placeholders)</strong>
+          <div class="muted" style="margin-top:6px;font-size:13px">Pre-screened placeholder set available at <code>/images/grindroid-cards/</code> (4 SFW, 4 NSFW, blanks) with 21+ watermark.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/trolly-config.js"></script>
+  <script src="/js/trolly-upgrades.js"></script>
+  <script>
+    (function () {
+      const video = document.getElementById('localVideo');
+      const startBtn = document.getElementById('startBtn');
+      const stopBtn = document.getElementById('stopBtn');
+      const muteBtn = document.getElementById('muteBtn');
+      const camBtn = document.getElementById('camBtn');
+      const status = document.getElementById('status');
+      let stream = null;
+      let audioEnabled = true;
+      let videoEnabled = true;
+
+      function setStatus(msg, cls) {
+        status.className = 'status ' + (cls || '');
+        status.innerHTML = msg;
+      }
+
+      function updateButtons(active) {
+        startBtn.disabled = active;
+        stopBtn.disabled = !active;
+        muteBtn.disabled = !active;
+        camBtn.disabled = !active;
+        if (!active) {
+          muteBtn.textContent = 'Mute Mic';
+          camBtn.textContent = 'Turn Camera Off';
+          audioEnabled = true;
+          videoEnabled = true;
+        }
+      }
+
+      async function startCall() {
+        try {
+          setStatus('Requesting camera/microphone access…');
+          stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+          video.srcObject = stream;
+          await video.play().catch(() => {});
+          updateButtons(true);
+          setStatus('Live call active (local preview).', 'ok');
+        } catch (e) {
+          setStatus('Could not start call: ' + (e && e.message ? e.message : e), 'err');
+          updateButtons(false);
+        }
+      }
+
+      function stopCall() {
+        try {
+          if (stream) {
+            stream.getTracks().forEach(t => t.stop());
+            stream = null;
+          }
+        } catch (_) {}
+        video.srcObject = null;
+        updateButtons(false);
+        setStatus('Call ended. Local media tracks stopped.', 'ok');
+      }
+
+      function toggleMute() {
+        if (!stream) return;
+        audioEnabled = !audioEnabled;
+        stream.getAudioTracks().forEach(t => t.enabled = audioEnabled);
+        muteBtn.textContent = audioEnabled ? 'Mute Mic' : 'Unmute Mic';
+        setStatus(audioEnabled ? 'Microphone on.' : 'Microphone muted.', 'ok');
+      }
+
+      function toggleCam() {
+        if (!stream) return;
+        videoEnabled = !videoEnabled;
+        stream.getVideoTracks().forEach(t => t.enabled = videoEnabled);
+        camBtn.textContent = videoEnabled ? 'Turn Camera Off' : 'Turn Camera On';
+        setStatus(videoEnabled ? 'Camera on.' : 'Camera off.', 'ok');
+      }
+
+      startBtn.addEventListener('click', startCall);
+      stopBtn.addEventListener('click', stopCall);
+      muteBtn.addEventListener('click', toggleMute);
+      camBtn.addEventListener('click', toggleCam);
+      window.addEventListener('beforeunload', stopCall);
+    })();
+  </script>
+</body>
+</html>

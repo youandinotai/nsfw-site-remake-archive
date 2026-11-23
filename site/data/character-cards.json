@@ -1,0 +1,404 @@
+{
+  "cards": [
+    {
+      "id": "char_ava_flores",
+      "name": "Ava Flores",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "ava flores"
+      ],
+      "avatar": "/images/avatars/ava-flores.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_sophia_jackson",
+      "name": "Sophia Jackson",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "sophia jackson"
+      ],
+      "avatar": "/images/avatars/sophia-jackson.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_charlotte_brown",
+      "name": "Charlotte Brown",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "charlotte brown"
+      ],
+      "avatar": "/images/avatars/charlotte-brown.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_violet_rodriguez",
+      "name": "Violet Rodriguez",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "violet rodriguez"
+      ],
+      "avatar": "/images/avatars/violet-rodriguez.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_yuna_sato",
+      "name": "Yuna Sato",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "yuna sato"
+      ],
+      "avatar": "/images/avatars/yuna-sato.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_willow_moore",
+      "name": "Willow Moore",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "willow moore"
+      ],
+      "avatar": "/images/avatars/willow-moore.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_grace_hernandez",
+      "name": "Grace Hernandez",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "grace hernandez"
+      ],
+      "avatar": "/images/avatars/grace-hernandez.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_lily_garcia",
+      "name": "Lily Garcia",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "lily garcia"
+      ],
+      "avatar": "/images/avatars/lily-garcia.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_amara_okafor",
+      "name": "Amara Okafor",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "amara okafor"
+      ],
+      "avatar": "/images/avatars/amara-okafor.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_chiara_romano",
+      "name": "Chiara Romano",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "chiara romano"
+      ],
+      "avatar": "/images/avatars/chiara-romano.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_li_smith",
+      "name": "Li Smith",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "li smith"
+      ],
+      "avatar": "/images/avatars/li-smith.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_lily_yang",
+      "name": "Lily Yang",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "lily yang"
+      ],
+      "avatar": "/images/avatars/lily-yang.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_scarlett_hayes",
+      "name": "Scarlett Hayes",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "scarlett hayes"
+      ],
+      "avatar": "/images/avatars/scarlett-hayes.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_rina_kusuma",
+      "name": "Rina Kusuma",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "rina kusuma"
+      ],
+      "avatar": "/images/avatars/rina-kusuma.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_imani_grant",
+      "name": "Imani Grant",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "imani grant"
+      ],
+      "avatar": "/images/avatars/imani-grant.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_zoe_wright",
+      "name": "Zoe Wright",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "zoe wright"
+      ],
+      "avatar": "/images/avatars/zoe-wright.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_priya_sharma",
+      "name": "Priya Sharma",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "priya sharma"
+      ],
+      "avatar": "/images/avatars/priya-sharma.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_dalia_rahman",
+      "name": "Dalia Rahman",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "dalia rahman"
+      ],
+      "avatar": "/images/avatars/dalia-rahman.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_shauna_grant",
+      "name": "Shauna Grant",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "shauna grant"
+      ],
+      "avatar": "/images/avatars/shauna-grant.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_lily_young",
+      "name": "Lily Young",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "lily young"
+      ],
+      "avatar": "/images/avatars/lily-young.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_nadia_volkova",
+      "name": "Nadia Volkova",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "nadia volkova"
+      ],
+      "avatar": "/images/avatars/nadia-volkova.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_nadia_haddad",
+      "name": "Nadia Haddad",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "nadia haddad"
+      ],
+      "avatar": "/images/avatars/nadia-haddad.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_chloe_davis",
+      "name": "Chloe Davis",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "chloe davis"
+      ],
+      "avatar": "/images/avatars/chloe-davis.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_lily_smith",
+      "name": "Lily Smith",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "lily smith"
+      ],
+      "avatar": "/images/avatars/lily-smith.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_jiwoo_han",
+      "name": "Ji-woo Han",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "ji-woo han"
+      ],
+      "avatar": "/images/avatars/jiwoo-han.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_grace_baker",
+      "name": "Grace Baker",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "grace baker"
+      ],
+      "avatar": "/images/avatars/grace-baker.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_isabella_johnson",
+      "name": "Isabella Johnson",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "isabella johnson"
+      ],
+      "avatar": "/images/avatars/isabella-johnson.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_meera_ramirez",
+      "name": "Meera Ramirez",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "meera ramirez"
+      ],
+      "avatar": "/images/avatars/meera-ramirez.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_zara_mensah",
+      "name": "Zara Mensah",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "zara mensah"
+      ],
+      "avatar": "/images/avatars/zara-mensah.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_aurora_ricci",
+      "name": "Aurora Ricci",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "aurora ricci"
+      ],
+      "avatar": "/images/avatars/aurora-ricci.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_julia_deboer",
+      "name": "Julia de Boer",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "julia de boer"
+      ],
+      "avatar": "/images/avatars/julia-deboer.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_willow_baker",
+      "name": "Willow Baker",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "willow baker"
+      ],
+      "avatar": "/images/avatars/willow-baker.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_sofia_romano",
+      "name": "Sofia Romano",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "sofia romano"
+      ],
+      "avatar": "/images/avatars/sofia-romano.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_harper_kumar",
+      "name": "Harper Kumar",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "harper kumar"
+      ],
+      "avatar": "/images/avatars/harper-kumar.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_fatima_perez",
+      "name": "Fatima Perez",
+      "type": "character",
+      "lora": "NsfwPovAllInOneLoraSdxl-000009MINI.safetensors",
+      "triggerWords": [
+        "fatima perez",
+        "blowjob",
+        "doggy style"
+      ],
+      "avatar": "/images/avatars/fatima-perez.png",
+      "nsfw": true
+    },
+    {
+      "id": "char_test_character_1795216757106",
+      "name": "Test Character",
+      "type": "character",
+      "lora": null,
+      "triggerWords": [
+        "test character"
+      ],
+      "avatar": null,
+      "nsfw": true,
+      "persona": "You are Test Character, a friendly adult.",
+      "createdAt": "2026-11-20T23:19:17.106Z"
+    }
+  ]
+}

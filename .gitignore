@@ -1,0 +1,17 @@
+node_modules/
+.vercel
+.DS_Store
+# Working files that are large or private: the response recording, raw screenshots, the passcode.
+remake/.cache/
+remake/original/
+remake/score/*.png
+remake/rendered/
+remake/ship.json
+node_modules/
+.remake-cache/
+remake/serve-log.txt
+remake/apply-log.txt
+remake/board-log.txt
+remake/score-phone.txt
+*.log
+.DS_Store

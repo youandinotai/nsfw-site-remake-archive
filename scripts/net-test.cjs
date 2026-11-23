@@ -1,0 +1,14 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({headless:true});const p=await b.newPage();
+p.on('console',m=>console.log('CONSOLE',m.type(),m.text()));
+p.on('requestfailed',r=>console.log('REQFAIL',r.url(),r.failure().errorText));
+p.on('response',r=>{ if(r.url().includes('chat/completions')||r.url().includes('/api/chat')) console.log('RESP',r.status(),r.url()); });
+await p.goto('http://127.0.0.1:4317',{waitUntil:'domcontentloaded'});await p.waitForTimeout(2000);
+const btn=p.locator('.age-btn-confirm');if(await btn.count()) await btn.click();await p.waitForTimeout(1500);
+await p.click('#trolly-upgrades-fab');await p.waitForSelector('#trolly-upgrades-panel.open',{timeout:10000});
+await p.click('.trolly-u-tab[data-tab="arcs"]');await p.fill('#trolly-arc-title','Smoke Arc');await p.fill('#trolly-arc-notes','Smoke test recap generation.');
+await p.click('#trolly-arc-recap');
+await p.waitForTimeout(90000);
+const txt=await p.locator('#trolly-arc-out').textContent();
+console.log('ARC_OUT:', JSON.stringify((txt||'').slice(0,500)));
+await b.close();})();

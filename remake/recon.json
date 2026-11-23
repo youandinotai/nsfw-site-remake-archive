@@ -1,0 +1,5963 @@
+{
+  "url": "https://selira.ai/",
+  "at": "2026-11-17T14:26:26.044Z",
+  "pages": {
+    "/": {
+      "desktop": {
+        "title": "Selira AI — Free NSFW AI Chat, Image & Video Generation",
+        "frameworks": [],
+        "canvases": 0,
+        "videos": 174,
+        "iframes": [],
+        "fonts": [
+          "Inter 400",
+          "Inter 600",
+          "Playfair Display 400",
+          "Playfair Display 600",
+          "Playfair Display 700",
+          "DM Sans 400 700",
+          "Fraunces 400 800 italic",
+          "Fraunces 400 800"
+        ],
+        "links": [
+          {
+            "href": "https://selira.ai/category",
+            "nav": false,
+            "text": "Selira AI"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": true,
+            "text": "Discover"
+          },
+          {
+            "href": "https://selira.ai/chat?creategroup=1",
+            "nav": true,
+            "text": "Group Chats\n            NEW"
+          },
+          {
+            "href": "https://selira.ai/rewards",
+            "nav": true,
+            "text": "Earn Credits\n            1"
+          },
+          {
+            "href": "https://selira.ai/livecam?char=grace-torres-1777369022535",
+            "nav": true,
+            "text": "NSFW Live Cam"
+          },
+          {
+            "href": "https://selira.ai/my-companions",
+            "nav": true,
+            "text": "My Companions"
+          },
+          {
+            "href": "https://selira.ai/my-gens",
+            "nav": true,
+            "text": "My Gens"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": true,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": true,
+            "text": "Generate"
+          },
+          {
+            "href": "https://selira.ai/profile",
+            "nav": true,
+            "text": "Profile"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": true,
+            "text": "S\n            Memberships"
+          },
+          {
+            "href": "https://selira.ai/affiliate-program",
+            "nav": true,
+            "text": "Affiliate Program"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Login"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Register"
+          },
+          {
+            "href": "https://t.me/seliraai",
+            "nav": true,
+            "text": "Telegram Selira AI"
+          },
+          {
+            "href": "https://discord.gg/87SzMpJ3MN",
+            "nav": true,
+            "text": "Discord Selira AInew"
+          },
+          {
+            "href": "https://selira.ai/about",
+            "nav": true,
+            "text": "About"
+          },
+          {
+            "href": "https://selira.ai/contact",
+            "nav": true,
+            "text": "Contact"
+          },
+          {
+            "href": "https://selira.ai/de/",
+            "nav": true,
+            "text": "🇩🇪Deutsch"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": true,
+            "text": "🇬🇧English"
+          },
+          {
+            "href": "https://selira.ai/es/",
+            "nav": true,
+            "text": "🇪🇸Español"
+          },
+          {
+            "href": "https://selira.ai/fr/",
+            "nav": true,
+            "text": "🇫🇷Français"
+          },
+          {
+            "href": "https://selira.ai/id/",
+            "nav": true,
+            "text": "🇮🇩Bahasa"
+          },
+          {
+            "href": "https://selira.ai/it/",
+            "nav": true,
+            "text": "🇮🇹Italiano"
+          },
+          {
+            "href": "https://selira.ai/ja/",
+            "nav": true,
+            "text": "🇯🇵日本語"
+          },
+          {
+            "href": "https://selira.ai/ko/",
+            "nav": true,
+            "text": "🇰🇷한국어"
+          },
+          {
+            "href": "https://selira.ai/nl/",
+            "nav": true,
+            "text": "🇳🇱Nederlands"
+          },
+          {
+            "href": "https://selira.ai/pl/",
+            "nav": true,
+            "text": "🇵🇱Polski"
+          },
+          {
+            "href": "https://selira.ai/pt/",
+            "nav": true,
+            "text": "🇧🇷Português"
+          },
+          {
+            "href": "https://selira.ai/sv/",
+            "nav": true,
+            "text": "🇸🇪Svenska"
+          },
+          {
+            "href": "https://selira.ai/th/",
+            "nav": true,
+            "text": "🇹🇭ไทย"
+          },
+          {
+            "href": "https://selira.ai/tr/",
+            "nav": true,
+            "text": "🇹🇷Türkçe"
+          },
+          {
+            "href": "https://selira.ai/privacy-policy",
+            "nav": true,
+            "text": "Privacy Policy"
+          },
+          {
+            "href": "https://selira.ai/terms-and-conditions",
+            "nav": true,
+            "text": "Terms & Conditions"
+          },
+          {
+            "href": "https://selira.ai/2257",
+            "nav": true,
+            "text": "18 U.S.C. 2257"
+          },
+          {
+            "href": "https://selira.ai/about#moderation",
+            "nav": true,
+            "text": "AI Moderation Policy"
+          },
+          {
+            "href": "https://aichatcompanions.com/blog/selira-ai-review-2026/",
+            "nav": true,
+            "text": "AIChatCompanions.com ★★★★★"
+          },
+          {
+            "href": "https://bestaicompanions.net/blog/selira-ai-review-2026/",
+            "nav": true,
+            "text": "BestAICompanions.net ★★★★★"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": false,
+            "text": "Selira AI\n        Unlimited Free NSFW AI Chat"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": true,
+            "text": "Discover"
+          },
+          {
+            "href": "https://selira.ai/chat?creategroup=1",
+            "nav": true,
+            "text": "Group Chats\n          NEW"
+          },
+          {
+            "href": "https://selira.ai/rewards",
+            "nav": true,
+            "text": "Earn Credits\n          1"
+          },
+          {
+            "href": "https://selira.ai/livecam",
+            "nav": true,
+            "text": "NSFW Live Cam"
+          },
+          {
+            "href": "https://selira.ai/my-companions",
+            "nav": true,
+            "text": "My Companions"
+          },
+          {
+            "href": "https://selira.ai/my-gens",
+            "nav": true,
+            "text": "My Gens"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": true,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": true,
+            "text": "Generate"
+          },
+          {
+            "href": "https://selira.ai/profile",
+            "nav": true,
+            "text": "Profile"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": true,
+            "text": "S\n          Memberships"
+          },
+          {
+            "href": "https://selira.ai/affiliate-program",
+            "nav": true,
+            "text": "Affiliate Program"
+          },
+          {
+            "href": "https://aichatcompanions.com/blog/selira-ai-review-2026/",
+            "nav": true,
+            "text": "AIChatCompanions.com ★★★★★"
+          },
+          {
+            "href": "https://bestaicompanions.net/blog/selira-ai-review-2026/",
+            "nav": true,
+            "text": "BestAICompanions.net ★★★★★"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Login"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Register"
+          },
+          {
+            "href": "https://t.me/seliraai",
+            "nav": false,
+            "text": "Telegram Selira AI"
+          },
+          {
+            "href": "https://discord.gg/87SzMpJ3MN",
+            "nav": false,
+            "text": "Discord Selira AInew"
+          },
+          {
+            "href": "https://selira.ai/about",
+            "nav": false,
+            "text": "About"
+          },
+          {
+            "href": "https://selira.ai/contact",
+            "nav": false,
+            "text": "Contact"
+          },
+          {
+            "href": "https://aichatcompanions.com/blog/selira-ai-review-2026/",
+            "nav": false,
+            "text": "AIChatCompanions.com ★★★★★"
+          },
+          {
+            "href": "https://bestaicompanions.net/blog/selira-ai-review-2026/",
+            "nav": false,
+            "text": "BestAICompanions.net ★★★★★"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": false,
+            "text": "🇬🇧 English"
+          },
+          {
+            "href": "https://selira.ai/de/",
+            "nav": false,
+            "text": "🇩🇪 Deutsch"
+          },
+          {
+            "href": "https://selira.ai/nl/",
+            "nav": false,
+            "text": "🇳🇱 Nederlands"
+          },
+          {
+            "href": "https://selira.ai/fr/",
+            "nav": false,
+            "text": "🇫🇷 Français"
+          },
+          {
+            "href": "https://selira.ai/es/",
+            "nav": false,
+            "text": "🇪🇸 Español"
+          },
+          {
+            "href": "https://selira.ai/pt/",
+            "nav": false,
+            "text": "🇧🇷 Português"
+          },
+          {
+            "href": "https://selira.ai/pl/",
+            "nav": false,
+            "text": "🇵🇱 Polski"
+          },
+          {
+            "href": "https://selira.ai/th/",
+            "nav": false,
+            "text": "🇹🇭 ไทย"
+          },
+          {
+            "href": "https://selira.ai/ja/",
+            "nav": false,
+            "text": "🇯🇵 日本語"
+          },
+          {
+            "href": "https://selira.ai/it/",
+            "nav": false,
+            "text": "🇮🇹 Italiano"
+          },
+          {
+            "href": "https://selira.ai/sv/",
+            "nav": false,
+            "text": "🇸🇪 Svenska"
+          },
+          {
+            "href": "https://selira.ai/ko/",
+            "nav": false,
+            "text": "🇰🇷 한국어"
+          },
+          {
+            "href": "https://selira.ai/tr/",
+            "nav": false,
+            "text": "🇹🇷 Türkçe"
+          },
+          {
+            "href": "https://selira.ai/id/",
+            "nav": false,
+            "text": "🇮🇩 Bahasa"
+          },
+          {
+            "href": "https://selira.ai/news/",
+            "nav": false,
+            "text": "News"
+          },
+          {
+            "href": "https://selira.ai/partners",
+            "nav": false,
+            "text": "Partners"
+          },
+          {
+            "href": "https://selira.ai/privacy-policy",
+            "nav": false,
+            "text": "Privacy Policy"
+          },
+          {
+            "href": "https://selira.ai/terms-and-conditions",
+            "nav": false,
+            "text": "Terms & Conditions"
+          },
+          {
+            "href": "https://selira.ai/terms-and-conditions#content-removal",
+            "nav": false,
+            "text": "Content Removal"
+          },
+          {
+            "href": "https://selira.ai/2257",
+            "nav": false,
+            "text": "18 U.S.C. 2257"
+          },
+          {
+            "href": "https://selira.ai/about#moderation",
+            "nav": false,
+            "text": "AI Moderation Policy"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": true,
+            "text": "Create Your Own"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Censored"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Uncensored"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "All"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Female"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Male"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Female & Male"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "All"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Realistic"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Semi-Realistic"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Anime"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "All Ethnicities"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Caucasian"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Black"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Latino"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Asian"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Indian"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Middle Eastern"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "All Ages"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "21–25"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "26–35"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "36–45"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "46–55"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "All Companions"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Community"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Selira Official"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": true,
+            "text": "All Tags"
+          },
+          {
+            "href": "https://selira.ai/tags/flirty",
+            "nav": true,
+            "text": "Flirty"
+          },
+          {
+            "href": "https://selira.ai/tags/seductive",
+            "nav": true,
+            "text": "Seductive"
+          },
+          {
+            "href": "https://selira.ai/tags/confident",
+            "nav": true,
+            "text": "Confident"
+          },
+          {
+            "href": "https://selira.ai/tags/playful",
+            "nav": true,
+            "text": "Playful"
+          },
+          {
+            "href": "https://selira.ai/tags/cute",
+            "nav": true,
+            "text": "Cute"
+          },
+          {
+            "href": "https://selira.ai/tags/submissive",
+            "nav": true,
+            "text": "Submissive"
+          },
+          {
+            "href": "https://selira.ai/tags/dominant",
+            "nav": true,
+            "text": "Dominant"
+          },
+          {
+            "href": "https://selira.ai/tags/shy",
+            "nav": true,
+            "text": "Shy"
+          },
+          {
+            "href": "https://selira.ai/tags/romantic",
+            "nav": true,
+            "text": "Romantic"
+          },
+          {
+            "href": "https://selira.ai/tags/girlfriend",
+            "nav": true,
+            "text": "Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/tags/boss",
+            "nav": true,
+            "text": "Boss"
+          },
+          {
+            "href": "https://selira.ai/tags/mysterious",
+            "nav": true,
+            "text": "Mysterious"
+          },
+          {
+            "href": "https://selira.ai/tags/romance",
+            "nav": true,
+            "text": "Romance"
+          },
+          {
+            "href": "https://selira.ai/tags/milf",
+            "nav": true,
+            "text": "Milf"
+          },
+          {
+            "href": "https://selira.ai/tags/neighbor",
+            "nav": true,
+            "text": "Neighbor"
+          },
+          {
+            "href": "https://selira.ai/tags/student",
+            "nav": true,
+            "text": "Student"
+          },
+          {
+            "href": "https://selira.ai/tags/teacher",
+            "nav": true,
+            "text": "Teacher"
+          },
+          {
+            "href": "https://selira.ai/tags/nurse",
+            "nav": true,
+            "text": "Nurse"
+          },
+          {
+            "href": "https://selira.ai/tags/secretary",
+            "nav": true,
+            "text": "Secretary"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": true,
+            "text": "🐣 70% OFF\n              Easter Sale — All Plans\n           "
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Login"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": true,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-torres-1777369022535",
+            "nav": false,
+            "text": "Chat with Grace"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": false,
+            "text": "Generate"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": false,
+            "text": "Chat"
+          },
+          {
+            "href": "https://selira.ai/chat?char=layla-haddad-1790949992960",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=sofia-ferrari-1782911263031",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=addison-williams-1777974998062",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=valeria-cruz-1790798777180",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=mei-lin-1790950016827",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=hazel-ramirez-1778585323701",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=harper-sanchez-1778588913567",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=freya-lindqvist-1790798788907",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ji-woo-han-1790950028523",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=mara-1760100533925",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ava-adams-1777968347130",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=shauna-grant-1782911662013",
+            "nav": false,
+            "text": "Shauna Grant 🇯🇲Age 40 879 1960Shauna Grant is the playful "
+          },
+          {
+            "href": "https://selira.ai/chat?char=nadia-volkova-1790950005158",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ruby-green-1777370560484",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=zara-mensah-1790950038919",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ava-jackson-1760126953363",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowAva Jackson 🇺🇸Age 28 1"
+          },
+          {
+            "href": "https://selira.ai/chat?char=hazel-adams-1777968615683",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=nala-gustafsson",
+            "nav": false,
+            "text": "Nala Gustafsson 🇨🇳Age 28 468 661Nala Gustafsson, with her "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ruby-davis-1769835494637",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=sofia-romano-1790950103801",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=addison-park-1777241481763",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=rina-kusuma-1782912361266",
+            "nav": false,
+            "text": "Rina Kusuma 🇮🇩Age 30 548 1979Rina is a playful woman who k"
+          },
+          {
+            "href": "https://selira.ai/chat?char=laura-1759918822012",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=victoria-sanchez-1777361136528",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=valentina-rossi",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=imani-grant-1782911675913",
+            "nav": false,
+            "text": "Imani Grant 🇯🇲Age 45 594 1737Imani Grant has a playful spi"
+          },
+          {
+            "href": "https://selira.ai/chat?char=riley-liu-1778588537368",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=madison-davis-1778590718651",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=meera-ramirez",
+            "nav": false,
+            "text": "Meera Ramirez 🇰🇷Age 27 643 1487Meera runs your schedule wi"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-torres-1777369022535",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowGrace Torres 🇺🇸Age 30 "
+          },
+          {
+            "href": "https://selira.ai/chat?char=savannah-wright-1777361034447",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=dalia-rahman-1782908429565",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShow\n            Dalia Rahma"
+          },
+          {
+            "href": "https://selira.ai/chat?char=riley-baker-1777370056858",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowRiley Baker 🇺🇸Age 55 7"
+          },
+          {
+            "href": "https://selira.ai/chat?char=savannah-lopez-1780925220306",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=abigail-thomas-1780925204505",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=lily-young-1782908464809",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowLily YoungAge 40 952 150"
+          },
+          {
+            "href": "https://selira.ai/chat?char=willow-lopez-1780925196632",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=emma-flores-1780925184830",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=chiara-romano-1782911270675",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShow\n            Chiara Roma"
+          },
+          {
+            "href": "https://selira.ai/chat?char=isabella-chen-1780925175757",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=victoria-allen-1780335494968",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=nadia-haddad-1782908473101",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShow\n            Nadia Hadda"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aurora-lopez-1780335485392",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=jade-hernandez-1780335399950",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=daisy-li-1780335380438",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=lily-smith-1782911239567",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShow\n            Lily Smith "
+          },
+          {
+            "href": "https://selira.ai/chat?char=amelia-anderson-1780335374381",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=amelia-singh-1780334013880",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aurora-ricci-1782910277821",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowAurora Ricci 🇮🇹Age 55 "
+          },
+          {
+            "href": "https://selira.ai/chat?char=emma-scott-1780334007622",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=savannah-zhang-1780334005486",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=julia-de-boer-1782910912390",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ava-torres-1780333932614",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aria-rodriguez-1780333926420",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=sophia-martin-1780333920483",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=maya-gunawan-1782912366150",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowMaya Gunawan 🇮🇩Age 40 "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ruby-scott-1780333912799",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=charlotte-smith-1780323959468",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=zoe-wright-1777968432809",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=olivia-kumar-1780323835168",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=lily-davis-1777359023717",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=luna-smith-1777405374800",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=brooklyn-harris-1777358701549",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=sophia-martin-1759956996391",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=harper-park-1778588880521",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-baker-1777406160764",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowGrace Baker 🇮🇪Age 40 5"
+          },
+          {
+            "href": "https://selira.ai/chat?char=daisy-torres-1778585894286",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=natalie-li-1777369032105",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=chloe-davis-1777968432168",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=aria-king-1778584953375",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aurora-torres-1778580725063",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-harris-1782360718781",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=emily-1760104739461",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=maya-jones-1777361164214",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=victoria-wilson-1777361015190",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aurora-miller-1782360700778",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=mariana-chen",
+            "nav": false,
+            "text": "Mariana Chen 🇵🇹\n            Age 28\n             247 1535\n "
+          },
+          {
+            "href": "https://selira.ai/chat?char=jade-rodriguez-1778585726940",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=simone-daniels-1782360687462",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=luna-king-1778586767772",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=xin-martinez",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=penelope-martin-1782360641881",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=ivy-king-1778580841191",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=sophia-baker-1778588997200",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=harper-king-1778588487877",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=emma-li-1780923843428",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=avery-mehta",
+            "nav": false,
+            "text": "Avery Mehta 🇬🇧\n            Age 25\n             1368 752\n  "
+          },
+          {
+            "href": "https://selira.ai/chat?char=willow-zhang-1778588601422",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=chloe-flores-1780923588682",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aria-wright-1778585882984",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=lily-young-1778590668763",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=violet-rodriguez-1780923567031",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=siya-moore",
+            "nav": false,
+            "text": "Siya Moore 🇵🇷\n            Age 31\n             1451 815\n   "
+          },
+          {
+            "href": "https://selira.ai/chat?char=harper-kim-1778585810579",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=brooklyn-ramirez-1778584952988",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=lily-garcia-1778585278489",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=victoria-yamamoto",
+            "nav": false,
+            "text": "Victoria Yamamoto 🇨🇦\n            Age 26\n             1433 "
+          },
+          {
+            "href": "https://selira.ai/chat?char=savannah-sanchez-1778585275285",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=ava-flores-1778586786052",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=isabella-chen-1778588521665",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=mia-kumar-1759918399271",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=willow-moore-1778588563342",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=madison-sanchez-1778585888291",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=zoe-park-1777358896549",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=ava-zhang-1759915186958",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-hernandez-1778585692825",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=emma-lopez-1778588855198",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=emma-torres-1778580798072",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=sophia-jackson-1777370513928",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=violet-moore-1778590766638",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=khadija-wu",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=lily-yang",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=hazel-rivera-1778585134248",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=hazel-williams-1778580793182",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aria-ramirez-1778588862306",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=charlotte-brown-1778585313304",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=hannah-ramirez-1760118196268",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=madison-taylor-1778585737233",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=mia-green-1778587743618",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-kim-1778588916393",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=rhea-hassan",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=harper-kumar-1778585308666",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=willow-martin-1778580735206",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=isabella-thompson-1778580731852",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=savannah-rivera-1778585951447",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=willow-baker-1778585757704",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=elisa-1759675687676",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=harper-davis-1778590692144",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=li-smith",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-cruz-1777361026928",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=evelyn-taylor-1778585949422",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=isabella-johnson-1778585943322",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=madison-hernandez-1778586778689",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=hazel-rodriguez-1778586730725",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=evelyn-gonzalez-1759917123113",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=fatima-perez",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=daisy-williams-1778588542349",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=abigail-allen-1778590683979",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "Create Your Own AI Companion"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend",
+            "nav": false,
+            "text": "AI girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus-chat",
+            "nav": false,
+            "text": "18+ adult chat partner"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "create your own custom companion"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": false,
+            "text": "free NSFW image and video generation"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": false,
+            "text": "free NSFW AI image generator"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus-chat",
+            "nav": false,
+            "text": "Uncensored 18+ Chat"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": false,
+            "text": "Pricing page"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend",
+            "nav": false,
+            "text": "realistic and anime styles"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus-chat",
+            "nav": false,
+            "text": "18+ AI chat"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "Create your own"
+          },
+          {
+            "href": "https://selira.ai/privacy-policy",
+            "nav": false,
+            "text": "Privacy Policy"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": false,
+            "text": "Pricing page"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": false,
+            "text": "$12.99/month"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": false,
+            "text": "free NSFW image generator"
+          },
+          {
+            "href": "https://selira.ai/privacy-policy",
+            "nav": false,
+            "text": "Privacy Policy"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": false,
+            "text": "Pricing page"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus-chat",
+            "nav": false,
+            "text": "AI 18+ chat page"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus-chat",
+            "nav": false,
+            "text": "uncensored chat"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": false,
+            "text": "Pricing page"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": false,
+            "text": "Discover"
+          },
+          {
+            "href": "https://selira.ai/feed",
+            "nav": false,
+            "text": "Feed"
+          },
+          {
+            "href": "https://selira.ai/my-companions",
+            "nav": false,
+            "text": "My Companions"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": false,
+            "text": "Generate"
+          },
+          {
+            "href": "https://selira.ai/profile",
+            "nav": false,
+            "text": "Profile"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": false,
+            "text": "Pricing"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": false,
+            "text": "Login"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": false,
+            "text": "Register"
+          },
+          {
+            "href": "https://t.me/seliraai",
+            "nav": false,
+            "text": "Telegram"
+          },
+          {
+            "href": "https://discord.gg/87SzMpJ3MN",
+            "nav": false,
+            "text": "Discord"
+          },
+          {
+            "href": "https://selira.ai/about",
+            "nav": false,
+            "text": "About"
+          },
+          {
+            "href": "https://selira.ai/news/",
+            "nav": false,
+            "text": "News"
+          },
+          {
+            "href": "https://selira.ai/contact",
+            "nav": false,
+            "text": "Contact"
+          },
+          {
+            "href": "https://selira.ai/privacy-policy",
+            "nav": false,
+            "text": "Privacy Policy"
+          },
+          {
+            "href": "https://selira.ai/terms-and-conditions",
+            "nav": false,
+            "text": "Terms & Conditions"
+          },
+          {
+            "href": "https://selira.ai/2257",
+            "nav": false,
+            "text": "18 U.S.C. 2257"
+          },
+          {
+            "href": "https://selira.ai/about#moderation",
+            "nav": false,
+            "text": "AI Moderation Policy"
+          },
+          {
+            "href": "https://selira.ai/terms-and-conditions#content-removal",
+            "nav": false,
+            "text": "Content Removal"
+          },
+          {
+            "href": "https://selira.ai/best-ai-sexting",
+            "nav": false,
+            "text": "Best AI Sexting"
+          },
+          {
+            "href": "https://selira.ai/virtual-gf",
+            "nav": false,
+            "text": "Virtual GF"
+          },
+          {
+            "href": "https://selira.ai/spicey-chat",
+            "nav": false,
+            "text": "Spicey Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-chat-girls",
+            "nav": false,
+            "text": "AI Chat Girls"
+          },
+          {
+            "href": "https://selira.ai/ai-animated-porn",
+            "nav": false,
+            "text": "AI Animated Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-jerk-off",
+            "nav": false,
+            "text": "AI Jerk Off"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-girl",
+            "nav": false,
+            "text": "AI Sex Girl"
+          },
+          {
+            "href": "https://selira.ai/free-ai-porn-chat",
+            "nav": false,
+            "text": "Free AI Porn Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-generated-hentai",
+            "nav": false,
+            "text": "AI Generated Hentai"
+          },
+          {
+            "href": "https://selira.ai/adult-text-chat",
+            "nav": false,
+            "text": "Adult Text Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-chat",
+            "nav": false,
+            "text": "AI Porn Chat"
+          },
+          {
+            "href": "https://selira.ai/1-on-1-adult-chat",
+            "nav": false,
+            "text": "1-on-1 Adult Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-chat-porn",
+            "nav": false,
+            "text": "AI Chat Porn"
+          },
+          {
+            "href": "https://selira.ai/free-unlimited-nsfw-ai",
+            "nav": false,
+            "text": "Free Unlimited NSFW AI"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-chatbot",
+            "nav": false,
+            "text": "AI Porn Chatbot"
+          },
+          {
+            "href": "https://selira.ai/ai-image-generator-nsfw",
+            "nav": false,
+            "text": "AI Image Generator NSFW"
+          },
+          {
+            "href": "https://selira.ai/spicy-ai-chat",
+            "nav": false,
+            "text": "Spicy AI Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-roleplay",
+            "nav": false,
+            "text": "AI Sex Roleplay"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-chats",
+            "nav": false,
+            "text": "NSFW AI Chats"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-games",
+            "nav": false,
+            "text": "AI Sex Games"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-xxx",
+            "nav": false,
+            "text": "AI Porn XXX"
+          },
+          {
+            "href": "https://selira.ai/girlfriend-chat",
+            "nav": false,
+            "text": "Girlfriend Chat"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-chatbot",
+            "nav": false,
+            "text": "NSFW AI Chatbot"
+          },
+          {
+            "href": "https://selira.ai/femdom-ai-chat",
+            "nav": false,
+            "text": "Femdom AI Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-videos",
+            "nav": false,
+            "text": "AI Sex Videos"
+          },
+          {
+            "href": "https://selira.ai/ai-dominatrix",
+            "nav": false,
+            "text": "AI Dominatrix"
+          },
+          {
+            "href": "https://selira.ai/adult-roleplay-chat",
+            "nav": false,
+            "text": "Adult Roleplay Chat"
+          },
+          {
+            "href": "https://selira.ai/hentai-chat",
+            "nav": false,
+            "text": "Hentai Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-bdsm-chat",
+            "nav": false,
+            "text": "AI BDSM Chat"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-generator",
+            "nav": false,
+            "text": "NSFW AI Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-gf-chat",
+            "nav": false,
+            "text": "AI GF Chat"
+          },
+          {
+            "href": "https://selira.ai/best-ai-porn",
+            "nav": false,
+            "text": "Best AI Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-phone-sex",
+            "nav": false,
+            "text": "AI Phone Sex"
+          },
+          {
+            "href": "https://selira.ai/ai-lesbian-sex",
+            "nav": false,
+            "text": "AI Lesbian Sex"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-simulator",
+            "nav": false,
+            "text": "AI Sex Simulator"
+          },
+          {
+            "href": "https://selira.ai/nsfw-image-to-video-ai",
+            "nav": false,
+            "text": "NSFW Image to Video AI"
+          },
+          {
+            "href": "https://selira.ai/virtual-ai-girlfriend",
+            "nav": false,
+            "text": "Virtual AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-lingerie",
+            "nav": false,
+            "text": "AI Lingerie"
+          },
+          {
+            "href": "https://selira.ai/best-nsfw-ai",
+            "nav": false,
+            "text": "Best NSFW AI"
+          },
+          {
+            "href": "https://selira.ai/adult-chat-rooms",
+            "nav": false,
+            "text": "Adult Chat Room"
+          },
+          {
+            "href": "https://selira.ai/ai-nsfw",
+            "nav": false,
+            "text": "AI NSFW"
+          },
+          {
+            "href": "https://selira.ai/best-uncensored-ai-image-generator",
+            "nav": false,
+            "text": "Best Uncensored AI Image Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-dirty-talk",
+            "nav": false,
+            "text": "AI Dirty Talk"
+          },
+          {
+            "href": "https://selira.ai/adult-ai-chat",
+            "nav": false,
+            "text": "Adult AI Chat"
+          },
+          {
+            "href": "https://selira.ai/adult-ai",
+            "nav": false,
+            "text": "Adult AI"
+          },
+          {
+            "href": "https://selira.ai/ai-adult",
+            "nav": false,
+            "text": "AI Adult"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-ai-girlfriend",
+            "nav": false,
+            "text": "Free NSFW AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/adult-chat-roulette",
+            "nav": false,
+            "text": "Adult Chat Roulette"
+          },
+          {
+            "href": "https://selira.ai/real-ai-girlfriend",
+            "nav": false,
+            "text": "Real AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/talk-dirty-ai",
+            "nav": false,
+            "text": "Talk Dirty AI"
+          },
+          {
+            "href": "https://selira.ai/ai-generated-sex",
+            "nav": false,
+            "text": "AI Generated Sex"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-girlfriend",
+            "nav": false,
+            "text": "NSFW AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-chat",
+            "nav": false,
+            "text": "AI Sex Chat"
+          },
+          {
+            "href": "https://selira.ai/sexy-ai",
+            "nav": false,
+            "text": "Sexy AI"
+          },
+          {
+            "href": "https://selira.ai/hot-ai-girl",
+            "nav": false,
+            "text": "Hot AI Girl"
+          },
+          {
+            "href": "https://selira.ai/ai-sexting",
+            "nav": false,
+            "text": "AI Sexting"
+          },
+          {
+            "href": "https://selira.ai/ai-gay-sex",
+            "nav": false,
+            "text": "AI Gay Sex"
+          },
+          {
+            "href": "https://selira.ai/spicy-chat",
+            "nav": false,
+            "text": "Spicy Chat"
+          },
+          {
+            "href": "https://selira.ai/adult-ai-generator",
+            "nav": false,
+            "text": "Adult AI Generator"
+          },
+          {
+            "href": "https://selira.ai/freaky-ai",
+            "nav": false,
+            "text": "Freaky AI"
+          },
+          {
+            "href": "https://selira.ai/ai-bbw-porn",
+            "nav": false,
+            "text": "AI BBW Porn"
+          },
+          {
+            "href": "https://selira.ai/adult-ai-chatbot",
+            "nav": false,
+            "text": "Adult AI Chatbot"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-bot",
+            "nav": false,
+            "text": "AI Porn Bot"
+          },
+          {
+            "href": "https://selira.ai/hentai-ai-generator",
+            "nav": false,
+            "text": "Hentai AI Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-movies",
+            "nav": false,
+            "text": "AI Porn Movies"
+          },
+          {
+            "href": "https://selira.ai/dirty-talk-ai",
+            "nav": false,
+            "text": "Dirty Talk AI"
+          },
+          {
+            "href": "https://selira.ai/what-is-sexting",
+            "nav": false,
+            "text": "What Is Sexting"
+          },
+          {
+            "href": "https://selira.ai/ballbusting-ai",
+            "nav": false,
+            "text": "Ballbusting AI"
+          },
+          {
+            "href": "https://selira.ai/ai-femdom",
+            "nav": false,
+            "text": "AI Femdom"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-bot",
+            "nav": false,
+            "text": "NSFW AI Bot"
+          },
+          {
+            "href": "https://selira.ai/ai-sexchat",
+            "nav": false,
+            "text": "AI Sexchat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-scenes",
+            "nav": false,
+            "text": "AI Sex Scenes"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-websites",
+            "nav": false,
+            "text": "AI Girlfriend Websites"
+          },
+          {
+            "href": "https://selira.ai/dirty-ai-chatbot",
+            "nav": false,
+            "text": "Dirty AI Chatbot"
+          },
+          {
+            "href": "https://selira.ai/hentai-image-generator",
+            "nav": false,
+            "text": "Hentai Image Generator"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-chatbot",
+            "nav": false,
+            "text": "Free NSFW Chatbot"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-call",
+            "nav": false,
+            "text": "AI Sex Call"
+          },
+          {
+            "href": "https://selira.ai/free-adult-video-chat",
+            "nav": false,
+            "text": "Free Adult Video Chat"
+          },
+          {
+            "href": "https://selira.ai/chat-porn",
+            "nav": false,
+            "text": "Chat Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-hentai-gif",
+            "nav": false,
+            "text": "AI Hentai GIF"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-porn",
+            "nav": false,
+            "text": "AI Girlfriend Porn"
+          },
+          {
+            "href": "https://selira.ai/dirtychat",
+            "nav": false,
+            "text": "Dirtychat"
+          },
+          {
+            "href": "https://selira.ai/ai-hentai-generator",
+            "nav": false,
+            "text": "AI Hentai Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-fuck-game",
+            "nav": false,
+            "text": "AI Fuck Game"
+          },
+          {
+            "href": "https://selira.ai/ai-free-nsfw-chat",
+            "nav": false,
+            "text": "AI Free NSFW Chat"
+          },
+          {
+            "href": "https://selira.ai/adult-ai-girlfriend",
+            "nav": false,
+            "text": "Adult AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-porn",
+            "nav": false,
+            "text": "AI Sex Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-anime-generator",
+            "nav": false,
+            "text": "AI Anime Generator"
+          },
+          {
+            "href": "https://selira.ai/dirty-chat",
+            "nav": false,
+            "text": "Dirty Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-big-tits-porn",
+            "nav": false,
+            "text": "AI Big Tits Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-creator",
+            "nav": false,
+            "text": "AI Sex Creator"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-story-generator",
+            "nav": false,
+            "text": "NSFW AI Story Generator"
+          },
+          {
+            "href": "https://selira.ai/create-ai-girlfriend",
+            "nav": false,
+            "text": "Create AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-erotic-story-generator",
+            "nav": false,
+            "text": "AI Erotic Story Generator"
+          },
+          {
+            "href": "https://selira.ai/free-sex-ai",
+            "nav": false,
+            "text": "Free Sex AI"
+          },
+          {
+            "href": "https://selira.ai/ai-anal-porn",
+            "nav": false,
+            "text": "AI Anal Porn"
+          },
+          {
+            "href": "https://selira.ai/free-ai-gf",
+            "nav": false,
+            "text": "Free AI GF"
+          },
+          {
+            "href": "https://selira.ai/talk-to-ai-girlfriend",
+            "nav": false,
+            "text": "Talk To AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-xxx",
+            "nav": false,
+            "text": "AI Sex XXX"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriends",
+            "nav": false,
+            "text": "AI Girlfriends"
+          },
+          {
+            "href": "https://selira.ai/best-ai-chatbot-for-roleplay",
+            "nav": false,
+            "text": "Best AI Chatbot for Roleplay"
+          },
+          {
+            "href": "https://selira.ai/unlimited-nsfw-ai-chat",
+            "nav": false,
+            "text": "Unlimited NSFW AI Chat"
+          },
+          {
+            "href": "https://selira.ai/nsfw-chat",
+            "nav": false,
+            "text": "NSFW Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-3d-porn",
+            "nav": false,
+            "text": "AI 3D Porn"
+          },
+          {
+            "href": "https://selira.ai/free-porn-chatbot",
+            "nav": false,
+            "text": "Free Porn Chatbot"
+          },
+          {
+            "href": "https://selira.ai/i-sexy-chat",
+            "nav": false,
+            "text": "I Sexy Chat"
+          },
+          {
+            "href": "https://selira.ai/adult-video-chat",
+            "nav": false,
+            "text": "Live Adult Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-generated-bdsm",
+            "nav": false,
+            "text": "AI Generated BDSM"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-chat-no-sign-up",
+            "nav": false,
+            "text": "NSFW AI Chat No Sign Up"
+          },
+          {
+            "href": "https://selira.ai/ai-free-girlfriend-chat",
+            "nav": false,
+            "text": "AI Free Girlfriend Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend",
+            "nav": false,
+            "text": "AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/adult-chat-online",
+            "nav": false,
+            "text": "Adult Chat Online"
+          },
+          {
+            "href": "https://selira.ai/naughty-ai",
+            "nav": false,
+            "text": "Naughty AI"
+          },
+          {
+            "href": "https://selira.ai/adult-cam-chat",
+            "nav": false,
+            "text": "Adult Cam Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-bot",
+            "nav": false,
+            "text": "AI Sex Bot"
+          },
+          {
+            "href": "https://selira.ai/ai-free-girlfriend",
+            "nav": false,
+            "text": "AI Free Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-chat",
+            "nav": false,
+            "text": "AI Girlfriend Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-feet-porn",
+            "nav": false,
+            "text": "AI Feet Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-companion-app",
+            "nav": false,
+            "text": "AI Companion App"
+          },
+          {
+            "href": "https://selira.ai/sex-roleplay-chat",
+            "nav": false,
+            "text": "Sex Roleplay Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-simulator",
+            "nav": false,
+            "text": "AI Girlfriend Simulator"
+          },
+          {
+            "href": "https://selira.ai/femdom-chat",
+            "nav": false,
+            "text": "Femdom Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-gif",
+            "nav": false,
+            "text": "AI Sex GIF"
+          },
+          {
+            "href": "https://selira.ai/ai-anime-sex",
+            "nav": false,
+            "text": "AI Anime Sex"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-app",
+            "nav": false,
+            "text": "AI Porn App"
+          },
+          {
+            "href": "https://selira.ai/talk-to-naked-girls",
+            "nav": false,
+            "text": "Talk to Naked Girls"
+          },
+          {
+            "href": "https://selira.ai/erotic-ai-chat",
+            "nav": false,
+            "text": "Erotic AI Chat"
+          },
+          {
+            "href": "https://selira.ai/cuckold-ai",
+            "nav": false,
+            "text": "Cuckold AI"
+          },
+          {
+            "href": "https://selira.ai/free-ai-sex-bot",
+            "nav": false,
+            "text": "Free AI Sex Bot"
+          },
+          {
+            "href": "https://selira.ai/sex-ai-generator",
+            "nav": false,
+            "text": "Sex AI Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-slut",
+            "nav": false,
+            "text": "AI Slut"
+          },
+          {
+            "href": "https://selira.ai/hentai-character-creator",
+            "nav": false,
+            "text": "Hentai Character Creator"
+          },
+          {
+            "href": "https://selira.ai/adult-phone-chat",
+            "nav": false,
+            "text": "Adult Phone Chat"
+          },
+          {
+            "href": "https://selira.ai/free-ai-sexting-apps",
+            "nav": false,
+            "text": "Free AI Sexting"
+          },
+          {
+            "href": "https://selira.ai/adult-ai-roleplay",
+            "nav": false,
+            "text": "Adult AI Roleplay"
+          },
+          {
+            "href": "https://selira.ai/milf-chat",
+            "nav": false,
+            "text": "MILF Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-app",
+            "nav": false,
+            "text": "AI Sex App"
+          },
+          {
+            "href": "https://selira.ai/ai-chat-girl",
+            "nav": false,
+            "text": "AI Chat Girl"
+          },
+          {
+            "href": "https://selira.ai/adult-chat-sites",
+            "nav": false,
+            "text": "Adult Chat Sites"
+          },
+          {
+            "href": "https://selira.ai/sexting-examples",
+            "nav": false,
+            "text": "Sexting Examples"
+          },
+          {
+            "href": "https://selira.ai/sexy-chat-ai",
+            "nav": false,
+            "text": "Sexy Chat AI"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-doll",
+            "nav": false,
+            "text": "AI Sex Doll"
+          },
+          {
+            "href": "https://selira.ai/free-ai-girlfriend-app",
+            "nav": false,
+            "text": "Free AI Girlfriend App"
+          },
+          {
+            "href": "https://selira.ai/ai-cartoon-porn",
+            "nav": false,
+            "text": "AI Cartoon Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-chatbot",
+            "nav": false,
+            "text": "AI Girlfriend Chatbot"
+          },
+          {
+            "href": "https://selira.ai/ai-girls",
+            "nav": false,
+            "text": "AI Girls"
+          },
+          {
+            "href": "https://selira.ai/naked-girl-chat",
+            "nav": false,
+            "text": "Naked Girl Chat"
+          },
+          {
+            "href": "https://selira.ai/naked-chat",
+            "nav": false,
+            "text": "Naked Chat"
+          },
+          {
+            "href": "https://selira.ai/sexy-chatbot",
+            "nav": false,
+            "text": "Sexy Chatbot"
+          },
+          {
+            "href": "https://selira.ai/ai-nsfw-chat",
+            "nav": false,
+            "text": "AI NSFW Chat"
+          },
+          {
+            "href": "https://selira.ai/porn-ai-chat",
+            "nav": false,
+            "text": "Porn AI Chat"
+          },
+          {
+            "href": "https://selira.ai/free-adult-ai-generator",
+            "nav": false,
+            "text": "Free Adult AI Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-maker",
+            "nav": false,
+            "text": "AI Porn Maker"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-stories",
+            "nav": false,
+            "text": "AI Sex Stories"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-image-editor",
+            "nav": false,
+            "text": "NSFW AI Image Editor"
+          },
+          {
+            "href": "https://selira.ai/ai-nude-chat",
+            "nav": false,
+            "text": "AI Nude Chat"
+          },
+          {
+            "href": "https://selira.ai/uncensored-chat",
+            "nav": false,
+            "text": "Uncensored Chat"
+          },
+          {
+            "href": "https://selira.ai/free-ai-porn",
+            "nav": false,
+            "text": "Free AI Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-game",
+            "nav": false,
+            "text": "AI Porn Game"
+          },
+          {
+            "href": "https://selira.ai/ai-boyfriend-app",
+            "nav": false,
+            "text": "AI Boyfriend App"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus-chat",
+            "nav": false,
+            "text": "AI 18+ Chat"
+          },
+          {
+            "href": "https://selira.ai/free-ai-sex",
+            "nav": false,
+            "text": "Free AI Sex"
+          },
+          {
+            "href": "https://selira.ai/hot-ai-chat",
+            "nav": false,
+            "text": "Hot AI Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-robot",
+            "nav": false,
+            "text": "AI Girlfriend Robot"
+          },
+          {
+            "href": "https://selira.ai/sex-chat-bot",
+            "nav": false,
+            "text": "Sex Chat Bot"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-chat-free",
+            "nav": false,
+            "text": "AI Girlfriend Chat Free"
+          },
+          {
+            "href": "https://selira.ai/sexting-game",
+            "nav": false,
+            "text": "Sexting Game"
+          },
+          {
+            "href": "https://selira.ai/ai-girl-chat",
+            "nav": false,
+            "text": "AI Girl Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-boyfriend-nsfw",
+            "nav": false,
+            "text": "AI Boyfriend NSFW"
+          },
+          {
+            "href": "https://selira.ai/freaky-chat",
+            "nav": false,
+            "text": "Freaky Chat"
+          },
+          {
+            "href": "https://selira.ai/porn-chat",
+            "nav": false,
+            "text": "Porn Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-futa-porn",
+            "nav": false,
+            "text": "AI Futa Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus",
+            "nav": false,
+            "text": "AI 18+"
+          },
+          {
+            "href": "https://selira.ai/ai-girl-sex",
+            "nav": false,
+            "text": "AI Girl Sex"
+          },
+          {
+            "href": "https://selira.ai/nsfw-chat-bot",
+            "nav": false,
+            "text": "NSFW Chat Bot"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-image",
+            "nav": false,
+            "text": "NSFW AI Image"
+          },
+          {
+            "href": "https://selira.ai/sex-chat-ai",
+            "nav": false,
+            "text": "Sex Chat AI"
+          },
+          {
+            "href": "https://selira.ai/free-sexy-chat",
+            "nav": false,
+            "text": "Free Sexy Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-girlfriend",
+            "nav": false,
+            "text": "AI Sex Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/adult-ai-image-generator",
+            "nav": false,
+            "text": "Adult AI Image Generator"
+          },
+          {
+            "href": "https://selira.ai/spicy-ai",
+            "nav": false,
+            "text": "Spicy AI"
+          },
+          {
+            "href": "https://selira.ai/ai-sluts",
+            "nav": false,
+            "text": "AI Sluts"
+          },
+          {
+            "href": "https://selira.ai/sexy-ai-girlfriend",
+            "nav": false,
+            "text": "Sexy AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/girlfriend-ai",
+            "nav": false,
+            "text": "Girlfriend AI"
+          },
+          {
+            "href": "https://selira.ai/ai-milf",
+            "nav": false,
+            "text": "AI Milf"
+          },
+          {
+            "href": "https://selira.ai/indian-ai-porn",
+            "nav": false,
+            "text": "Indian AI Porn"
+          },
+          {
+            "href": "https://selira.ai/adult-random-video-chat",
+            "nav": false,
+            "text": "Random Adult Video Chat"
+          },
+          {
+            "href": "https://selira.ai/create-ai-porn",
+            "nav": false,
+            "text": "Create AI Porn"
+          },
+          {
+            "href": "https://selira.ai/nsfw-chatbot",
+            "nav": false,
+            "text": "NSFW Chatbot"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-art",
+            "nav": false,
+            "text": "NSFW AI Art"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-video-maker",
+            "nav": false,
+            "text": "AI Porn Video Maker"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-generator",
+            "nav": false,
+            "text": "AI Sex Generator"
+          },
+          {
+            "href": "https://selira.ai/virtual-girlfriend",
+            "nav": false,
+            "text": "Virtual Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/best-ai-porn-site",
+            "nav": false,
+            "text": "Best AI Porn Site"
+          },
+          {
+            "href": "https://selira.ai/chat-dirty",
+            "nav": false,
+            "text": "Chat Dirty"
+          },
+          {
+            "href": "https://selira.ai/ai-asian-porn",
+            "nav": false,
+            "text": "AI Asian Porn"
+          },
+          {
+            "href": "https://selira.ai/erotic-ai",
+            "nav": false,
+            "text": "Erotic AI"
+          },
+          {
+            "href": "https://selira.ai/sexy-chat",
+            "nav": false,
+            "text": "Sexy Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-hentai",
+            "nav": false,
+            "text": "AI Hentai"
+          },
+          {
+            "href": "https://selira.ai/ai-girl-friend",
+            "nav": false,
+            "text": "AI Girl Friend"
+          },
+          {
+            "href": "https://selira.ai/jerk-chat",
+            "nav": false,
+            "text": "Jerk Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-roleplaying-chat",
+            "nav": false,
+            "text": "AI Roleplaying Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-stripper",
+            "nav": false,
+            "text": "AI Stripper"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw",
+            "nav": false,
+            "text": "Free NSFW"
+          },
+          {
+            "href": "https://selira.ai/ai-trans-porn",
+            "nav": false,
+            "text": "AI Trans Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-nude-generator",
+            "nav": false,
+            "text": "AI Nude Generator"
+          },
+          {
+            "href": "https://selira.ai/futa-ai-chat",
+            "nav": false,
+            "text": "Futa AI Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-chat-girlfriend",
+            "nav": false,
+            "text": "AI Chat Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-animation",
+            "nav": false,
+            "text": "NSFW AI Animation"
+          },
+          {
+            "href": "https://selira.ai/milf-ai",
+            "nav": false,
+            "text": "MILF AI"
+          },
+          {
+            "href": "https://selira.ai/ai-gf-porn",
+            "nav": false,
+            "text": "AI GF Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-blowjob-porn",
+            "nav": false,
+            "text": "AI Blowjob Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-bdsm",
+            "nav": false,
+            "text": "AI BDSM"
+          },
+          {
+            "href": "https://selira.ai/ai-art-porn",
+            "nav": false,
+            "text": "AI Art Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-futanari",
+            "nav": false,
+            "text": "AI Futanari"
+          },
+          {
+            "href": "https://selira.ai/free-adult-ai-chat",
+            "nav": false,
+            "text": "Free Adult AI Chat"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-chat-bots",
+            "nav": false,
+            "text": "NSFW AI Chat Bots"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-free",
+            "nav": false,
+            "text": "NSFW AI Free"
+          },
+          {
+            "href": "https://selira.ai/nude-chat",
+            "nav": false,
+            "text": "Nude Chat"
+          },
+          {
+            "href": "https://selira.ai/sex-bot",
+            "nav": false,
+            "text": "Sex Bot"
+          },
+          {
+            "href": "https://selira.ai/adult-chat",
+            "nav": false,
+            "text": "Adult Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-online-free",
+            "nav": false,
+            "text": "AI Girlfriend Online Free"
+          },
+          {
+            "href": "https://selira.ai/best-ai-girlfriend-app",
+            "nav": false,
+            "text": "Best AI Girlfriend App"
+          },
+          {
+            "href": "https://selira.ai/ai-anime-porn",
+            "nav": false,
+            "text": "AI Anime Porn"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-companion",
+            "nav": false,
+            "text": "NSFW AI Companion"
+          },
+          {
+            "href": "https://selira.ai/ai-joi",
+            "nav": false,
+            "text": "AI JOI"
+          },
+          {
+            "href": "https://selira.ai/ai-ebony-porn",
+            "nav": false,
+            "text": "AI Ebony Porn"
+          },
+          {
+            "href": "https://selira.ai/naughty-chat",
+            "nav": false,
+            "text": "Naughty Chat"
+          },
+          {
+            "href": "https://selira.ai/chat-with-naked-women",
+            "nav": false,
+            "text": "Chat With Naked Women"
+          },
+          {
+            "href": "https://selira.ai/girl-ai",
+            "nav": false,
+            "text": "Girl AI"
+          },
+          {
+            "href": "https://selira.ai/ai-chatbot-girlfriend",
+            "nav": false,
+            "text": "AI Chatbot Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-girl",
+            "nav": false,
+            "text": "AI Girl"
+          },
+          {
+            "href": "https://selira.ai/ai-naughty-chat",
+            "nav": false,
+            "text": "AI Naughty Chat"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-chat-free-no-sign-up",
+            "nav": false,
+            "text": "NSFW AI Chat Free No Sign Up"
+          },
+          {
+            "href": "https://selira.ai/ai-lesbian-porn",
+            "nav": false,
+            "text": "AI Lesbian Porn"
+          },
+          {
+            "href": "https://selira.ai/sex-ai-free",
+            "nav": false,
+            "text": "Sex AI Free"
+          },
+          {
+            "href": "https://selira.ai/free-ai-girlfriend-video-generator",
+            "nav": false,
+            "text": "Free AI Girlfriend Video Generator"
+          },
+          {
+            "href": "https://selira.ai/pornchat",
+            "nav": false,
+            "text": "Pornchat"
+          },
+          {
+            "href": "https://selira.ai/chat-hot",
+            "nav": false,
+            "text": "Chat Hot"
+          },
+          {
+            "href": "https://selira.ai/ai-boy",
+            "nav": false,
+            "text": "AI Boy"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-pics",
+            "nav": false,
+            "text": "AI Porn Pics"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-robot",
+            "nav": false,
+            "text": "AI Sex Robot"
+          },
+          {
+            "href": "https://selira.ai/futanari-ai",
+            "nav": false,
+            "text": "Futanari AI"
+          },
+          {
+            "href": "https://selira.ai/ai-gf",
+            "nav": false,
+            "text": "AI GF"
+          },
+          {
+            "href": "https://selira.ai/sexy-chat-bot",
+            "nav": false,
+            "text": "Sexy Chat Bot"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-video-generator",
+            "nav": false,
+            "text": "NSFW AI Video Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-chatbot",
+            "nav": false,
+            "text": "AI Sex Chatbot"
+          },
+          {
+            "href": "https://selira.ai/nsfw-chatbots",
+            "nav": false,
+            "text": "NSFW Chatbots"
+          },
+          {
+            "href": "https://selira.ai/telegram-sexting",
+            "nav": false,
+            "text": "Telegram Sexting"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-girlfriend",
+            "nav": false,
+            "text": "AI Porn Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/best-ai-girlfriend",
+            "nav": false,
+            "text": "Best AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/adult-webcam-chat",
+            "nav": false,
+            "text": "Adult Webcam Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-femboy-porn",
+            "nav": false,
+            "text": "AI Femboy Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-gif",
+            "nav": false,
+            "text": "AI Porn GIF"
+          },
+          {
+            "href": "https://selira.ai/sext-ai",
+            "nav": false,
+            "text": "Sext AI"
+          },
+          {
+            "href": "https://selira.ai/ai-anime-girlfriend",
+            "nav": false,
+            "text": "AI Anime Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-hentai-chat",
+            "nav": false,
+            "text": "AI Hentai Chat"
+          },
+          {
+            "href": "https://selira.ai/realistic-ai-porn",
+            "nav": false,
+            "text": "Realistic AI Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-gay-porn",
+            "nav": false,
+            "text": "AI Gay Porn"
+          },
+          {
+            "href": "https://selira.ai/whatsapp-sexting",
+            "nav": false,
+            "text": "WhatsApp Sexting"
+          },
+          {
+            "href": "https://selira.ai/adult-cam-to-cam-chat",
+            "nav": false,
+            "text": "Adult Cam-to-Cam Chat"
+          },
+          {
+            "href": "https://selira.ai/jerk-off-chat",
+            "nav": false,
+            "text": "Jerk Off Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-videos",
+            "nav": false,
+            "text": "AI Porn Videos"
+          },
+          {
+            "href": "https://selira.ai/dirty-ai",
+            "nav": false,
+            "text": "Dirty AI"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-generator",
+            "nav": false,
+            "text": "AI Porn Generator"
+          },
+          {
+            "href": "mailto:hello@selira.ai",
+            "nav": false,
+            "text": "hello@selira.ai"
+          },
+          {
+            "href": "https://www.vtsup.com/",
+            "nav": false,
+            "text": "www.vtsup.com"
+          },
+          {
+            "href": "mailto:livesupport@verotel.com",
+            "nav": false,
+            "text": "livesupport@verotel.com"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": true,
+            "text": "Discover"
+          },
+          {
+            "href": "https://selira.ai/my-companions",
+            "nav": true,
+            "text": "Chat"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": true,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": true,
+            "text": "Generate"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": true,
+            "text": "S\n        \n        Pricing"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": false,
+            "text": "Start chat"
+          },
+          {
+            "href": "https://selira.ai/terms-and-conditions",
+            "nav": false,
+            "text": "Terms of Service"
+          },
+          {
+            "href": "https://selira.ai/privacy-policy",
+            "nav": false,
+            "text": "Privacy Policy"
+          }
+        ],
+        "height": 30695
+      },
+      "phone": {
+        "title": "Selira AI — Free NSFW AI Chat, Image & Video Generation",
+        "frameworks": [],
+        "canvases": 0,
+        "videos": 174,
+        "iframes": [],
+        "fonts": [
+          "Inter 400",
+          "Inter 600",
+          "Playfair Display 600",
+          "Playfair Display 700",
+          "DM Sans 400 700",
+          "Fraunces 400 800 italic",
+          "Fraunces 400 800"
+        ],
+        "links": [
+          {
+            "href": "https://selira.ai/category",
+            "nav": false,
+            "text": "Selira AI"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": true,
+            "text": "Discover"
+          },
+          {
+            "href": "https://selira.ai/chat?creategroup=1",
+            "nav": true,
+            "text": "Group Chats\n            NEW"
+          },
+          {
+            "href": "https://selira.ai/rewards",
+            "nav": true,
+            "text": "Earn Credits\n            1"
+          },
+          {
+            "href": "https://selira.ai/livecam?char=grace-torres-1777369022535",
+            "nav": true,
+            "text": "NSFW Live Cam"
+          },
+          {
+            "href": "https://selira.ai/my-companions",
+            "nav": true,
+            "text": "My Companions"
+          },
+          {
+            "href": "https://selira.ai/my-gens",
+            "nav": true,
+            "text": "My Gens"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": true,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": true,
+            "text": "Generate"
+          },
+          {
+            "href": "https://selira.ai/profile",
+            "nav": true,
+            "text": "Profile"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": true,
+            "text": "S\n            Memberships"
+          },
+          {
+            "href": "https://selira.ai/affiliate-program",
+            "nav": true,
+            "text": "Affiliate Program"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Login"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Register"
+          },
+          {
+            "href": "https://t.me/seliraai",
+            "nav": true,
+            "text": "Telegram Selira AI"
+          },
+          {
+            "href": "https://discord.gg/87SzMpJ3MN",
+            "nav": true,
+            "text": "Discord Selira AInew"
+          },
+          {
+            "href": "https://selira.ai/about",
+            "nav": true,
+            "text": "About"
+          },
+          {
+            "href": "https://selira.ai/contact",
+            "nav": true,
+            "text": "Contact"
+          },
+          {
+            "href": "https://selira.ai/de/",
+            "nav": true,
+            "text": "🇩🇪Deutsch"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": true,
+            "text": "🇬🇧English"
+          },
+          {
+            "href": "https://selira.ai/es/",
+            "nav": true,
+            "text": "🇪🇸Español"
+          },
+          {
+            "href": "https://selira.ai/fr/",
+            "nav": true,
+            "text": "🇫🇷Français"
+          },
+          {
+            "href": "https://selira.ai/id/",
+            "nav": true,
+            "text": "🇮🇩Bahasa"
+          },
+          {
+            "href": "https://selira.ai/it/",
+            "nav": true,
+            "text": "🇮🇹Italiano"
+          },
+          {
+            "href": "https://selira.ai/ja/",
+            "nav": true,
+            "text": "🇯🇵日本語"
+          },
+          {
+            "href": "https://selira.ai/ko/",
+            "nav": true,
+            "text": "🇰🇷한국어"
+          },
+          {
+            "href": "https://selira.ai/nl/",
+            "nav": true,
+            "text": "🇳🇱Nederlands"
+          },
+          {
+            "href": "https://selira.ai/pl/",
+            "nav": true,
+            "text": "🇵🇱Polski"
+          },
+          {
+            "href": "https://selira.ai/pt/",
+            "nav": true,
+            "text": "🇧🇷Português"
+          },
+          {
+            "href": "https://selira.ai/sv/",
+            "nav": true,
+            "text": "🇸🇪Svenska"
+          },
+          {
+            "href": "https://selira.ai/th/",
+            "nav": true,
+            "text": "🇹🇭ไทย"
+          },
+          {
+            "href": "https://selira.ai/tr/",
+            "nav": true,
+            "text": "🇹🇷Türkçe"
+          },
+          {
+            "href": "https://selira.ai/privacy-policy",
+            "nav": true,
+            "text": "Privacy Policy"
+          },
+          {
+            "href": "https://selira.ai/terms-and-conditions",
+            "nav": true,
+            "text": "Terms & Conditions"
+          },
+          {
+            "href": "https://selira.ai/2257",
+            "nav": true,
+            "text": "18 U.S.C. 2257"
+          },
+          {
+            "href": "https://selira.ai/about#moderation",
+            "nav": true,
+            "text": "AI Moderation Policy"
+          },
+          {
+            "href": "https://aichatcompanions.com/blog/selira-ai-review-2026/",
+            "nav": true,
+            "text": "AIChatCompanions.com ★★★★★"
+          },
+          {
+            "href": "https://bestaicompanions.net/blog/selira-ai-review-2026/",
+            "nav": true,
+            "text": "BestAICompanions.net ★★★★★"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": false,
+            "text": "Selira AI\n        Unlimited Free NSFW AI Chat"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": true,
+            "text": "Discover"
+          },
+          {
+            "href": "https://selira.ai/chat?creategroup=1",
+            "nav": true,
+            "text": "Group Chats\n          NEW"
+          },
+          {
+            "href": "https://selira.ai/rewards",
+            "nav": true,
+            "text": "Earn Credits\n          1"
+          },
+          {
+            "href": "https://selira.ai/livecam",
+            "nav": true,
+            "text": "NSFW Live Cam"
+          },
+          {
+            "href": "https://selira.ai/my-companions",
+            "nav": true,
+            "text": "My Companions"
+          },
+          {
+            "href": "https://selira.ai/my-gens",
+            "nav": true,
+            "text": "My Gens"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": true,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": true,
+            "text": "Generate"
+          },
+          {
+            "href": "https://selira.ai/profile",
+            "nav": true,
+            "text": "Profile"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": true,
+            "text": "S\n          Memberships"
+          },
+          {
+            "href": "https://selira.ai/affiliate-program",
+            "nav": true,
+            "text": "Affiliate Program"
+          },
+          {
+            "href": "https://aichatcompanions.com/blog/selira-ai-review-2026/",
+            "nav": true,
+            "text": "AIChatCompanions.com ★★★★★"
+          },
+          {
+            "href": "https://bestaicompanions.net/blog/selira-ai-review-2026/",
+            "nav": true,
+            "text": "BestAICompanions.net ★★★★★"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Login"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Register"
+          },
+          {
+            "href": "https://t.me/seliraai",
+            "nav": false,
+            "text": "Telegram Selira AI"
+          },
+          {
+            "href": "https://discord.gg/87SzMpJ3MN",
+            "nav": false,
+            "text": "Discord Selira AInew"
+          },
+          {
+            "href": "https://selira.ai/about",
+            "nav": false,
+            "text": "About"
+          },
+          {
+            "href": "https://selira.ai/contact",
+            "nav": false,
+            "text": "Contact"
+          },
+          {
+            "href": "https://aichatcompanions.com/blog/selira-ai-review-2026/",
+            "nav": false,
+            "text": "AIChatCompanions.com ★★★★★"
+          },
+          {
+            "href": "https://bestaicompanions.net/blog/selira-ai-review-2026/",
+            "nav": false,
+            "text": "BestAICompanions.net ★★★★★"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": false,
+            "text": "🇬🇧 English"
+          },
+          {
+            "href": "https://selira.ai/de/",
+            "nav": false,
+            "text": "🇩🇪 Deutsch"
+          },
+          {
+            "href": "https://selira.ai/nl/",
+            "nav": false,
+            "text": "🇳🇱 Nederlands"
+          },
+          {
+            "href": "https://selira.ai/fr/",
+            "nav": false,
+            "text": "🇫🇷 Français"
+          },
+          {
+            "href": "https://selira.ai/es/",
+            "nav": false,
+            "text": "🇪🇸 Español"
+          },
+          {
+            "href": "https://selira.ai/pt/",
+            "nav": false,
+            "text": "🇧🇷 Português"
+          },
+          {
+            "href": "https://selira.ai/pl/",
+            "nav": false,
+            "text": "🇵🇱 Polski"
+          },
+          {
+            "href": "https://selira.ai/th/",
+            "nav": false,
+            "text": "🇹🇭 ไทย"
+          },
+          {
+            "href": "https://selira.ai/ja/",
+            "nav": false,
+            "text": "🇯🇵 日本語"
+          },
+          {
+            "href": "https://selira.ai/it/",
+            "nav": false,
+            "text": "🇮🇹 Italiano"
+          },
+          {
+            "href": "https://selira.ai/sv/",
+            "nav": false,
+            "text": "🇸🇪 Svenska"
+          },
+          {
+            "href": "https://selira.ai/ko/",
+            "nav": false,
+            "text": "🇰🇷 한국어"
+          },
+          {
+            "href": "https://selira.ai/tr/",
+            "nav": false,
+            "text": "🇹🇷 Türkçe"
+          },
+          {
+            "href": "https://selira.ai/id/",
+            "nav": false,
+            "text": "🇮🇩 Bahasa"
+          },
+          {
+            "href": "https://selira.ai/news/",
+            "nav": false,
+            "text": "News"
+          },
+          {
+            "href": "https://selira.ai/partners",
+            "nav": false,
+            "text": "Partners"
+          },
+          {
+            "href": "https://selira.ai/privacy-policy",
+            "nav": false,
+            "text": "Privacy Policy"
+          },
+          {
+            "href": "https://selira.ai/terms-and-conditions",
+            "nav": false,
+            "text": "Terms & Conditions"
+          },
+          {
+            "href": "https://selira.ai/terms-and-conditions#content-removal",
+            "nav": false,
+            "text": "Content Removal"
+          },
+          {
+            "href": "https://selira.ai/2257",
+            "nav": false,
+            "text": "18 U.S.C. 2257"
+          },
+          {
+            "href": "https://selira.ai/about#moderation",
+            "nav": false,
+            "text": "AI Moderation Policy"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": true,
+            "text": "Create Your Own"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Censored"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Uncensored"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "All"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Female"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Male"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Female & Male"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "All"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Realistic"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Semi-Realistic"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Anime"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "All Ethnicities"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Caucasian"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Black"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Latino"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Asian"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Indian"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Middle Eastern"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "All Ages"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "21–25"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "26–35"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "36–45"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "46–55"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "All Companions"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Community"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Selira Official"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": true,
+            "text": "All Tags"
+          },
+          {
+            "href": "https://selira.ai/tags/flirty",
+            "nav": true,
+            "text": "Flirty"
+          },
+          {
+            "href": "https://selira.ai/tags/seductive",
+            "nav": true,
+            "text": "Seductive"
+          },
+          {
+            "href": "https://selira.ai/tags/confident",
+            "nav": true,
+            "text": "Confident"
+          },
+          {
+            "href": "https://selira.ai/tags/playful",
+            "nav": true,
+            "text": "Playful"
+          },
+          {
+            "href": "https://selira.ai/tags/cute",
+            "nav": true,
+            "text": "Cute"
+          },
+          {
+            "href": "https://selira.ai/tags/submissive",
+            "nav": true,
+            "text": "Submissive"
+          },
+          {
+            "href": "https://selira.ai/tags/dominant",
+            "nav": true,
+            "text": "Dominant"
+          },
+          {
+            "href": "https://selira.ai/tags/shy",
+            "nav": true,
+            "text": "Shy"
+          },
+          {
+            "href": "https://selira.ai/tags/romantic",
+            "nav": true,
+            "text": "Romantic"
+          },
+          {
+            "href": "https://selira.ai/tags/girlfriend",
+            "nav": true,
+            "text": "Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/tags/boss",
+            "nav": true,
+            "text": "Boss"
+          },
+          {
+            "href": "https://selira.ai/tags/mysterious",
+            "nav": true,
+            "text": "Mysterious"
+          },
+          {
+            "href": "https://selira.ai/tags/romance",
+            "nav": true,
+            "text": "Romance"
+          },
+          {
+            "href": "https://selira.ai/tags/milf",
+            "nav": true,
+            "text": "Milf"
+          },
+          {
+            "href": "https://selira.ai/tags/neighbor",
+            "nav": true,
+            "text": "Neighbor"
+          },
+          {
+            "href": "https://selira.ai/tags/student",
+            "nav": true,
+            "text": "Student"
+          },
+          {
+            "href": "https://selira.ai/tags/teacher",
+            "nav": true,
+            "text": "Teacher"
+          },
+          {
+            "href": "https://selira.ai/tags/nurse",
+            "nav": true,
+            "text": "Nurse"
+          },
+          {
+            "href": "https://selira.ai/tags/secretary",
+            "nav": true,
+            "text": "Secretary"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": true,
+            "text": "🐣 70% OFF\n              Easter Sale — All Plans\n           "
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": true,
+            "text": "Login"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": true,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-torres-1777369022535",
+            "nav": false,
+            "text": "Chat with Grace"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": false,
+            "text": "Generate"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": false,
+            "text": "Chat"
+          },
+          {
+            "href": "https://selira.ai/chat?char=layla-haddad-1790949992960",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=sofia-ferrari-1782911263031",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=addison-williams-1777974998062",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=valeria-cruz-1790798777180",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=mei-lin-1790950016827",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=hazel-ramirez-1778585323701",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=harper-sanchez-1778588913567",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=freya-lindqvist-1790798788907",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ji-woo-han-1790950028523",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=mara-1760100533925",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ava-adams-1777968347130",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=shauna-grant-1782911662013",
+            "nav": false,
+            "text": "Shauna Grant 🇯🇲Age 40 879 1960Shauna Grant is the playful "
+          },
+          {
+            "href": "https://selira.ai/chat?char=nadia-volkova-1790950005158",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ruby-green-1777370560484",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=zara-mensah-1790950038919",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ava-jackson-1760126953363",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowAva Jackson 🇺🇸Age 28 1"
+          },
+          {
+            "href": "https://selira.ai/chat?char=hazel-adams-1777968615683",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=nala-gustafsson",
+            "nav": false,
+            "text": "Nala Gustafsson 🇨🇳Age 28 468 661Nala Gustafsson, with her "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ruby-davis-1769835494637",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=sofia-romano-1790950103801",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=addison-park-1777241481763",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=rina-kusuma-1782912361266",
+            "nav": false,
+            "text": "Rina Kusuma 🇮🇩Age 30 548 1979Rina is a playful woman who k"
+          },
+          {
+            "href": "https://selira.ai/chat?char=laura-1759918822012",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=victoria-sanchez-1777361136528",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=valentina-rossi",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=imani-grant-1782911675913",
+            "nav": false,
+            "text": "Imani Grant 🇯🇲Age 45 594 1737Imani Grant has a playful spi"
+          },
+          {
+            "href": "https://selira.ai/chat?char=riley-liu-1778588537368",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=madison-davis-1778590718651",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=meera-ramirez",
+            "nav": false,
+            "text": "Meera Ramirez 🇰🇷Age 27 643 1487Meera runs your schedule wi"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-torres-1777369022535",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowGrace Torres 🇺🇸Age 30 "
+          },
+          {
+            "href": "https://selira.ai/chat?char=savannah-wright-1777361034447",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=dalia-rahman-1782908429565",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShow\n            Dalia Rahma"
+          },
+          {
+            "href": "https://selira.ai/chat?char=riley-baker-1777370056858",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowRiley Baker 🇺🇸Age 55 7"
+          },
+          {
+            "href": "https://selira.ai/chat?char=savannah-lopez-1780925220306",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=abigail-thomas-1780925204505",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=lily-young-1782908464809",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowLily YoungAge 40 952 150"
+          },
+          {
+            "href": "https://selira.ai/chat?char=willow-lopez-1780925196632",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=emma-flores-1780925184830",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=chiara-romano-1782911270675",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShow\n            Chiara Roma"
+          },
+          {
+            "href": "https://selira.ai/chat?char=isabella-chen-1780925175757",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=victoria-allen-1780335494968",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=nadia-haddad-1782908473101",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShow\n            Nadia Hadda"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aurora-lopez-1780335485392",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=jade-hernandez-1780335399950",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=daisy-li-1780335380438",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=lily-smith-1782911239567",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShow\n            Lily Smith "
+          },
+          {
+            "href": "https://selira.ai/chat?char=amelia-anderson-1780335374381",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=amelia-singh-1780334013880",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aurora-ricci-1782910277821",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowAurora Ricci 🇮🇹Age 55 "
+          },
+          {
+            "href": "https://selira.ai/chat?char=emma-scott-1780334007622",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=savannah-zhang-1780334005486",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=julia-de-boer-1782910912390",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ava-torres-1780333932614",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aria-rodriguez-1780333926420",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=sophia-martin-1780333920483",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=maya-gunawan-1782912366150",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowMaya Gunawan 🇮🇩Age 40 "
+          },
+          {
+            "href": "https://selira.ai/chat?char=ruby-scott-1780333912799",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=charlotte-smith-1780323959468",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=zoe-wright-1777968432809",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=olivia-kumar-1780323835168",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=lily-davis-1777359023717",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=luna-smith-1777405374800",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=brooklyn-harris-1777358701549",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=sophia-martin-1759956996391",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=harper-park-1778588880521",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-baker-1777406160764",
+            "nav": false,
+            "text": "18+ OnlyTake a peek?NSFW ContentShowGrace Baker 🇮🇪Age 40 5"
+          },
+          {
+            "href": "https://selira.ai/chat?char=daisy-torres-1778585894286",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=natalie-li-1777369032105",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=chloe-davis-1777968432168",
+            "nav": false,
+            "text": "18+ Only\n              \n              Take a peek?\n         "
+          },
+          {
+            "href": "https://selira.ai/chat?char=aria-king-1778584953375",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aurora-torres-1778580725063",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-harris-1782360718781",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=emily-1760104739461",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=maya-jones-1777361164214",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=victoria-wilson-1777361015190",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aurora-miller-1782360700778",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=mariana-chen",
+            "nav": false,
+            "text": "Mariana Chen 🇵🇹\n            Age 28\n             247 1535\n "
+          },
+          {
+            "href": "https://selira.ai/chat?char=jade-rodriguez-1778585726940",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=simone-daniels-1782360687462",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=luna-king-1778586767772",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=xin-martinez",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=penelope-martin-1782360641881",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=ivy-king-1778580841191",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=sophia-baker-1778588997200",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=harper-king-1778588487877",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=emma-li-1780923843428",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=avery-mehta",
+            "nav": false,
+            "text": "Avery Mehta 🇬🇧\n            Age 25\n             1368 752\n  "
+          },
+          {
+            "href": "https://selira.ai/chat?char=willow-zhang-1778588601422",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=chloe-flores-1780923588682",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aria-wright-1778585882984",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=lily-young-1778590668763",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=violet-rodriguez-1780923567031",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=siya-moore",
+            "nav": false,
+            "text": "Siya Moore 🇵🇷\n            Age 31\n             1451 815\n   "
+          },
+          {
+            "href": "https://selira.ai/chat?char=harper-kim-1778585810579",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=brooklyn-ramirez-1778584952988",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=lily-garcia-1778585278489",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=victoria-yamamoto",
+            "nav": false,
+            "text": "Victoria Yamamoto 🇨🇦\n            Age 26\n             1433 "
+          },
+          {
+            "href": "https://selira.ai/chat?char=savannah-sanchez-1778585275285",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=ava-flores-1778586786052",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=isabella-chen-1778588521665",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=mia-kumar-1759918399271",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=willow-moore-1778588563342",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=madison-sanchez-1778585888291",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=zoe-park-1777358896549",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=ava-zhang-1759915186958",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-hernandez-1778585692825",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=emma-lopez-1778588855198",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=emma-torres-1778580798072",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=sophia-jackson-1777370513928",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=violet-moore-1778590766638",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=khadija-wu",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=lily-yang",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=hazel-rivera-1778585134248",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=hazel-williams-1778580793182",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=aria-ramirez-1778588862306",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=charlotte-brown-1778585313304",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=hannah-ramirez-1760118196268",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=madison-taylor-1778585737233",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=mia-green-1778587743618",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-kim-1778588916393",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=rhea-hassan",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=harper-kumar-1778585308666",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=willow-martin-1778580735206",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=isabella-thompson-1778580731852",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=savannah-rivera-1778585951447",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=willow-baker-1778585757704",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=elisa-1759675687676",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=harper-davis-1778590692144",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=li-smith",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=grace-cruz-1777361026928",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=evelyn-taylor-1778585949422",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=isabella-johnson-1778585943322",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=madison-hernandez-1778586778689",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=hazel-rodriguez-1778586730725",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=evelyn-gonzalez-1759917123113",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=fatima-perez",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=daisy-williams-1778588542349",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/chat?char=abigail-allen-1778590683979",
+            "nav": false,
+            "text": "18+ Only\n            \n            Take a peek?\n            N"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "Create Your Own AI Companion"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend",
+            "nav": false,
+            "text": "AI girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus-chat",
+            "nav": false,
+            "text": "18+ adult chat partner"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "create your own custom companion"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": false,
+            "text": "free NSFW image and video generation"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": false,
+            "text": "free NSFW AI image generator"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus-chat",
+            "nav": false,
+            "text": "Uncensored 18+ Chat"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": false,
+            "text": "Pricing page"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend",
+            "nav": false,
+            "text": "realistic and anime styles"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus-chat",
+            "nav": false,
+            "text": "18+ AI chat"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "Create your own"
+          },
+          {
+            "href": "https://selira.ai/privacy-policy",
+            "nav": false,
+            "text": "Privacy Policy"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": false,
+            "text": "Pricing page"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": false,
+            "text": "$12.99/month"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": false,
+            "text": "free NSFW image generator"
+          },
+          {
+            "href": "https://selira.ai/privacy-policy",
+            "nav": false,
+            "text": "Privacy Policy"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": false,
+            "text": "Pricing page"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus-chat",
+            "nav": false,
+            "text": "AI 18+ chat page"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus-chat",
+            "nav": false,
+            "text": "uncensored chat"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": false,
+            "text": "Pricing page"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": false,
+            "text": "Discover"
+          },
+          {
+            "href": "https://selira.ai/feed",
+            "nav": false,
+            "text": "Feed"
+          },
+          {
+            "href": "https://selira.ai/my-companions",
+            "nav": false,
+            "text": "My Companions"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": false,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": false,
+            "text": "Generate"
+          },
+          {
+            "href": "https://selira.ai/profile",
+            "nav": false,
+            "text": "Profile"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": false,
+            "text": "Pricing"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": false,
+            "text": "Login"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": false,
+            "text": "Register"
+          },
+          {
+            "href": "https://t.me/seliraai",
+            "nav": false,
+            "text": "Telegram"
+          },
+          {
+            "href": "https://discord.gg/87SzMpJ3MN",
+            "nav": false,
+            "text": "Discord"
+          },
+          {
+            "href": "https://selira.ai/about",
+            "nav": false,
+            "text": "About"
+          },
+          {
+            "href": "https://selira.ai/news/",
+            "nav": false,
+            "text": "News"
+          },
+          {
+            "href": "https://selira.ai/contact",
+            "nav": false,
+            "text": "Contact"
+          },
+          {
+            "href": "https://selira.ai/privacy-policy",
+            "nav": false,
+            "text": "Privacy Policy"
+          },
+          {
+            "href": "https://selira.ai/terms-and-conditions",
+            "nav": false,
+            "text": "Terms & Conditions"
+          },
+          {
+            "href": "https://selira.ai/2257",
+            "nav": false,
+            "text": "18 U.S.C. 2257"
+          },
+          {
+            "href": "https://selira.ai/about#moderation",
+            "nav": false,
+            "text": "AI Moderation Policy"
+          },
+          {
+            "href": "https://selira.ai/terms-and-conditions#content-removal",
+            "nav": false,
+            "text": "Content Removal"
+          },
+          {
+            "href": "https://selira.ai/best-ai-sexting",
+            "nav": false,
+            "text": "Best AI Sexting"
+          },
+          {
+            "href": "https://selira.ai/virtual-gf",
+            "nav": false,
+            "text": "Virtual GF"
+          },
+          {
+            "href": "https://selira.ai/spicey-chat",
+            "nav": false,
+            "text": "Spicey Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-chat-girls",
+            "nav": false,
+            "text": "AI Chat Girls"
+          },
+          {
+            "href": "https://selira.ai/ai-animated-porn",
+            "nav": false,
+            "text": "AI Animated Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-jerk-off",
+            "nav": false,
+            "text": "AI Jerk Off"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-girl",
+            "nav": false,
+            "text": "AI Sex Girl"
+          },
+          {
+            "href": "https://selira.ai/free-ai-porn-chat",
+            "nav": false,
+            "text": "Free AI Porn Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-generated-hentai",
+            "nav": false,
+            "text": "AI Generated Hentai"
+          },
+          {
+            "href": "https://selira.ai/adult-text-chat",
+            "nav": false,
+            "text": "Adult Text Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-chat",
+            "nav": false,
+            "text": "AI Porn Chat"
+          },
+          {
+            "href": "https://selira.ai/1-on-1-adult-chat",
+            "nav": false,
+            "text": "1-on-1 Adult Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-chat-porn",
+            "nav": false,
+            "text": "AI Chat Porn"
+          },
+          {
+            "href": "https://selira.ai/free-unlimited-nsfw-ai",
+            "nav": false,
+            "text": "Free Unlimited NSFW AI"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-chatbot",
+            "nav": false,
+            "text": "AI Porn Chatbot"
+          },
+          {
+            "href": "https://selira.ai/ai-image-generator-nsfw",
+            "nav": false,
+            "text": "AI Image Generator NSFW"
+          },
+          {
+            "href": "https://selira.ai/spicy-ai-chat",
+            "nav": false,
+            "text": "Spicy AI Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-roleplay",
+            "nav": false,
+            "text": "AI Sex Roleplay"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-chats",
+            "nav": false,
+            "text": "NSFW AI Chats"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-games",
+            "nav": false,
+            "text": "AI Sex Games"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-xxx",
+            "nav": false,
+            "text": "AI Porn XXX"
+          },
+          {
+            "href": "https://selira.ai/girlfriend-chat",
+            "nav": false,
+            "text": "Girlfriend Chat"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-chatbot",
+            "nav": false,
+            "text": "NSFW AI Chatbot"
+          },
+          {
+            "href": "https://selira.ai/femdom-ai-chat",
+            "nav": false,
+            "text": "Femdom AI Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-videos",
+            "nav": false,
+            "text": "AI Sex Videos"
+          },
+          {
+            "href": "https://selira.ai/ai-dominatrix",
+            "nav": false,
+            "text": "AI Dominatrix"
+          },
+          {
+            "href": "https://selira.ai/adult-roleplay-chat",
+            "nav": false,
+            "text": "Adult Roleplay Chat"
+          },
+          {
+            "href": "https://selira.ai/hentai-chat",
+            "nav": false,
+            "text": "Hentai Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-bdsm-chat",
+            "nav": false,
+            "text": "AI BDSM Chat"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-generator",
+            "nav": false,
+            "text": "NSFW AI Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-gf-chat",
+            "nav": false,
+            "text": "AI GF Chat"
+          },
+          {
+            "href": "https://selira.ai/best-ai-porn",
+            "nav": false,
+            "text": "Best AI Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-phone-sex",
+            "nav": false,
+            "text": "AI Phone Sex"
+          },
+          {
+            "href": "https://selira.ai/ai-lesbian-sex",
+            "nav": false,
+            "text": "AI Lesbian Sex"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-simulator",
+            "nav": false,
+            "text": "AI Sex Simulator"
+          },
+          {
+            "href": "https://selira.ai/nsfw-image-to-video-ai",
+            "nav": false,
+            "text": "NSFW Image to Video AI"
+          },
+          {
+            "href": "https://selira.ai/virtual-ai-girlfriend",
+            "nav": false,
+            "text": "Virtual AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-lingerie",
+            "nav": false,
+            "text": "AI Lingerie"
+          },
+          {
+            "href": "https://selira.ai/best-nsfw-ai",
+            "nav": false,
+            "text": "Best NSFW AI"
+          },
+          {
+            "href": "https://selira.ai/adult-chat-rooms",
+            "nav": false,
+            "text": "Adult Chat Room"
+          },
+          {
+            "href": "https://selira.ai/ai-nsfw",
+            "nav": false,
+            "text": "AI NSFW"
+          },
+          {
+            "href": "https://selira.ai/best-uncensored-ai-image-generator",
+            "nav": false,
+            "text": "Best Uncensored AI Image Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-dirty-talk",
+            "nav": false,
+            "text": "AI Dirty Talk"
+          },
+          {
+            "href": "https://selira.ai/adult-ai-chat",
+            "nav": false,
+            "text": "Adult AI Chat"
+          },
+          {
+            "href": "https://selira.ai/adult-ai",
+            "nav": false,
+            "text": "Adult AI"
+          },
+          {
+            "href": "https://selira.ai/ai-adult",
+            "nav": false,
+            "text": "AI Adult"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-ai-girlfriend",
+            "nav": false,
+            "text": "Free NSFW AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/adult-chat-roulette",
+            "nav": false,
+            "text": "Adult Chat Roulette"
+          },
+          {
+            "href": "https://selira.ai/real-ai-girlfriend",
+            "nav": false,
+            "text": "Real AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/talk-dirty-ai",
+            "nav": false,
+            "text": "Talk Dirty AI"
+          },
+          {
+            "href": "https://selira.ai/ai-generated-sex",
+            "nav": false,
+            "text": "AI Generated Sex"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-girlfriend",
+            "nav": false,
+            "text": "NSFW AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-chat",
+            "nav": false,
+            "text": "AI Sex Chat"
+          },
+          {
+            "href": "https://selira.ai/sexy-ai",
+            "nav": false,
+            "text": "Sexy AI"
+          },
+          {
+            "href": "https://selira.ai/hot-ai-girl",
+            "nav": false,
+            "text": "Hot AI Girl"
+          },
+          {
+            "href": "https://selira.ai/ai-sexting",
+            "nav": false,
+            "text": "AI Sexting"
+          },
+          {
+            "href": "https://selira.ai/ai-gay-sex",
+            "nav": false,
+            "text": "AI Gay Sex"
+          },
+          {
+            "href": "https://selira.ai/spicy-chat",
+            "nav": false,
+            "text": "Spicy Chat"
+          },
+          {
+            "href": "https://selira.ai/adult-ai-generator",
+            "nav": false,
+            "text": "Adult AI Generator"
+          },
+          {
+            "href": "https://selira.ai/freaky-ai",
+            "nav": false,
+            "text": "Freaky AI"
+          },
+          {
+            "href": "https://selira.ai/ai-bbw-porn",
+            "nav": false,
+            "text": "AI BBW Porn"
+          },
+          {
+            "href": "https://selira.ai/adult-ai-chatbot",
+            "nav": false,
+            "text": "Adult AI Chatbot"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-bot",
+            "nav": false,
+            "text": "AI Porn Bot"
+          },
+          {
+            "href": "https://selira.ai/hentai-ai-generator",
+            "nav": false,
+            "text": "Hentai AI Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-movies",
+            "nav": false,
+            "text": "AI Porn Movies"
+          },
+          {
+            "href": "https://selira.ai/dirty-talk-ai",
+            "nav": false,
+            "text": "Dirty Talk AI"
+          },
+          {
+            "href": "https://selira.ai/what-is-sexting",
+            "nav": false,
+            "text": "What Is Sexting"
+          },
+          {
+            "href": "https://selira.ai/ballbusting-ai",
+            "nav": false,
+            "text": "Ballbusting AI"
+          },
+          {
+            "href": "https://selira.ai/ai-femdom",
+            "nav": false,
+            "text": "AI Femdom"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-bot",
+            "nav": false,
+            "text": "NSFW AI Bot"
+          },
+          {
+            "href": "https://selira.ai/ai-sexchat",
+            "nav": false,
+            "text": "AI Sexchat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-scenes",
+            "nav": false,
+            "text": "AI Sex Scenes"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-websites",
+            "nav": false,
+            "text": "AI Girlfriend Websites"
+          },
+          {
+            "href": "https://selira.ai/dirty-ai-chatbot",
+            "nav": false,
+            "text": "Dirty AI Chatbot"
+          },
+          {
+            "href": "https://selira.ai/hentai-image-generator",
+            "nav": false,
+            "text": "Hentai Image Generator"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-chatbot",
+            "nav": false,
+            "text": "Free NSFW Chatbot"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-call",
+            "nav": false,
+            "text": "AI Sex Call"
+          },
+          {
+            "href": "https://selira.ai/free-adult-video-chat",
+            "nav": false,
+            "text": "Free Adult Video Chat"
+          },
+          {
+            "href": "https://selira.ai/chat-porn",
+            "nav": false,
+            "text": "Chat Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-hentai-gif",
+            "nav": false,
+            "text": "AI Hentai GIF"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-porn",
+            "nav": false,
+            "text": "AI Girlfriend Porn"
+          },
+          {
+            "href": "https://selira.ai/dirtychat",
+            "nav": false,
+            "text": "Dirtychat"
+          },
+          {
+            "href": "https://selira.ai/ai-hentai-generator",
+            "nav": false,
+            "text": "AI Hentai Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-fuck-game",
+            "nav": false,
+            "text": "AI Fuck Game"
+          },
+          {
+            "href": "https://selira.ai/ai-free-nsfw-chat",
+            "nav": false,
+            "text": "AI Free NSFW Chat"
+          },
+          {
+            "href": "https://selira.ai/adult-ai-girlfriend",
+            "nav": false,
+            "text": "Adult AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-porn",
+            "nav": false,
+            "text": "AI Sex Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-anime-generator",
+            "nav": false,
+            "text": "AI Anime Generator"
+          },
+          {
+            "href": "https://selira.ai/dirty-chat",
+            "nav": false,
+            "text": "Dirty Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-big-tits-porn",
+            "nav": false,
+            "text": "AI Big Tits Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-creator",
+            "nav": false,
+            "text": "AI Sex Creator"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-story-generator",
+            "nav": false,
+            "text": "NSFW AI Story Generator"
+          },
+          {
+            "href": "https://selira.ai/create-ai-girlfriend",
+            "nav": false,
+            "text": "Create AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-erotic-story-generator",
+            "nav": false,
+            "text": "AI Erotic Story Generator"
+          },
+          {
+            "href": "https://selira.ai/free-sex-ai",
+            "nav": false,
+            "text": "Free Sex AI"
+          },
+          {
+            "href": "https://selira.ai/ai-anal-porn",
+            "nav": false,
+            "text": "AI Anal Porn"
+          },
+          {
+            "href": "https://selira.ai/free-ai-gf",
+            "nav": false,
+            "text": "Free AI GF"
+          },
+          {
+            "href": "https://selira.ai/talk-to-ai-girlfriend",
+            "nav": false,
+            "text": "Talk To AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-xxx",
+            "nav": false,
+            "text": "AI Sex XXX"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriends",
+            "nav": false,
+            "text": "AI Girlfriends"
+          },
+          {
+            "href": "https://selira.ai/best-ai-chatbot-for-roleplay",
+            "nav": false,
+            "text": "Best AI Chatbot for Roleplay"
+          },
+          {
+            "href": "https://selira.ai/unlimited-nsfw-ai-chat",
+            "nav": false,
+            "text": "Unlimited NSFW AI Chat"
+          },
+          {
+            "href": "https://selira.ai/nsfw-chat",
+            "nav": false,
+            "text": "NSFW Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-3d-porn",
+            "nav": false,
+            "text": "AI 3D Porn"
+          },
+          {
+            "href": "https://selira.ai/free-porn-chatbot",
+            "nav": false,
+            "text": "Free Porn Chatbot"
+          },
+          {
+            "href": "https://selira.ai/i-sexy-chat",
+            "nav": false,
+            "text": "I Sexy Chat"
+          },
+          {
+            "href": "https://selira.ai/adult-video-chat",
+            "nav": false,
+            "text": "Live Adult Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-generated-bdsm",
+            "nav": false,
+            "text": "AI Generated BDSM"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-chat-no-sign-up",
+            "nav": false,
+            "text": "NSFW AI Chat No Sign Up"
+          },
+          {
+            "href": "https://selira.ai/ai-free-girlfriend-chat",
+            "nav": false,
+            "text": "AI Free Girlfriend Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend",
+            "nav": false,
+            "text": "AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/adult-chat-online",
+            "nav": false,
+            "text": "Adult Chat Online"
+          },
+          {
+            "href": "https://selira.ai/naughty-ai",
+            "nav": false,
+            "text": "Naughty AI"
+          },
+          {
+            "href": "https://selira.ai/adult-cam-chat",
+            "nav": false,
+            "text": "Adult Cam Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-bot",
+            "nav": false,
+            "text": "AI Sex Bot"
+          },
+          {
+            "href": "https://selira.ai/ai-free-girlfriend",
+            "nav": false,
+            "text": "AI Free Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-chat",
+            "nav": false,
+            "text": "AI Girlfriend Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-feet-porn",
+            "nav": false,
+            "text": "AI Feet Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-companion-app",
+            "nav": false,
+            "text": "AI Companion App"
+          },
+          {
+            "href": "https://selira.ai/sex-roleplay-chat",
+            "nav": false,
+            "text": "Sex Roleplay Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-simulator",
+            "nav": false,
+            "text": "AI Girlfriend Simulator"
+          },
+          {
+            "href": "https://selira.ai/femdom-chat",
+            "nav": false,
+            "text": "Femdom Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-gif",
+            "nav": false,
+            "text": "AI Sex GIF"
+          },
+          {
+            "href": "https://selira.ai/ai-anime-sex",
+            "nav": false,
+            "text": "AI Anime Sex"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-app",
+            "nav": false,
+            "text": "AI Porn App"
+          },
+          {
+            "href": "https://selira.ai/talk-to-naked-girls",
+            "nav": false,
+            "text": "Talk to Naked Girls"
+          },
+          {
+            "href": "https://selira.ai/erotic-ai-chat",
+            "nav": false,
+            "text": "Erotic AI Chat"
+          },
+          {
+            "href": "https://selira.ai/cuckold-ai",
+            "nav": false,
+            "text": "Cuckold AI"
+          },
+          {
+            "href": "https://selira.ai/free-ai-sex-bot",
+            "nav": false,
+            "text": "Free AI Sex Bot"
+          },
+          {
+            "href": "https://selira.ai/sex-ai-generator",
+            "nav": false,
+            "text": "Sex AI Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-slut",
+            "nav": false,
+            "text": "AI Slut"
+          },
+          {
+            "href": "https://selira.ai/hentai-character-creator",
+            "nav": false,
+            "text": "Hentai Character Creator"
+          },
+          {
+            "href": "https://selira.ai/adult-phone-chat",
+            "nav": false,
+            "text": "Adult Phone Chat"
+          },
+          {
+            "href": "https://selira.ai/free-ai-sexting-apps",
+            "nav": false,
+            "text": "Free AI Sexting"
+          },
+          {
+            "href": "https://selira.ai/adult-ai-roleplay",
+            "nav": false,
+            "text": "Adult AI Roleplay"
+          },
+          {
+            "href": "https://selira.ai/milf-chat",
+            "nav": false,
+            "text": "MILF Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-app",
+            "nav": false,
+            "text": "AI Sex App"
+          },
+          {
+            "href": "https://selira.ai/ai-chat-girl",
+            "nav": false,
+            "text": "AI Chat Girl"
+          },
+          {
+            "href": "https://selira.ai/adult-chat-sites",
+            "nav": false,
+            "text": "Adult Chat Sites"
+          },
+          {
+            "href": "https://selira.ai/sexting-examples",
+            "nav": false,
+            "text": "Sexting Examples"
+          },
+          {
+            "href": "https://selira.ai/sexy-chat-ai",
+            "nav": false,
+            "text": "Sexy Chat AI"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-doll",
+            "nav": false,
+            "text": "AI Sex Doll"
+          },
+          {
+            "href": "https://selira.ai/free-ai-girlfriend-app",
+            "nav": false,
+            "text": "Free AI Girlfriend App"
+          },
+          {
+            "href": "https://selira.ai/ai-cartoon-porn",
+            "nav": false,
+            "text": "AI Cartoon Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-chatbot",
+            "nav": false,
+            "text": "AI Girlfriend Chatbot"
+          },
+          {
+            "href": "https://selira.ai/ai-girls",
+            "nav": false,
+            "text": "AI Girls"
+          },
+          {
+            "href": "https://selira.ai/naked-girl-chat",
+            "nav": false,
+            "text": "Naked Girl Chat"
+          },
+          {
+            "href": "https://selira.ai/naked-chat",
+            "nav": false,
+            "text": "Naked Chat"
+          },
+          {
+            "href": "https://selira.ai/sexy-chatbot",
+            "nav": false,
+            "text": "Sexy Chatbot"
+          },
+          {
+            "href": "https://selira.ai/ai-nsfw-chat",
+            "nav": false,
+            "text": "AI NSFW Chat"
+          },
+          {
+            "href": "https://selira.ai/porn-ai-chat",
+            "nav": false,
+            "text": "Porn AI Chat"
+          },
+          {
+            "href": "https://selira.ai/free-adult-ai-generator",
+            "nav": false,
+            "text": "Free Adult AI Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-maker",
+            "nav": false,
+            "text": "AI Porn Maker"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-stories",
+            "nav": false,
+            "text": "AI Sex Stories"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-image-editor",
+            "nav": false,
+            "text": "NSFW AI Image Editor"
+          },
+          {
+            "href": "https://selira.ai/ai-nude-chat",
+            "nav": false,
+            "text": "AI Nude Chat"
+          },
+          {
+            "href": "https://selira.ai/uncensored-chat",
+            "nav": false,
+            "text": "Uncensored Chat"
+          },
+          {
+            "href": "https://selira.ai/free-ai-porn",
+            "nav": false,
+            "text": "Free AI Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-game",
+            "nav": false,
+            "text": "AI Porn Game"
+          },
+          {
+            "href": "https://selira.ai/ai-boyfriend-app",
+            "nav": false,
+            "text": "AI Boyfriend App"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus-chat",
+            "nav": false,
+            "text": "AI 18+ Chat"
+          },
+          {
+            "href": "https://selira.ai/free-ai-sex",
+            "nav": false,
+            "text": "Free AI Sex"
+          },
+          {
+            "href": "https://selira.ai/hot-ai-chat",
+            "nav": false,
+            "text": "Hot AI Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-robot",
+            "nav": false,
+            "text": "AI Girlfriend Robot"
+          },
+          {
+            "href": "https://selira.ai/sex-chat-bot",
+            "nav": false,
+            "text": "Sex Chat Bot"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-chat-free",
+            "nav": false,
+            "text": "AI Girlfriend Chat Free"
+          },
+          {
+            "href": "https://selira.ai/sexting-game",
+            "nav": false,
+            "text": "Sexting Game"
+          },
+          {
+            "href": "https://selira.ai/ai-girl-chat",
+            "nav": false,
+            "text": "AI Girl Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-boyfriend-nsfw",
+            "nav": false,
+            "text": "AI Boyfriend NSFW"
+          },
+          {
+            "href": "https://selira.ai/freaky-chat",
+            "nav": false,
+            "text": "Freaky Chat"
+          },
+          {
+            "href": "https://selira.ai/porn-chat",
+            "nav": false,
+            "text": "Porn Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-futa-porn",
+            "nav": false,
+            "text": "AI Futa Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-18-plus",
+            "nav": false,
+            "text": "AI 18+"
+          },
+          {
+            "href": "https://selira.ai/ai-girl-sex",
+            "nav": false,
+            "text": "AI Girl Sex"
+          },
+          {
+            "href": "https://selira.ai/nsfw-chat-bot",
+            "nav": false,
+            "text": "NSFW Chat Bot"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-image",
+            "nav": false,
+            "text": "NSFW AI Image"
+          },
+          {
+            "href": "https://selira.ai/sex-chat-ai",
+            "nav": false,
+            "text": "Sex Chat AI"
+          },
+          {
+            "href": "https://selira.ai/free-sexy-chat",
+            "nav": false,
+            "text": "Free Sexy Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-girlfriend",
+            "nav": false,
+            "text": "AI Sex Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/adult-ai-image-generator",
+            "nav": false,
+            "text": "Adult AI Image Generator"
+          },
+          {
+            "href": "https://selira.ai/spicy-ai",
+            "nav": false,
+            "text": "Spicy AI"
+          },
+          {
+            "href": "https://selira.ai/ai-sluts",
+            "nav": false,
+            "text": "AI Sluts"
+          },
+          {
+            "href": "https://selira.ai/sexy-ai-girlfriend",
+            "nav": false,
+            "text": "Sexy AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/girlfriend-ai",
+            "nav": false,
+            "text": "Girlfriend AI"
+          },
+          {
+            "href": "https://selira.ai/ai-milf",
+            "nav": false,
+            "text": "AI Milf"
+          },
+          {
+            "href": "https://selira.ai/indian-ai-porn",
+            "nav": false,
+            "text": "Indian AI Porn"
+          },
+          {
+            "href": "https://selira.ai/adult-random-video-chat",
+            "nav": false,
+            "text": "Random Adult Video Chat"
+          },
+          {
+            "href": "https://selira.ai/create-ai-porn",
+            "nav": false,
+            "text": "Create AI Porn"
+          },
+          {
+            "href": "https://selira.ai/nsfw-chatbot",
+            "nav": false,
+            "text": "NSFW Chatbot"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-art",
+            "nav": false,
+            "text": "NSFW AI Art"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-video-maker",
+            "nav": false,
+            "text": "AI Porn Video Maker"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-generator",
+            "nav": false,
+            "text": "AI Sex Generator"
+          },
+          {
+            "href": "https://selira.ai/virtual-girlfriend",
+            "nav": false,
+            "text": "Virtual Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/best-ai-porn-site",
+            "nav": false,
+            "text": "Best AI Porn Site"
+          },
+          {
+            "href": "https://selira.ai/chat-dirty",
+            "nav": false,
+            "text": "Chat Dirty"
+          },
+          {
+            "href": "https://selira.ai/ai-asian-porn",
+            "nav": false,
+            "text": "AI Asian Porn"
+          },
+          {
+            "href": "https://selira.ai/erotic-ai",
+            "nav": false,
+            "text": "Erotic AI"
+          },
+          {
+            "href": "https://selira.ai/sexy-chat",
+            "nav": false,
+            "text": "Sexy Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-hentai",
+            "nav": false,
+            "text": "AI Hentai"
+          },
+          {
+            "href": "https://selira.ai/ai-girl-friend",
+            "nav": false,
+            "text": "AI Girl Friend"
+          },
+          {
+            "href": "https://selira.ai/jerk-chat",
+            "nav": false,
+            "text": "Jerk Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-roleplaying-chat",
+            "nav": false,
+            "text": "AI Roleplaying Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-stripper",
+            "nav": false,
+            "text": "AI Stripper"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw",
+            "nav": false,
+            "text": "Free NSFW"
+          },
+          {
+            "href": "https://selira.ai/ai-trans-porn",
+            "nav": false,
+            "text": "AI Trans Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-nude-generator",
+            "nav": false,
+            "text": "AI Nude Generator"
+          },
+          {
+            "href": "https://selira.ai/futa-ai-chat",
+            "nav": false,
+            "text": "Futa AI Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-chat-girlfriend",
+            "nav": false,
+            "text": "AI Chat Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-animation",
+            "nav": false,
+            "text": "NSFW AI Animation"
+          },
+          {
+            "href": "https://selira.ai/milf-ai",
+            "nav": false,
+            "text": "MILF AI"
+          },
+          {
+            "href": "https://selira.ai/ai-gf-porn",
+            "nav": false,
+            "text": "AI GF Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-blowjob-porn",
+            "nav": false,
+            "text": "AI Blowjob Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-bdsm",
+            "nav": false,
+            "text": "AI BDSM"
+          },
+          {
+            "href": "https://selira.ai/ai-art-porn",
+            "nav": false,
+            "text": "AI Art Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-futanari",
+            "nav": false,
+            "text": "AI Futanari"
+          },
+          {
+            "href": "https://selira.ai/free-adult-ai-chat",
+            "nav": false,
+            "text": "Free Adult AI Chat"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-chat-bots",
+            "nav": false,
+            "text": "NSFW AI Chat Bots"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-free",
+            "nav": false,
+            "text": "NSFW AI Free"
+          },
+          {
+            "href": "https://selira.ai/nude-chat",
+            "nav": false,
+            "text": "Nude Chat"
+          },
+          {
+            "href": "https://selira.ai/sex-bot",
+            "nav": false,
+            "text": "Sex Bot"
+          },
+          {
+            "href": "https://selira.ai/adult-chat",
+            "nav": false,
+            "text": "Adult Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-girlfriend-online-free",
+            "nav": false,
+            "text": "AI Girlfriend Online Free"
+          },
+          {
+            "href": "https://selira.ai/best-ai-girlfriend-app",
+            "nav": false,
+            "text": "Best AI Girlfriend App"
+          },
+          {
+            "href": "https://selira.ai/ai-anime-porn",
+            "nav": false,
+            "text": "AI Anime Porn"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-companion",
+            "nav": false,
+            "text": "NSFW AI Companion"
+          },
+          {
+            "href": "https://selira.ai/ai-joi",
+            "nav": false,
+            "text": "AI JOI"
+          },
+          {
+            "href": "https://selira.ai/ai-ebony-porn",
+            "nav": false,
+            "text": "AI Ebony Porn"
+          },
+          {
+            "href": "https://selira.ai/naughty-chat",
+            "nav": false,
+            "text": "Naughty Chat"
+          },
+          {
+            "href": "https://selira.ai/chat-with-naked-women",
+            "nav": false,
+            "text": "Chat With Naked Women"
+          },
+          {
+            "href": "https://selira.ai/girl-ai",
+            "nav": false,
+            "text": "Girl AI"
+          },
+          {
+            "href": "https://selira.ai/ai-chatbot-girlfriend",
+            "nav": false,
+            "text": "AI Chatbot Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-girl",
+            "nav": false,
+            "text": "AI Girl"
+          },
+          {
+            "href": "https://selira.ai/ai-naughty-chat",
+            "nav": false,
+            "text": "AI Naughty Chat"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-chat-free-no-sign-up",
+            "nav": false,
+            "text": "NSFW AI Chat Free No Sign Up"
+          },
+          {
+            "href": "https://selira.ai/ai-lesbian-porn",
+            "nav": false,
+            "text": "AI Lesbian Porn"
+          },
+          {
+            "href": "https://selira.ai/sex-ai-free",
+            "nav": false,
+            "text": "Sex AI Free"
+          },
+          {
+            "href": "https://selira.ai/free-ai-girlfriend-video-generator",
+            "nav": false,
+            "text": "Free AI Girlfriend Video Generator"
+          },
+          {
+            "href": "https://selira.ai/pornchat",
+            "nav": false,
+            "text": "Pornchat"
+          },
+          {
+            "href": "https://selira.ai/chat-hot",
+            "nav": false,
+            "text": "Chat Hot"
+          },
+          {
+            "href": "https://selira.ai/ai-boy",
+            "nav": false,
+            "text": "AI Boy"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-pics",
+            "nav": false,
+            "text": "AI Porn Pics"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-robot",
+            "nav": false,
+            "text": "AI Sex Robot"
+          },
+          {
+            "href": "https://selira.ai/futanari-ai",
+            "nav": false,
+            "text": "Futanari AI"
+          },
+          {
+            "href": "https://selira.ai/ai-gf",
+            "nav": false,
+            "text": "AI GF"
+          },
+          {
+            "href": "https://selira.ai/sexy-chat-bot",
+            "nav": false,
+            "text": "Sexy Chat Bot"
+          },
+          {
+            "href": "https://selira.ai/nsfw-ai-video-generator",
+            "nav": false,
+            "text": "NSFW AI Video Generator"
+          },
+          {
+            "href": "https://selira.ai/ai-sex-chatbot",
+            "nav": false,
+            "text": "AI Sex Chatbot"
+          },
+          {
+            "href": "https://selira.ai/nsfw-chatbots",
+            "nav": false,
+            "text": "NSFW Chatbots"
+          },
+          {
+            "href": "https://selira.ai/telegram-sexting",
+            "nav": false,
+            "text": "Telegram Sexting"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-girlfriend",
+            "nav": false,
+            "text": "AI Porn Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/best-ai-girlfriend",
+            "nav": false,
+            "text": "Best AI Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/adult-webcam-chat",
+            "nav": false,
+            "text": "Adult Webcam Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-femboy-porn",
+            "nav": false,
+            "text": "AI Femboy Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-gif",
+            "nav": false,
+            "text": "AI Porn GIF"
+          },
+          {
+            "href": "https://selira.ai/sext-ai",
+            "nav": false,
+            "text": "Sext AI"
+          },
+          {
+            "href": "https://selira.ai/ai-anime-girlfriend",
+            "nav": false,
+            "text": "AI Anime Girlfriend"
+          },
+          {
+            "href": "https://selira.ai/ai-hentai-chat",
+            "nav": false,
+            "text": "AI Hentai Chat"
+          },
+          {
+            "href": "https://selira.ai/realistic-ai-porn",
+            "nav": false,
+            "text": "Realistic AI Porn"
+          },
+          {
+            "href": "https://selira.ai/ai-gay-porn",
+            "nav": false,
+            "text": "AI Gay Porn"
+          },
+          {
+            "href": "https://selira.ai/whatsapp-sexting",
+            "nav": false,
+            "text": "WhatsApp Sexting"
+          },
+          {
+            "href": "https://selira.ai/adult-cam-to-cam-chat",
+            "nav": false,
+            "text": "Adult Cam-to-Cam Chat"
+          },
+          {
+            "href": "https://selira.ai/jerk-off-chat",
+            "nav": false,
+            "text": "Jerk Off Chat"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-videos",
+            "nav": false,
+            "text": "AI Porn Videos"
+          },
+          {
+            "href": "https://selira.ai/dirty-ai",
+            "nav": false,
+            "text": "Dirty AI"
+          },
+          {
+            "href": "https://selira.ai/ai-porn-generator",
+            "nav": false,
+            "text": "AI Porn Generator"
+          },
+          {
+            "href": "mailto:hello@selira.ai",
+            "nav": false,
+            "text": "hello@selira.ai"
+          },
+          {
+            "href": "https://www.vtsup.com/",
+            "nav": false,
+            "text": "www.vtsup.com"
+          },
+          {
+            "href": "mailto:livesupport@verotel.com",
+            "nav": false,
+            "text": "livesupport@verotel.com"
+          },
+          {
+            "href": "https://selira.ai/",
+            "nav": true,
+            "text": "Discover"
+          },
+          {
+            "href": "https://selira.ai/my-companions",
+            "nav": true,
+            "text": "Chat"
+          },
+          {
+            "href": "https://selira.ai/create",
+            "nav": true,
+            "text": "Create"
+          },
+          {
+            "href": "https://selira.ai/free-nsfw-image-generator",
+            "nav": true,
+            "text": "Generate"
+          },
+          {
+            "href": "https://selira.ai/pricing",
+            "nav": true,
+            "text": "S\n        \n        Pricing"
+          },
+          {
+            "href": "https://selira.ai/#",
+            "nav": false,
+            "text": "Start chat"
+          },
+          {
+            "href": "https://selira.ai/terms-and-conditions",
+            "nav": false,
+            "text": "Terms of Service"
+          },
+          {
+            "href": "https://selira.ai/privacy-policy",
+            "nav": false,
+            "text": "Privacy Policy"
+          }
+        ],
+        "height": 38123
+      }
+    }
+  },
+  "archive": false,
+  "stats": {
+    "files": 401,
+    "bytes": 174549806,
+    "counts": {
+      "pages": 1,
+      "scripts": 30,
+      "styles": 4,
+      "images": 180,
+      "fonts": 19,
+      "api": 10,
+      "other": 1,
+      "media": 156
+    },
+    "archived": 0,
+    "sourceMaps": {
+      "maps": 0,
+      "files": 0
+    }
+  },
+  "trackersRemoved": [
+    "connect.facebook.net",
+    "googletagmanager.com"
+  ],
+  "streaming": [],
+  "blockedHosts": []
+}

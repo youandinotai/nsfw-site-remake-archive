@@ -1,0 +1,686 @@
+{
+  "at": "2026-11-17T14:30:18.001Z",
+  "thresholds": {
+    "screen": 98,
+    "motion": 95
+  },
+  "local": "http://127.0.0.1:57530",
+  "pages": {
+    "home": {
+      "path": "/",
+      "desktop": {
+        "screens": [
+          {
+            "i": 0,
+            "y": 0,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-01.png"
+          },
+          {
+            "i": 1,
+            "y": 900,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-02.png"
+          },
+          {
+            "i": 2,
+            "y": 1800,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-03.png"
+          },
+          {
+            "i": 3,
+            "y": 2700,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-04.png"
+          },
+          {
+            "i": 4,
+            "y": 3600,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-05.png"
+          },
+          {
+            "i": 5,
+            "y": 4500,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-06.png"
+          },
+          {
+            "i": 6,
+            "y": 5400,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-07.png"
+          },
+          {
+            "i": 7,
+            "y": 6300,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-08.png"
+          },
+          {
+            "i": 8,
+            "y": 7200,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-09.png"
+          },
+          {
+            "i": 9,
+            "y": 8100,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-10.png"
+          },
+          {
+            "i": 10,
+            "y": 9000,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-11.png"
+          },
+          {
+            "i": 11,
+            "y": 9900,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-12.png"
+          },
+          {
+            "i": 12,
+            "y": 10800,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-13.png"
+          },
+          {
+            "i": 13,
+            "y": 11700,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-14.png"
+          },
+          {
+            "i": 14,
+            "y": 12600,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-15.png"
+          },
+          {
+            "i": 15,
+            "y": 13500,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-16.png"
+          },
+          {
+            "i": 16,
+            "y": 14400,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-17.png"
+          },
+          {
+            "i": 17,
+            "y": 15300,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-18.png"
+          },
+          {
+            "i": 18,
+            "y": 16200,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-19.png"
+          },
+          {
+            "i": 19,
+            "y": 17100,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-20.png"
+          },
+          {
+            "i": 20,
+            "y": 18000,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-21.png"
+          },
+          {
+            "i": 21,
+            "y": 18900,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-22.png"
+          },
+          {
+            "i": 22,
+            "y": 19800,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-23.png"
+          },
+          {
+            "i": 23,
+            "y": 20700,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-24.png"
+          },
+          {
+            "i": 24,
+            "y": 21600,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-25.png"
+          },
+          {
+            "i": 25,
+            "y": 22500,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-26.png"
+          },
+          {
+            "i": 26,
+            "y": 23400,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-27.png"
+          },
+          {
+            "i": 27,
+            "y": 24300,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-28.png"
+          },
+          {
+            "i": 28,
+            "y": 25200,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-29.png"
+          },
+          {
+            "i": 29,
+            "y": 26100,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-30.png"
+          },
+          {
+            "i": 30,
+            "y": 27000,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-31.png"
+          },
+          {
+            "i": 31,
+            "y": 27900,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-32.png"
+          },
+          {
+            "i": 32,
+            "y": 28800,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-33.png"
+          },
+          {
+            "i": 33,
+            "y": 29700,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-34.png"
+          },
+          {
+            "i": 34,
+            "y": 29795,
+            "score": 99.94,
+            "noise": 0,
+            "diff": "remake\\score\\home-desktop-35.png"
+          }
+        ],
+        "lowest": 99.94,
+        "average": 99.94,
+        "height": {
+          "original": 30695,
+          "remake": 30695
+        },
+        "errors": []
+      },
+      "phone": {
+        "screens": [
+          {
+            "i": 0,
+            "y": 0,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-01.png"
+          },
+          {
+            "i": 1,
+            "y": 844,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-02.png"
+          },
+          {
+            "i": 2,
+            "y": 1688,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-03.png"
+          },
+          {
+            "i": 3,
+            "y": 2532,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-04.png"
+          },
+          {
+            "i": 4,
+            "y": 3376,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-05.png"
+          },
+          {
+            "i": 5,
+            "y": 4220,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-06.png"
+          },
+          {
+            "i": 6,
+            "y": 5064,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-07.png"
+          },
+          {
+            "i": 7,
+            "y": 5908,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-08.png"
+          },
+          {
+            "i": 8,
+            "y": 6752,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-09.png"
+          },
+          {
+            "i": 9,
+            "y": 7596,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-10.png"
+          },
+          {
+            "i": 10,
+            "y": 8440,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-11.png"
+          },
+          {
+            "i": 11,
+            "y": 9284,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-12.png"
+          },
+          {
+            "i": 12,
+            "y": 10128,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-13.png"
+          },
+          {
+            "i": 13,
+            "y": 10972,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-14.png"
+          },
+          {
+            "i": 14,
+            "y": 11816,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-15.png"
+          },
+          {
+            "i": 15,
+            "y": 12660,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-16.png"
+          },
+          {
+            "i": 16,
+            "y": 13504,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-17.png"
+          },
+          {
+            "i": 17,
+            "y": 14348,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-18.png"
+          },
+          {
+            "i": 18,
+            "y": 15192,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-19.png"
+          },
+          {
+            "i": 19,
+            "y": 16036,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-20.png"
+          },
+          {
+            "i": 20,
+            "y": 16880,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-21.png"
+          },
+          {
+            "i": 21,
+            "y": 17724,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-22.png"
+          },
+          {
+            "i": 22,
+            "y": 18568,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-23.png"
+          },
+          {
+            "i": 23,
+            "y": 19412,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-24.png"
+          },
+          {
+            "i": 24,
+            "y": 20256,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-25.png"
+          },
+          {
+            "i": 25,
+            "y": 21100,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-26.png"
+          },
+          {
+            "i": 26,
+            "y": 21944,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-27.png"
+          },
+          {
+            "i": 27,
+            "y": 22788,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-28.png"
+          },
+          {
+            "i": 28,
+            "y": 23632,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-29.png"
+          },
+          {
+            "i": 29,
+            "y": 24476,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-30.png"
+          },
+          {
+            "i": 30,
+            "y": 25320,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-31.png"
+          },
+          {
+            "i": 31,
+            "y": 26164,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-32.png"
+          },
+          {
+            "i": 32,
+            "y": 27008,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-33.png"
+          },
+          {
+            "i": 33,
+            "y": 27852,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-34.png"
+          },
+          {
+            "i": 34,
+            "y": 28696,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-35.png"
+          },
+          {
+            "i": 35,
+            "y": 29540,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-36.png"
+          },
+          {
+            "i": 36,
+            "y": 30384,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-37.png"
+          },
+          {
+            "i": 37,
+            "y": 31228,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-38.png"
+          },
+          {
+            "i": 38,
+            "y": 32072,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-39.png"
+          },
+          {
+            "i": 39,
+            "y": 32916,
+            "score": 99.78,
+            "noise": 0,
+            "diff": "remake\\score\\home-phone-40.png"
+          }
+        ],
+        "lowest": 99.78,
+        "average": 99.78,
+        "height": {
+          "original": 38123,
+          "remake": 38123
+        },
+        "errors": []
+      }
+    }
+  },
+  "motion": {
+    "frames": [
+      {
+        "i": 0,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 1,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 2,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 3,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 4,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 5,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 6,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 7,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 8,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 9,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 10,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 11,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 12,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 13,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 14,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 15,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 16,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 17,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 18,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 19,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 20,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 21,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 22,
+        "score": 99.94,
+        "noise": 0
+      },
+      {
+        "i": 23,
+        "score": 99.94,
+        "noise": 0
+      }
+    ],
+    "lowest": 99.94
+  },
+  "pass": true
+}
