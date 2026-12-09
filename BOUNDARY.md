@@ -8,8 +8,8 @@ This project (remake of selira.ai — 18+ NSFW AI companion platform) is
 
 ## ABSOLUTE RULE — MISSION > ANY NSFW TEST BOTS
 
-- **`trollz1004`** is Josh's PUBLIC mission account: helping kids in hospitals.
-- `trollz1004` must NEVER touch this project or any NSFW content, testing,
+- **The mission account** is Josh's PUBLIC mission account: helping kids in hospitals.
+- The mission account must NEVER touch this project or any NSFW content, testing,
   bots, assets, copy, URLs, or metadata — not a repo, fork, star, commit,
   branch name, package, payment, or commit author/email. Not indirectly either
   (no shared repos, no orgs, no workflow triggers, no deploys that mention it).
@@ -28,7 +28,7 @@ This project (remake of selira.ai — 18+ NSFW AI companion platform) is
 ## Pre-ship checklist (only when Josh asks to ship)
 
 1. `gh auth status` → active account MUST be `youandinotai`.
-2. `git config user.email` in this repo MUST NOT reference trollz1004 or the
+2. `git config user.email` in this repo MUST NOT reference the mission account or the
    kids' mission in any form.
 3. Repo name/description/README must contain zero mission references.
-4. Never push to any remote owned by or linked to `trollz1004`.
+4. Never push to any remote owned by or linked to the mission account.
